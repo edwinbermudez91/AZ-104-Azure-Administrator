@@ -4,4 +4,4 @@ RBAC controla quién puede actuar; Policy controla configuraciones; locks proteg
 
 [Laboratorio inicial](labs/lab-01/README.md) · [Autoevaluación](quizzes/quiz-01.md)
 
-Consulta los objetivos oficiales para ampliar este módulo.
+[Mapas de teoría de los días 1 a 3](mapas.md) · [Calendario de 28 días](../00-getting-started/mapas-mentales.md#calendario)

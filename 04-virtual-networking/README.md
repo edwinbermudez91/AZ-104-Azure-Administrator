@@ -4,4 +4,4 @@ NSG filtra tráfico por reglas con prioridad; peering conecta redes sin transiti
 
 [Laboratorio inicial](labs/lab-01/README.md) · [Autoevaluación](quizzes/quiz-01.md)
 
-Consulta los objetivos oficiales para ampliar este módulo.
+[Mapas de teoría de los días 8 a 14](mapas.md) · [Calendario de 28 días](../00-getting-started/mapas-mentales.md#calendario)

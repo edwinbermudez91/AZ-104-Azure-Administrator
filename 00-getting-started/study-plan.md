@@ -1,4 +1,7 @@
 # Plan de 28 días
+
+Para los 36 minutos diarios de teoría, sigue el [calendario de mapas mentales](mapas-mentales.md#calendario). Dibuja el caso de memoria, abre la solución y resuelve la variante.
+
 | Semana | Días | Temas |
 |---|---|---|
 | 1 | 1–7 | Entra ID, RBAC, Policy, locks, Storage, SAS, repaso |
