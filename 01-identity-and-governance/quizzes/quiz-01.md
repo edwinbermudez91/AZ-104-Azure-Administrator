@@ -1,0 +1,10 @@
+# Pregunta de práctica
+
+¿Qué impide eliminar un recurso incluso con Contributor?
+
+<details>
+<summary>Respuesta</summary>
+
+Un lock CanNotDelete; debe retirarse con permisos adecuados.
+
+</details>

@@ -1,0 +1,7 @@
+.env
+*.tfstate*
+*.pem
+*.key
+.azure/
+*.local.json
+.DS_Store
