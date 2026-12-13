@@ -65,7 +65,10 @@ Un **NSG** filtra tráfico mediante reglas con **prioridad** (`100` a `4096`): *
 ---
 
 ## 🧪 Práctica y Recursos del Módulo
-- 🛠️ **Laboratorio guiado:** [Lab 01 — VNet, Subredes y NSG paso a paso](labs/lab-01/README.md)
+- 🛠️ **Laboratorios guiados (3 prácticas paso a paso):**
+  1. [Lab 01 — VNet, Subredes y NSG](labs/lab-01/README.md)
+  2. [Lab 02 — VNet Peering y Reglas NSG por Prioridad](labs/lab-02/README.md)
+  3. [Lab 03 — Private DNS Zone y Tabla de Rutas (UDR)](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Redes virtuales](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 8 a 14)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)

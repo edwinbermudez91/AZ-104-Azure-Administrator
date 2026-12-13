@@ -73,7 +73,10 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
 ---
 
 ## 🧪 Práctica y Recursos del Módulo
-- 🛠️ **Laboratorio guiado:** [Lab 01 — Storage Account y Contenedor paso a paso](labs/lab-01/README.md)
+- 🛠️ **Laboratorios guiados (3 prácticas paso a paso):**
+  1. [Lab 01 — Storage Account Segura (`TLS 1.2`)](labs/lab-01/README.md)
+  2. [Lab 02 — Blob Storage, RBAC de Datos y SAS Temporal](labs/lab-02/README.md)
+  3. [Lab 03 — Azure Files, Soft Delete y Ciclo de Vida](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Almacenamiento](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 4 a 6)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)

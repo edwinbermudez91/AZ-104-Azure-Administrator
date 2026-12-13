@@ -79,7 +79,10 @@ az lock create --name "no-borrar-prod" --lock-type CanNotDelete --resource-group
 ---
 
 ## 🧪 Práctica y Recursos del Módulo
-- 🛠️ **Laboratorio guiado:** [Lab 01 — Resource Locks paso a paso](labs/lab-01/README.md)
+- 🛠️ **Laboratorios guiados (3 prácticas paso a paso):**
+  1. [Lab 01 — Resource Locks (`CanNotDelete`)](labs/lab-01/README.md)
+  2. [Lab 02 — Grupos en Entra ID y Roles Azure RBAC](labs/lab-02/README.md)
+  3. [Lab 03 — Azure Policy y Etiquetas Obligatorias](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Identidad y gobernanza](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 1 a 3)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)

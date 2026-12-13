@@ -73,7 +73,10 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
 ---
 
 ## 🧪 Práctica y Recursos del Módulo
-- 🛠️ **Laboratorio guiado:** [Lab 01 — Despliegue de VM / Bicep paso a paso](labs/lab-01/README.md) ([`main.bicep`](labs/lab-01/main.bicep))
+- 🛠️ **Laboratorios guiados (3 prácticas paso a paso):**
+  1. [Lab 01 — Plantillas Bicep (`what-if` y despliegue)](labs/lab-01/README.md) ([`main.bicep`](labs/lab-01/main.bicep))
+  2. [Lab 02 — Virtual Machine Linux, Disco y `Stopped vs Deallocated`](labs/lab-02/README.md)
+  3. [Lab 03 — Azure App Service, Escalado y Deployment Slots](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Cómputo](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 15 a 20)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)

@@ -65,7 +65,10 @@ Si cae una **región entera**, **Azure Backup** restaura datos pero puede tardar
 ---
 
 ## 🧪 Práctica y Recursos del Módulo
-- 🛠️ **Laboratorio guiado:** [Lab 01 — Log Analytics Workspace y Alertas paso a paso](labs/lab-01/README.md)
+- 🛠️ **Laboratorios guiados (3 prácticas paso a paso):**
+  1. [Lab 01 — Log Analytics Workspace y Activity Log](labs/lab-01/README.md)
+  2. [Lab 02 — Action Group, Regla de Alerta y Consulta KQL](labs/lab-02/README.md)
+  3. [Lab 03 — Azure Backup con Recovery Services Vault](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Monitorización y respaldo](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 22 a 26)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
 - 💻 **Comandos rápidos:** [Cheat Sheet KQL](../08-cheat-sheets/kql.md) · [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)
