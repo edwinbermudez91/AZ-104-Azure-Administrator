@@ -27,6 +27,21 @@ Quieres saber quién eliminó una VM y cómo se comportaba su CPU antes de la el
 
 **Consulta el registro de actividad para la eliminación y la métrica de CPU para el rendimiento**, si la serie histórica está disponible. Para analizar registros de recursos, revisa qué categorías se enviaron y a qué destino.
 
+<!-- repaso:22 -->
+#### Cómo se relacionan los componentes
+
+Una **métrica** es una serie de valores con marcas de tiempo. El **registro de actividad** recoge eventos de administración de la suscripción. Los **registros de recursos** describen operaciones del servicio según sus categorías disponibles. La configuración de diagnóstico permite enviar los datos a un destino, como un área de trabajo de Log Analytics.
+
+| Pregunta | Fuente | Dato que buscas |
+| --- | --- | --- |
+| ¿Hubo saturación? | Métrica de CPU | Promedio o máximo en el periodo |
+| ¿Quién borró la VM? | Registro de actividad | Autor, operación y resultado |
+| ¿Falló la lectura? | Registros de recursos de Blob | Solicitud y código de respuesta |
+| ¿Hay un patrón? | Log Analytics | Eventos agrupados con KQL |
+
+> [!TIP]
+> El registro de actividad se conserva 90 días en Azure. Para investigar periodos más largos, configura antes la exportación y la retención de destino.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -48,7 +63,7 @@ flowchart LR
 
 Dibuja la configuración de diagnóstico como una flecha hacia Log Analytics. Elige qué revisarías en las vistas de Insights para una VM, una cuenta de almacenamiento y una red.
 
-Microsoft Learn · [Insights de Storage](https://learn.microsoft.com/es-es/azure/azure-monitor/insights/storage-insights-overview) · [Insights de red](https://learn.microsoft.com/es-es/azure/network-watcher/network-insights-overview) · [Azure Monitor](https://learn.microsoft.com/es-es/azure/azure-monitor/fundamentals/overview) · [Registro de actividad](https://learn.microsoft.com/es-es/azure/azure-monitor/platform/activity-log) · [Configuración de diagnóstico](https://learn.microsoft.com/es-es/azure/azure-monitor/platform/diagnostic-settings) · [Supervisión de VM](https://learn.microsoft.com/es-es/azure/azure-monitor/vm/vminsights-overview)
+Microsoft Learn · [Insights de Storage](https://learn.microsoft.com/es-es/azure/azure-monitor/insights/storage-insights-overview) · [Insights de red](https://learn.microsoft.com/es-es/azure/network-watcher/network-insights-overview) · [Azure Monitor](https://learn.microsoft.com/es-es/azure/azure-monitor/fundamentals/overview) · [Registro de actividad](https://learn.microsoft.com/es-es/azure/azure-monitor/platform/activity-log) · [Configuración de diagnóstico](https://learn.microsoft.com/es-es/azure/azure-monitor/platform/diagnostic-settings) · [Supervisión de VM](https://learn.microsoft.com/es-es/azure/azure-monitor/vm/vminsights-overview) · [Registros de Blob Storage](https://learn.microsoft.com/es-es/azure/storage/blobs/monitor-blob-storage-reference)
 
 ## Día 23
 
@@ -77,6 +92,22 @@ AzureActivity
 | summarize Total = count() by OperationNameValue
 | order by Total desc
 ```
+
+<!-- repaso:23 -->
+#### Cómo se relacionan los componentes
+
+KQL procesa una tabla en cada paso. En AzureActivity, **TimeGenerated** indica cuándo se registró el evento, **Caller** identifica al autor y **OperationNameValue** distingue operaciones. Una operación puede generar varias filas. Cuenta únicamente las filas que respondan a la pregunta.
+
+| Operador | Qué transforma | Ejemplo de uso |
+| --- | --- | --- |
+| where | Filtra filas | Conservar solo las últimas 24 horas |
+| project | Selecciona columnas | Mostrar fecha y autor |
+| summarize | Agrupa y calcula | Contar eventos por operación |
+| order by | Ordena el resultado | Colocar el total mayor al principio |
+| take | Limita la cantidad de filas | Mostrar solo las primeras diez |
+
+> [!TIP]
+> Para obtener los diez eventos más recientes, ordena por TimeGenerated en orden descendente antes de usar take 10. Sin orden, la selección puede variar.
 
 <details>
 <summary>Ver también el diagrama del caso</summary>
@@ -119,6 +150,20 @@ Durante un mantenimiento quieres conservar las alertas generadas y suprimir los 
 
 **Programa una regla de procesamiento de alertas** que suprima los grupos de acciones durante esa ventana. La regla de alerta puede seguir generando alertas.
 
+<!-- repaso:24 -->
+#### Cómo se relacionan los componentes
+
+El **ámbito** identifica el recurso supervisado. La **condición** combina la señal y el criterio de evaluación. Por ejemplo, una regla puede medir cada minuto el promedio de CPU de los últimos cinco minutos. La frecuencia de evaluación y la ventana de datos responden a preguntas distintas.
+
+| Componente | Qué configura | Ejemplo |
+| --- | --- | --- |
+| Regla de alerta | Cuándo se genera la alerta | Promedio de CPU superior al 85 % |
+| Grupo de acciones | Cómo responder | Correo al equipo o llamada a un webhook |
+| Regla de procesamiento | Cambios en las acciones de alertas | Silenciar avisos durante mantenimiento |
+
+> [!TIP]
+> Si debes conservar la alerta y evitar correos durante dos horas, suprime las acciones con una regla programada. Deshabilitar la alerta impediría generarla.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -139,7 +184,7 @@ flowchart TD
 
 Cambia el correo por otra acción. Marca el grupo que modificarías y explica qué parte del flujo mantiene el umbral de CPU.
 
-Microsoft Learn · [Alertas](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-overview) · [Reglas de procesamiento](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-processing-rules)
+Microsoft Learn · [Alertas](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-overview) · [Reglas de procesamiento](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-processing-rules) · [Grupos de acciones](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/action-groups) · [Reglas de métricas](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-create-metric-alert-rule)
 
 ## Día 25
 
@@ -162,6 +207,21 @@ Una VM se dañó a las 15:00. Hay puntos de recuperación válidos de las 12:00 
 
 **El de las 12:00.** Comprueba los cambios que tendrías que recuperar entre las 12:00 y las 15:00. La retención determina qué puntos siguen disponibles.
 
+<!-- repaso:25 -->
+#### Cómo se relacionan los componentes
+
+El **almacén** administra la protección de cargas compatibles. La **directiva** define la frecuencia y la retención. El **punto de recuperación** representa un estado al que se puede volver. La eliminación temporal protege datos de copia eliminados durante otro intervalo. No sustituye la programación de copias.
+
+| Qué proteger | Tipo de almacén | Distinción clave |
+| --- | --- | --- |
+| VM de Azure | Recovery Services | Copia de la máquina virtual |
+| Azure Files | Recovery Services | Protección del recurso compartido |
+| Disco administrado | Backup vault | Azure Disk Backup para el disco individual |
+| Blobs en bloques | Backup vault | Protección de blobs compatibles |
+
+> [!TIP]
+> Distingue una VM completa de un disco independiente. Para restaurar tras un daño, elige el último punto válido anterior al incidente y verifica el resultado.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -182,7 +242,7 @@ flowchart TD
 
 Contrasta una VM de Azure en un almacén de Recovery Services con blobs protegidos mediante un almacén de Backup. Anota qué informe revisarías para detectar tareas fallidas y qué alerta querrías recibir.
 
-Microsoft Learn · [Alertas de Backup](https://learn.microsoft.com/es-es/azure/backup/backup-azure-monitoring-built-in-monitor) · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-overview) · [Almacén de Recovery Services](https://learn.microsoft.com/es-es/azure/backup/backup-azure-recovery-services-vault-overview) · [Almacén de Backup](https://learn.microsoft.com/es-es/azure/backup/backup-vault-overview) · [Informes de Backup](https://learn.microsoft.com/es-es/azure/backup/configure-reports)
+Microsoft Learn · [Alertas de Backup](https://learn.microsoft.com/es-es/azure/backup/backup-azure-monitoring-built-in-monitor) · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-overview) · [Almacén de Recovery Services](https://learn.microsoft.com/es-es/azure/backup/backup-azure-recovery-services-vault-overview) · [Almacén de Backup](https://learn.microsoft.com/es-es/azure/backup/backup-vault-overview) · [Informes de Backup](https://learn.microsoft.com/es-es/azure/backup/configure-reports) · [Protección de Azure Files](https://learn.microsoft.com/es-es/azure/backup/azure-file-share-backup-overview) · [Azure Disk Backup](https://learn.microsoft.com/es-es/azure/backup/disk-backup-overview) · [Eliminación temporal de copias](https://learn.microsoft.com/es-es/azure/backup/backup-azure-security-feature-cloud)
 
 ## Día 26
 
@@ -205,6 +265,22 @@ Se pierde la región principal y tienes VM replicadas con Site Recovery. ¿Qué 
 
 **La conmutación por error de Azure Site Recovery (ASR).** Elige un punto de recuperación disponible y comprueba que las máquinas y sus dependencias funcionan en el destino.
 
+<!-- repaso:26 -->
+#### Cómo se relacionan los componentes
+
+La **replicación** mantiene una copia de la carga en el destino. Una **conmutación de prueba** sirve para verificar el plan sin trasladar a los usuarios. En una conmutación real, valida las VM y sus dependencias antes de confirmar el punto elegido. Después, la reprotección establece la replicación en la dirección inversa para preparar el regreso.
+
+| Acción | Finalidad | Qué verificar |
+| --- | --- | --- |
+| Restaurar con Backup | Volver a un estado anterior | Integridad de los datos recuperados |
+| Test failover | Ensayar la recuperación | Red de prueba aislada y limpieza posterior |
+| Failover | Activar el entorno secundario | Punto elegido, red y aplicación |
+| Reproteger | Replicar en sentido inverso | Estado de la replicación hacia el origen |
+| Failback | Regresar a la región original | Origen disponible y datos sincronizados |
+
+> [!TIP]
+> Si se pide demostrar que el plan funciona mientras producción sigue activa, elige una conmutación de prueba en una red aislada.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -226,4 +302,4 @@ flowchart TD
 
 Cambia el incidente por el borrado accidental de un archivo con copia disponible. Señala la otra rama y explica qué estado quieres recuperar.
 
-Microsoft Learn · [Site Recovery](https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview) · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-overview)
+Microsoft Learn · [Site Recovery](https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview) · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-overview) · [Simulacro aislado](https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-tutorial-dr-drill) · [Conmutación y retorno](https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-tutorial-failover-failback)

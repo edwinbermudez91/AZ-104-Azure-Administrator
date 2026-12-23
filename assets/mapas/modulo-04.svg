@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · MÓDULO 04 · Redes virtuales</title>
-<desc id="resumen">Direcciones — VNet y subredes · DNS resuelve nombres. Conectividad — Peering entre redes · Las rutas eligen el salto. Acceso — Los NSG filtran tráfico · Private Link usa una IP privada. Operación — Load Balancer reparte conexiones · Network Watcher diagnostica</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Direcciones — VNet y subredes · DNS resuelve nombres. Conectividad — Peering entre redes · Las rutas eligen el salto. Acceso — Los NSG filtran tráfico · Private Link usa una IP privada. Operación — Load Balancer reparte conexiones · Network Watcher diagnostica. Síntoma · Qué revisar · Comprobación. Nombre con IP errónea · DNS privado · Registro y vínculo con la VNet. Destino inalcanzable · Ruta efectiva · Siguiente salto desde el origen. Puerto bloqueado · Reglas de seguridad · NSG de la subred y de la interfaz. Servidor excluido · Sondeo de Load Balancer · Puerto y respuesta de la aplicación. Si la IP funciona y el nombre falla, empieza por DNS. Si el nombre resuelve bien, sigue la ruta y evalúa la conexión con su puerto real.</desc>
+<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -58,5 +58,32 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Redes</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">virtuales</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">MÓDULO 04</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Síntoma</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Qué revisar</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Comprobación</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Nombre con IP errónea</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">DNS privado</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Registro y vínculo con la VNet</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Destino inalcanzable</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Ruta efectiva</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Siguiente salto desde el origen</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Puerto bloqueado</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Reglas de seguridad</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">NSG de la subred y de la interfaz</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">Servidor excluido</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Sondeo de Load Balancer</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Puerto y respuesta de la aplicación</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si la IP funciona y el nombre falla, empieza por DNS. Si el nombre</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">resuelve bien, sigue la ruta y evalúa la conexión con su puerto real.</text>
+</g>
 </g>
 </svg>

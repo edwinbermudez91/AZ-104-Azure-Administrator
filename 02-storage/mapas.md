@@ -27,6 +27,21 @@ Una aplicación usa el punto de conexión público y tiene una SAS de lectura v�
 
 **El firewall bloquea la descarga.** La firma de acceso compartido (SAS) delimita recursos, permisos y vigencia. La solicitud también debe cumplir las reglas de red. Las dos preguntas son una guía de comprobación.
 
+<!-- repaso:04 -->
+#### Cómo se relacionan los componentes
+
+El **firewall** limita el origen de las solicitudes al punto público. La **autorización** decide qué puede hacer el cliente con los datos. Por ejemplo, para navegar por el portal y leer blobs con Entra ID se necesita acceso de administración para navegar y un rol de datos como Storage Blob Data Reader. En Files mediante SMB revisa tanto los permisos del recurso compartido como las listas de acceso a carpetas y archivos.
+
+| Método | Cómo se autoriza | Cuándo distinguirlo |
+| --- | --- | --- |
+| Entra ID y RBAC | Identidad con un rol de datos | Acceso habitual con permisos por ámbito |
+| SAS de delegación | Clave de delegación con Entra ID | Acceso temporal sin dar la clave de cuenta |
+| SAS de servicio | Clave de cuenta para un servicio | Admite directiva de acceso almacenada |
+| SAS de cuenta | Firma con clave de cuenta | Puede abarcar varios servicios |
+
+> [!TIP]
+> Si necesitas cambiar la vigencia de varias SAS mediante una directiva almacenada, elige SAS de servicio y vincúlalas a esa directiva.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -47,7 +62,7 @@ flowchart TD
 
 Al lado de permisos, compara identidad, clave de cuenta y SAS. Une la directiva de acceso almacenada con una SAS de servicio. Para Azure Files con SMB, separa permisos del recurso compartido y permisos del archivo.
 
-Microsoft Learn · [Firewall](https://learn.microsoft.com/es-es/azure/storage/common/storage-network-security) · [Tipos de SAS](https://learn.microsoft.com/es-es/azure/storage/common/storage-sas-overview) · [Identidad en Azure Files](https://learn.microsoft.com/es-es/azure/storage/files/storage-files-active-directory-overview)
+Microsoft Learn · [Firewall](https://learn.microsoft.com/es-es/azure/storage/common/storage-network-security) · [Tipos de SAS](https://learn.microsoft.com/es-es/azure/storage/common/storage-sas-overview) · [Identidad en Azure Files](https://learn.microsoft.com/es-es/azure/storage/files/storage-files-active-directory-overview) · [Roles para leer blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/assign-azure-role-data-access)
 
 ## Día 5
 
@@ -69,6 +84,22 @@ Separa primero las copias locales de las distribuidas entre zonas. Divide cada r
 [Abrir el mapa del día 5 a tamaño completo](../assets/mapas/dia-05.svg)
 
 **GZRS.** La Z recuerda las zonas de la región principal y la G recuerda la copia geográfica asíncrona. En servicios compatibles, el prefijo RA añade lectura en la región secundaria.
+
+<!-- repaso:05 -->
+#### Cómo se relacionan los componentes
+
+La **redundancia** determina dónde conserva Azure las copias de una cuenta. La región primaria acepta escrituras. La replicación a otra región es asíncrona, así que una conmutación puede perder escrituras recientes. La **replicación de objetos** es otra función que copia blobs en bloques entre cuentas según reglas.
+
+| Opción | Región primaria | Región secundaria |
+| --- | --- | --- |
+| LRS | Copias en un centro de datos | Sin réplica regional |
+| ZRS | Copias síncronas entre zonas | Sin réplica regional |
+| GRS | Copias locales como LRS | Réplica asíncrona con LRS |
+| GZRS | Copias entre zonas como ZRS | Réplica asíncrona con LRS |
+| RA-GRS y RA-GZRS | Igual que GRS o GZRS | Lectura antes de la conmutación |
+
+> [!TIP]
+> Si piden tolerar la pérdida de una zona y leer en la secundaria sin conmutar, busca RA-GZRS y comprueba que el servicio lo admita.
 
 <details>
 <summary>Ver también el diagrama del caso</summary>
@@ -114,6 +145,21 @@ Se sobrescribió un blob y se eliminó un recurso compartido completo. ¿Qué ca
 
 **Busca una versión anterior del blob y la opción de recuperar el recurso compartido eliminado.** Para este caso, las protecciones debían estar habilitadas y los datos aún disponibles. La eliminación temporal de un recurso compartido no recupera por sí sola un archivo borrado dentro de él.
 
+<!-- repaso:06 -->
+#### Cómo se relacionan los componentes
+
+En Blob, el **nivel de acceso** determina disponibilidad y costos. El **ciclo de vida** puede cambiar el nivel según la antigüedad. Para blobs en bloques de cuentas estándar de uso general v2, los plazos de la tabla indican cuándo puede haber cargos por eliminación anticipada. En Files, una instantánea permite recuperar archivos de un recurso compartido existente.
+
+| Nivel de Blob | Acceso al contenido | Principal consideración de costo |
+| --- | --- | --- |
+| Hot | En línea y frecuente | Sin periodo mínimo de este tipo |
+| Cool | En línea y ocasional | 30 días para evitar el cargo anticipado |
+| Cold | En línea y poco frecuente | 90 días para evitar el cargo anticipado |
+| Archive | Requiere rehidratación | 180 días para evitar el cargo anticipado |
+
+> [!TIP]
+> Si exigen lectura inmediata, descarta Archive. Para archivar, comprueba también la redundancia de la cuenta. Son compatibles LRS, GRS y RA-GRS.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -135,4 +181,4 @@ flowchart TD
 
 Añade a Blob una línea de tiempo con niveles de acceso y una regla de ciclo de vida. Indica por separado qué protege al blob y qué protege al contenedor.
 
-Microsoft Learn · [Protección de blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/data-protection-overview) · [Ciclo de vida](https://learn.microsoft.com/es-es/azure/storage/blobs/lifecycle-management-overview) · [Recursos compartidos eliminados](https://learn.microsoft.com/es-es/azure/storage/files/storage-files-prevent-file-share-deletion) · [Instantáneas](https://learn.microsoft.com/es-es/azure/storage/files/storage-snapshots-files)
+Microsoft Learn · [Protección de blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/data-protection-overview) · [Ciclo de vida](https://learn.microsoft.com/es-es/azure/storage/blobs/lifecycle-management-overview) · [Recursos compartidos eliminados](https://learn.microsoft.com/es-es/azure/storage/files/storage-files-prevent-file-share-deletion) · [Instantáneas](https://learn.microsoft.com/es-es/azure/storage/files/storage-snapshots-files) · [Niveles y requisitos de Blob](https://learn.microsoft.com/es-es/azure/storage/blobs/access-tiers-overview)

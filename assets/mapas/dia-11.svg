@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="942" viewBox="0 0 1320 942" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 11 · Rutas de usuario</title>
-<desc id="resumen">Origen — Tabla asociada a la subred · Consultar rutas efectivas. Destino — IP de ejemplo · 10.2.1.8 · Buscar prefijos que coincidan. Elección — 10.2.0.0/16 es más específica · 0.0.0.0/0 cubre todo destino. Siguiente salto — ¿Adónde va el tráfico? · Verificar en Network Watcher</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Origen — Tabla asociada a la subred · Consultar rutas efectivas. Destino — IP de ejemplo · 10.2.1.8 · Buscar prefijos que coincidan. Elección — 10.2.0.0/16 es más específica · 0.0.0.0/0 cubre todo destino. Siguiente salto — ¿Adónde va el tráfico? · Verificar en Network Watcher. Destino 10.2.1.8 · Prefijos que coinciden · Decisión en cada escenario. Caso original · 10.2.0.0/16 y 0.0.0.0/0 · Gana /16 por ser más específica. Se añade otra UDR · También coincide 10.2.1.0/24 · Ahora gana /24 por su mayor longitud. Solo queda la ruta /0 · Únicamente 0.0.0.0/0 · Se usa la ruta predeterminada. Compara primero la longitud del prefijo. Una ruta de usuario /0 no sustituye automáticamente una ruta más específica.</desc>
+<rect width="1320" height="942" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -61,5 +61,28 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Rutas de</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">usuario</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 11</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Destino 10.2.1.8</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Prefijos que coinciden</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Decisión en cada escenario</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Caso original</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">10.2.0.0/16 y 0.0.0.0/0</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Gana /16 por ser más específica</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Se añade otra UDR</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">También coincide 10.2.1.0/24</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Ahora gana /24 por su mayor longitud</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Solo queda la ruta /0</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Únicamente 0.0.0.0/0</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Se usa la ruta predeterminada</text>
+<rect x="40" y="814" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 832 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="868" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="856" font-size="22" font-weight="500" fill="#0c4746">Compara primero la longitud del prefijo. Una ruta de usuario</text>
+<text x="270" y="881" font-size="22" font-weight="500" fill="#0c4746">/0 no sustituye automáticamente una ruta más específica.</text>
+</g>
 </g>
 </svg>

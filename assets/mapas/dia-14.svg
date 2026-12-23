@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 14 · Diagnóstico de red</title>
-<desc id="resumen">Azure Bastion — Acceder por RDP o SSH · VM sin IP pública propia. Resolución DNS — Consultar el nombre · Comprobar la IP devuelta. Network Watcher — Revisar el siguiente salto · Comprobar reglas de red. Conectividad — Monitor de conexión · Seguir los cambios en el tiempo</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Azure Bastion — Acceder por RDP o SSH · VM sin IP pública propia. Resolución DNS — Consultar el nombre · Comprobar la IP devuelta. Network Watcher — Revisar el siguiente salto · Comprobar reglas de red. Conectividad — Monitor de conexión · Seguir los cambios en el tiempo. Herramienta · Pregunta que responde · Resultado esperado. Azure Bastion · ¿Cómo administro la VM? · Sesión RDP o SSH. IP flow verify · ¿Una regla bloquea este flujo? · Decisión y regla de seguridad. Next hop · ¿Adónde se envía el paquete? · Tipo y dirección del siguiente salto. Connection Monitor · ¿Cuándo falla la conexión? · Historial de conectividad y latencia. Para un Bastion dedicado nuevo, reserva AzureBastionSubnet de tamaño /26 o mayor. La oferta Developer usa una arquitectura compartida.</desc>
+<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -58,5 +58,32 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Diagnóstico</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">de red</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 14</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Herramienta</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Pregunta que responde</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Resultado esperado</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Azure Bastion</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">¿Cómo administro la VM?</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Sesión RDP o SSH</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">IP flow verify</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">¿Una regla bloquea este flujo?</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Decisión y regla de seguridad</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Next hop</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">¿Adónde se envía el paquete?</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Tipo y dirección del siguiente salto</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">Connection Monitor</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">¿Cuándo falla la conexión?</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Historial de conectividad y latencia</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Para un Bastion dedicado nuevo, reserva AzureBastionSubnet de tamaño</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">/26 o mayor. La oferta Developer usa una arquitectura compartida.</text>
+</g>
 </g>
 </svg>

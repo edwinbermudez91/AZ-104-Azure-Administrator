@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 10 · Peering</title>
-<desc id="resumen">Requisitos — Rangos que no se solapen · Configurar ambos sentidos. Enlaces del caso — A se conecta con B · B se conecta con C. Alcance — El peering no es transitivo · Falta el enlace entre A y C. Conexión directa — Emparejar A con C · Comprobar rutas y permisos</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Requisitos — Rangos que no se solapen · Configurar ambos sentidos. Enlaces del caso — A se conecta con B · B se conecta con C. Alcance — El peering no es transitivo · Falta el enlace entre A y C. Conexión directa — Emparejar A con C · Comprobar rutas y permisos. Topología · Qué existe · Consecuencia para A y C. A y C emparejadas · Conexión directa · Revisar permisos y reglas de acceso. A con B y B con C · Dos pares distintos · Falta tránsito automático entre A y C. Tránsito por B · Dispositivo que reenvía tráfico · Configurar rutas de ida y vuelta. Rangos superpuestos · Direcciones en conflicto · Corregir rangos antes del peering de VNet. Dibuja solo los enlaces configurados. Si el caso exige inspección en B, revisa el reenvío y el retorno antes de proponer un enlace directo.</desc>
+<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -57,5 +57,33 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Peering</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 10</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Topología</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Qué existe</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Consecuencia para A y C</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">A y C emparejadas</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Conexión directa</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Revisar permisos y reglas de acceso</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">A con B y B con C</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Dos pares distintos</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Falta tránsito automático entre A y C</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Tránsito por B</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Dispositivo que reenvía tráfico</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Configurar rutas de ida y vuelta</text>
+<rect x="40" y="798" width="1240" height="68" fill="#ffffff"/>
+<text x="62" y="839" font-size="22" font-weight="700" fill="#164b92">Rangos superpuestos</text>
+<text x="374" y="839" font-size="22" font-weight="500" fill="#162e4b">Direcciones en conflicto</text>
+<text x="794" y="827" font-size="22" font-weight="500" fill="#162e4b">Corregir rangos antes</text>
+<text x="794" y="852" font-size="22" font-weight="500" fill="#162e4b">del peering de VNet</text>
+<rect x="40" y="882" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 900 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Dibuja solo los enlaces configurados. Si el caso exige inspección en</text>
+<text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">B, revisa el reenvío y el retorno antes de proponer un enlace directo.</text>
+</g>
 </g>
 </svg>

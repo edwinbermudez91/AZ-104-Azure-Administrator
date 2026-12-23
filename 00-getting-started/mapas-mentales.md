@@ -25,8 +25,8 @@ Los días siguen el orden del [plan de 28 días](study-plan.md). Los porcentajes
 | 0–4 | El primer día escribe las cinco preguntas centrales. Después, reconstruye de memoria una relación de ayer. Desde la segunda semana añade otra de hace siete días. | Una duda concreta que quieras resolver. |
 | 4–12 | Abre el tema del día, lee el caso y consulta la sección pertinente de Microsoft Learn al pie de la ficha. | Una frase que explique la decisión. |
 | 12–22 | Cierra la lectura y dibuja el caso. Usa una pregunta central y etiquetas cortas. | Un dibujo que puedas explicar en voz alta. |
-| 22–30 | Abre «Ver el mapa mental y comprobar mi respuesta». Compara relaciones y corrige el primer error. | Una flecha corregida o una razón para mantenerla. |
-| 30–36 | Oculta el modelo, resuelve la variante y anota qué cambió. | Una respuesta que puedas justificar sin mirar. |
+| 22–30 | Abre «Ver el mapa mental y comprobar mi respuesta». Lee la explicación y compara tu elección con la alternativa más cercana en la tabla. | El requisito que te hizo elegir una opción y descartar la otra. |
+| 30–36 | Lee el consejo de examen, oculta el mapa y resuelve la variante. | Una respuesta que puedas justificar sin mirar. |
 
 **Cómo elegir el dibujo.** Usa ramas para agrupar conceptos, una jerarquía para herencia, flechas para recorridos y una línea de tiempo para cambios. Si dudas entre servicios, dibuja dos caminos y escribe la condición que decide entre ellos. Si una rama exige otra explicación, pásala a una segunda hoja.
 

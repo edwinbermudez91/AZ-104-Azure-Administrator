@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 12 · DNS y acceso</title>
-<desc id="resumen">Service Endpoint — Dirección pública del servicio · Tráfico por la red de Azure. Private Endpoint — IP privada en la subred · Private Link hacia Blob. DNS privado — Zona vinculada a la VNet · Registro que apunta a la IP. Comprobación — Consultar desde la red cliente · Verificar la dirección obtenida</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Service Endpoint — Dirección pública del servicio · Tráfico por la red de Azure. Private Endpoint — IP privada en la subred · Private Link hacia Blob. DNS privado — Zona vinculada a la VNet · Registro que apunta a la IP. Comprobación — Consultar desde la red cliente · Verificar la dirección obtenida. Propiedad · Service Endpoint · Private Endpoint. Destino · IP pública del servicio · IP privada de la VNet. Control · Subred y regla de red del servicio · Conexión aprobada al subrecurso. DNS · Conserva la resolución pública · Debe devolver la IP privada al cliente. Ejemplo · Permitir una subred en Storage · Acceder a Blob por Private Link. Crear un punto privado deja intacto el acceso público de Storage. Si el caso exige acceso exclusivamente privado, restringe también el punto público.</desc>
+<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -60,5 +60,33 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">DNS y acceso</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 12</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Propiedad</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Service Endpoint</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Private Endpoint</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Destino</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">IP pública del servicio</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">IP privada de la VNet</text>
+<rect x="40" y="702" width="1240" height="68" fill="#ffffff"/>
+<text x="62" y="743" font-size="22" font-weight="700" fill="#164b92">Control</text>
+<text x="374" y="731" font-size="22" font-weight="500" fill="#162e4b">Subred y regla de</text>
+<text x="374" y="756" font-size="22" font-weight="500" fill="#162e4b">red del servicio</text>
+<text x="794" y="743" font-size="22" font-weight="500" fill="#162e4b">Conexión aprobada al subrecurso</text>
+<rect x="40" y="770" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="801" font-size="22" font-weight="700" fill="#164b92">DNS</text>
+<text x="374" y="801" font-size="22" font-weight="500" fill="#162e4b">Conserva la resolución pública</text>
+<text x="794" y="801" font-size="22" font-weight="500" fill="#162e4b">Debe devolver la IP privada al cliente</text>
+<rect x="40" y="818" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="849" font-size="22" font-weight="700" fill="#164b92">Ejemplo</text>
+<text x="374" y="849" font-size="22" font-weight="500" fill="#162e4b">Permitir una subred en Storage</text>
+<text x="794" y="849" font-size="22" font-weight="500" fill="#162e4b">Acceder a Blob por Private Link</text>
+<rect x="40" y="882" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 900 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Crear un punto privado deja intacto el acceso público de Storage. Si el caso</text>
+<text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">exige acceso exclusivamente privado, restringe también el punto público.</text>
+</g>
 </g>
 </svg>

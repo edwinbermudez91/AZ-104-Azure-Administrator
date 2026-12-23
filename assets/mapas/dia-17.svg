@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 17 · ARM y Bicep</title>
-<desc id="resumen">Definición — Parámetros de entrada · Recursos y dependencias. Compilación — Partir de un archivo Bicep · Obtener una plantilla ARM JSON. Implementación — ARM procesa la plantilla · Crea o actualiza los recursos. Descompilación — Pasar de JSON a Bicep · Revisar la conversión</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Definición — Parámetros de entrada · Recursos y dependencias. Compilación — Partir de un archivo Bicep · Obtener una plantilla ARM JSON. Implementación — ARM procesa la plantilla · Crea o actualiza los recursos. Descompilación — Pasar de JSON a Bicep · Revisar la conversión. Operación · Entrada · Resultado. build · Archivo Bicep · Genera una plantilla ARM en JSON. decompile · Plantilla ARM en JSON · Genera Bicep que debes revisar. what-if · Plantilla, parámetros y ámbito · Anticipa cambios sin aplicarlos. create · Plantilla, parámetros y ámbito · Ejecuta la implementación. Si te piden anticipar qué recursos cambiarán, usa what-if en el ámbito de destino. Compilar solo transforma el archivo.</desc>
+<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -57,5 +57,32 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">ARM y Bicep</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 17</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Operación</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Entrada</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Resultado</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">build</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Archivo Bicep</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Genera una plantilla ARM en JSON</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">decompile</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Plantilla ARM en JSON</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Genera Bicep que debes revisar</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">what-if</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Plantilla, parámetros y ámbito</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Anticipa cambios sin aplicarlos</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">create</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Plantilla, parámetros y ámbito</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Ejecuta la implementación</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si te piden anticipar qué recursos cambiarán, usa what-if en</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">el ámbito de destino. Compilar solo transforma el archivo.</text>
+</g>
 </g>
 </svg>

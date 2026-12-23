@@ -20,8 +20,8 @@ Antes de crear servidores o bases de datos en Azure, debes responder una pregunt
 
 ### Paso 1 · Microsoft Entra ID (Identidades: Usuarios, Grupos e Invitados)
 **Microsoft Entra ID** (antes llamado Azure Active Directory) es el sistema de identidades de Microsoft. Cada persona o aplicación tiene un identificador único:
-- **Usuarios Miembros (Member):** empleados internos de tu organización (`ana@miempresa.com`).
-- **Usuarios Invitados (Guest / B2B):** colaboradores externos que inician sesión con su propia cuenta.
+- **Member** indica una relación de miembro con el directorio. Suele corresponder a personal interno.
+- **Guest** indica una relación de invitado. En colaboración B2B, comprueba también qué proveedor autentica a la persona.
 - **Grupos (Seguridad y Microsoft 365):** en lugar de dar permisos persona por persona, asignas permisos a un grupo (ej. `Soporte-Tier1`) y metes o sacas usuarios de ese grupo.
 - **SSPR (Self-Service Password Reset):** permite a los usuarios restablecer su propia contraseña si tienen registrados sus métodos de verificación (teléfono, app Authenticator) y están incluidos en la directiva.
 
@@ -72,7 +72,7 @@ az lock create --name "no-borrar-prod" --lock-type CanNotDelete --resource-group
 ---
 
 ## ⚠️ Errores Típicos de Principiante
-1. **Confundir `Contributor` con `Owner`:** si necesitas asignar roles RBAC, `Contributor` fallará (`AuthorizationFailed`); necesitas `Owner` o `User Access Administrator`.
+1. **Asignar roles con Contributor** falla si ese es tu único rol. Comprueba si tienes permisos de asignación mediante Role Based Access Control Administrator, User Access Administrator u Owner en el ámbito necesario.
 2. **Creer que `CanNotDelete` bloquea modificaciones:** `CanNotDelete` solo impide borrar; para congelar cambios se usa `ReadOnly`.
 3. **Esperar que los Tags se hereden solos:** los recursos dentro de un Resource Group no heredan sus tags automáticamente sin una Policy de tipo `Modify` / `Append`.
 
@@ -95,6 +95,23 @@ az lock create --name "no-borrar-prod" --lock-type CanNotDelete --resource-group
 ![Mapa mental de Identidad y gobernanza](../assets/mapas/modulo-01.svg)
 
 [Abrir el mapa a tamaño completo](../assets/mapas/modulo-01.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+
+<!-- repaso:m01 -->
+### Cómo se relacionan los componentes
+
+Entra ID identifica a la persona o aplicación. Azure RBAC evalúa sus permisos en un ámbito. Azure Policy comprueba las propiedades de la solicitud y los bloqueos protegen las operaciones de administración. Una misma solicitud puede superar un control y fallar en otro.
+
+| Necesidad | Control | Decisión en un caso |
+| --- | --- | --- |
+| Dar acceso a Soporte | Azure RBAC | Asignar un rol al grupo en el ámbito mínimo |
+| Limitar regiones | Azure Policy con Deny | Rechazar un despliegue fuera de la lista |
+| Evitar el borrado | Bloqueo CanNotDelete | Permitir cambios y proteger el recurso |
+| Vigilar el gasto | Presupuesto con alerta | Avisar al alcanzar el umbral definido |
+
+> [!TIP]
+> Si un Owner puede crear otras VM pero falla solo en una región, revisa la directiva aplicada al ámbito antes de ampliar permisos.
+
+Microsoft Learn · [Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Azure Policy](https://learn.microsoft.com/es-es/azure/governance/policy/overview) · [Bloqueos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources) · [Presupuestos](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets)
 
 **¿Qué cambia al asignar un rol a la suscripción en lugar de asignarlo a un solo recurso?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 

@@ -27,6 +27,21 @@ Dos VM de la misma VNet necesitan comunicarse entre subredes. ¿Es obligatorio a
 
 **Pueden usar sus IP privadas.** Azure proporciona rutas entre subredes de la VNet. Revisa que las rutas efectivas y las reglas de seguridad permitan la comunicación.
 
+<!-- repaso:08 -->
+#### Cómo se relacionan los componentes
+
+El **prefijo CIDR** indica cuántos bits de una dirección pertenecen a la red. En una subred IPv4 de Azure, calcula 2 elevado a (32 menos el prefijo) y resta cinco direcciones reservadas. La interfaz de red recibe su IP privada de esa subred. Las cifras suponen una subred sin otras asignaciones.
+
+| Subred IPv4 | Direcciones totales | Direcciones utilizables |
+| --- | --- | --- |
+| 10.0.1.0/24 | 256 | 251, desde 10.0.1.4 hasta 10.0.1.254 |
+| 10.0.1.0/26 | 64 | 59, desde 10.0.1.4 hasta 10.0.1.62 |
+| 10.0.1.0/27 | 32 | 27, desde 10.0.1.4 hasta 10.0.1.30 |
+| 10.0.1.0/29 | 8 | 3, desde 10.0.1.4 hasta 10.0.1.6 |
+
+> [!TIP]
+> Para 28 interfaces con una IP cada una, una /27 se queda corta. Elige /26 si buscas la subred más pequeña que las admite.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -46,7 +61,7 @@ flowchart TD
 
 Añade un punto de entrada público para clientes de Internet sin asignar una IP pública a la VM de datos. Retoma el dibujo el día 13.
 
-Microsoft Learn · [Redes virtuales](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-overview) · [IP públicas](https://learn.microsoft.com/es-es/azure/virtual-network/ip-services/public-ip-addresses) · [Rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview)
+Microsoft Learn · [Redes virtuales](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-overview) · [IP públicas](https://learn.microsoft.com/es-es/azure/virtual-network/ip-services/public-ip-addresses) · [Rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview) · [Direcciones reservadas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-faq)
 
 ## Día 9
 
@@ -68,6 +83,21 @@ Una nueva conexión entrante está permitida en la subred y denegada en la NIC. 
 [Abrir el mapa del día 9 a tamaño completo](../assets/mapas/dia-09.svg)
 
 **Queda bloqueada en la NIC.** Para que pase una conexión nueva, los dos NSG asociados deben permitirla. Dentro de cada NSG se evalúa primero la regla coincidente con el número de prioridad más bajo.
+
+<!-- repaso:09 -->
+#### Cómo se relacionan los componentes
+
+Un **NSG** controla el tráfico mediante reglas. Cada regla compara origen, destino, puertos y protocolo. Un **ASG** agrupa interfaces por función para usarlas como origen o destino. Las prioridades se comparan dentro de cada NSG y en la misma dirección. Para una conexión nueva, todos los NSG del recorrido deben permitirla.
+
+| Escenario | Orden de evaluación | Resultado |
+| --- | --- | --- |
+| Entrada a una VM | Subred y después interfaz | Una denegación detiene el flujo |
+| Salida de una VM | Interfaz y después subred | Ambos NSG deben permitir la salida |
+| Mismo NSG | Permitir 100 y denegar 200 | Si ambas coinciden, gana permitir |
+| Dos NSG distintos | Subred permite e interfaz deniega | Se bloquea aunque la subred permita |
+
+> [!TIP]
+> Un NSG mantiene el estado de los flujos. Para comprobar una regla modificada, abre una conexión nueva. Una sesión previa puede seguir activa.
 
 <details>
 <summary>Ver también el diagrama del caso</summary>
@@ -112,6 +142,21 @@ Hay emparejamiento entre A y B, y entre B y C. ¿Qué conexión falta para comun
 
 **Falta emparejar A con C.** Los emparejamientos por sí solos no son transitivos. La línea punteada representa el enlace que falta.
 
+<!-- repaso:10 -->
+#### Cómo se relacionan los componentes
+
+El **emparejamiento** conecta dos redes por la infraestructura privada de Microsoft. Cada red tiene su propia configuración del enlace. Si A y C comparten una red central B, el tráfico entre ellas requiere una conexión directa o una ruta de tránsito diseñada expresamente. Permitir tráfico reenviado por sí solo no crea esa ruta.
+
+| Topología | Qué existe | Consecuencia para A y C |
+| --- | --- | --- |
+| A y C emparejadas | Conexión directa | Revisar permisos y reglas de acceso |
+| A con B y B con C | Dos pares distintos | Falta tránsito automático entre A y C |
+| Tránsito por B | Dispositivo que reenvía tráfico | Configurar rutas de ida y vuelta |
+| Rangos superpuestos | Direcciones en conflicto | Corregir rangos antes del peering de VNet |
+
+> [!TIP]
+> Dibuja solo los enlaces configurados. Si el caso exige inspección en B, revisa el reenvío y el retorno antes de proponer un enlace directo.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -152,6 +197,20 @@ Para 10.2.1.8 están activas dos rutas definidas por el usuario (UDR). Una cubre
 [Abrir el mapa del día 11 a tamaño completo](../assets/mapas/dia-11.svg)
 
 **Se elige 10.2.0.0/16.** Entre estas dos rutas gana el prefijo coincidente más largo. El siguiente salto indica hacia dónde se envía el tráfico. Las reglas de seguridad siguen siendo relevantes.
+
+<!-- repaso:11 -->
+#### Cómo se relacionan los componentes
+
+Una **UDR** es una ruta definida por el usuario en una tabla asociada a una subred. Azure combina rutas del sistema, rutas propagadas mediante BGP y rutas de usuario. Para un destino concreto, descarta primero los prefijos que no coinciden. En rutas ordinarias con igual prefijo, la preferencia es UDR, BGP y sistema. Las rutas del sistema para la VNet, el emparejamiento y los puntos de servicio tienen preferencia especial frente a rutas BGP.
+
+| Destino 10.2.1.8 | Prefijos que coinciden | Decisión en cada escenario |
+| --- | --- | --- |
+| Caso original | 10.2.0.0/16 y 0.0.0.0/0 | Gana /16 por ser más específica |
+| Se añade otra UDR | También coincide 10.2.1.0/24 | Ahora gana /24 por su mayor longitud |
+| Solo queda la ruta /0 | Únicamente 0.0.0.0/0 | Se usa la ruta predeterminada |
+
+> [!TIP]
+> Compara primero la longitud del prefijo. Una ruta de usuario /0 no sustituye automáticamente una ruta más específica.
 
 <details>
 <summary>Ver también el diagrama del caso</summary>
@@ -195,6 +254,21 @@ Una aplicación debe llegar a Blob mediante una IP privada asignada en la VNet. 
 
 **Punto de conexión privado.** Desde la red cliente, el nombre del servicio debe resolverse a la IP privada del punto. Con un punto de conexión de servicio, el destino conserva su dirección pública y el tráfico recorre la red troncal de Azure.
 
+<!-- repaso:12 -->
+#### Cómo se relacionan los componentes
+
+Un **punto de conexión de servicio** identifica la subred ante el servicio. Un **punto de conexión privado** crea una interfaz con IP privada para un recurso o subrecurso. En Storage, Blob y Files son destinos distintos. Comprueba qué nombre consulta la aplicación y qué IP obtiene desde su red.
+
+| Propiedad | Service Endpoint | Private Endpoint |
+| --- | --- | --- |
+| Destino | IP pública del servicio | IP privada de la VNet |
+| Control | Subred y regla de red del servicio | Conexión aprobada al subrecurso |
+| DNS | Conserva la resolución pública | Debe devolver la IP privada al cliente |
+| Ejemplo | Permitir una subred en Storage | Acceder a Blob por Private Link |
+
+> [!TIP]
+> Crear un punto privado deja intacto el acceso público de Storage. Si el caso exige acceso exclusivamente privado, restringe también el punto público.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -215,7 +289,7 @@ flowchart TD
 
 Dibuja una zona DNS privada y su vínculo a la VNet. Señala qué respuesta esperas dentro de la red y qué revisarías si todavía aparece una IP pública.
 
-Microsoft Learn · [Puntos de servicio](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-service-endpoints-overview) · [Puntos privados](https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview) · [DNS privado](https://learn.microsoft.com/es-es/azure/dns/private-dns-overview) · [Azure DNS](https://learn.microsoft.com/es-es/azure/dns/dns-overview)
+Microsoft Learn · [Puntos de servicio](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-service-endpoints-overview) · [Puntos privados](https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview) · [DNS privado](https://learn.microsoft.com/es-es/azure/dns/private-dns-overview) · [Azure DNS](https://learn.microsoft.com/es-es/azure/dns/dns-overview) · [Acceso privado a Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints)
 
 ## Día 13
 
@@ -238,6 +312,20 @@ El sondeo declara que la VM 2 no está disponible y que la VM 1 está sana. ¿A 
 
 **A la VM 1.** El sondeo determina qué instancias pueden recibir nuevas conexiones. Si falla una comprobación, revisa el servicio, el puerto del sondeo y las reglas de red.
 
+<!-- repaso:13 -->
+#### Cómo se relacionan los componentes
+
+Una **regla** relaciona la IP y el puerto de entrada con un grupo de servidores y un puerto de destino. El **sondeo** determina qué instancias están disponibles para conexiones nuevas. Si un servidor queda fuera, comprueba el puerto del sondeo, la respuesta del servicio y las reglas de seguridad.
+
+| Servicio | Qué examina | Cuándo elegirlo |
+| --- | --- | --- |
+| Load Balancer público | TCP o UDP con IP frontal pública | Conexiones desde Internet |
+| Load Balancer interno | TCP o UDP con IP frontal privada | Repartir tráfico de una red privada |
+| Application Gateway | HTTP o HTTPS de capa 7 | Elegir el destino según la ruta web |
+
+> [!TIP]
+> Si /api y /imagenes deben ir a grupos diferentes por la misma IP y puerto, se necesita interpretar la URL. Considera Application Gateway.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -258,7 +346,7 @@ flowchart TD
 
 Cambia la IP frontal pública por una privada para dibujar un balanceador interno. Explica qué cambia para los clientes y qué función mantiene el sondeo.
 
-Microsoft Learn · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview) · [Sondeos de estado](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-custom-probe-overview)
+Microsoft Learn · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview) · [Sondeos de estado](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-custom-probe-overview) · [Opciones de equilibrio de carga](https://learn.microsoft.com/es-es/azure/architecture/guide/technology-choices/load-balancing-overview)
 
 ## Día 14
 
@@ -281,6 +369,21 @@ Necesitas administrar una VM sin IP pública propia y observar a lo largo del ti
 
 **Azure Bastion para la sesión administrativa y Monitor de conexión para el seguimiento.** Si buscas explicar una ruta concreta, consulta el siguiente salto en Network Watcher.
 
+<!-- repaso:14 -->
+#### Cómo se relacionan los componentes
+
+**Bastion** permite iniciar sesiones administrativas por RDP o SSH con la IP privada de la VM. **Network Watcher** ayuda a localizar fallos de conectividad. Distingue una comprobación puntual del seguimiento continuo. Una sesión administrativa correcta tampoco confirma que el puerto de la aplicación esté disponible.
+
+| Herramienta | Pregunta que responde | Resultado esperado |
+| --- | --- | --- |
+| Azure Bastion | ¿Cómo administro la VM? | Sesión RDP o SSH |
+| IP flow verify | ¿Una regla bloquea este flujo? | Decisión y regla de seguridad |
+| Next hop | ¿Adónde se envía el paquete? | Tipo y dirección del siguiente salto |
+| Connection Monitor | ¿Cuándo falla la conexión? | Historial de conectividad y latencia |
+
+> [!TIP]
+> Para un Bastion dedicado nuevo, reserva AzureBastionSubnet de tamaño /26 o mayor. La oferta Developer usa una arquitectura compartida.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -302,4 +405,4 @@ flowchart LR
 
 Recupera el dibujo del día 8. Si una aplicación falla por nombre, marca dónde comprobar DNS, ruta, NSG y puerto de destino. Identifica la primera comprobación que harías y justifícala.
 
-Microsoft Learn · [Azure Bastion](https://learn.microsoft.com/es-es/azure/bastion/bastion-overview) · [Network Watcher](https://learn.microsoft.com/es-es/azure/network-watcher/network-watcher-overview) · [Monitor de conexión](https://learn.microsoft.com/es-es/azure/network-watcher/connection-monitor-overview)
+Microsoft Learn · [Azure Bastion](https://learn.microsoft.com/es-es/azure/bastion/bastion-overview) · [Network Watcher](https://learn.microsoft.com/es-es/azure/network-watcher/network-watcher-overview) · [Monitor de conexión](https://learn.microsoft.com/es-es/azure/network-watcher/connection-monitor-overview) · [Configuración de Bastion](https://learn.microsoft.com/es-es/azure/bastion/configuration-settings)

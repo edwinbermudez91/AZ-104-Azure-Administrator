@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1038" viewBox="0 0 1320 1038" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 05 · Redundancia</title>
-<desc id="resumen">LRS — Un centro de datos · Una región. ZRS — Varias zonas · Una región. GRS — Copia local en la primaria · Réplica en otra región. GZRS — Varias zonas en la primaria · Réplica en otra región</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">LRS — Un centro de datos · Una región. ZRS — Varias zonas · Una región. GRS — Copia local en la primaria · Réplica en otra región. GZRS — Varias zonas en la primaria · Réplica en otra región. Opción · Región primaria · Región secundaria. LRS · Copias en un centro de datos · Sin réplica regional. ZRS · Copias síncronas entre zonas · Sin réplica regional. GRS · Copias locales como LRS · Réplica asíncrona con LRS. GZRS · Copias entre zonas como ZRS · Réplica asíncrona con LRS. RA-GRS y RA-GZRS · Igual que GRS o GZRS · Lectura antes de la conmutación. Si piden tolerar la pérdida de una zona y leer en la secundaria sin conmutar, busca RA-GZRS y comprueba que el servicio lo admita.</desc>
+<rect width="1320" height="1038" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -56,5 +56,36 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Redundancia</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 05</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Opción</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Región primaria</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Región secundaria</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">LRS</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Copias en un centro de datos</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Sin réplica regional</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">ZRS</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Copias síncronas entre zonas</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Sin réplica regional</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">GRS</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Copias locales como LRS</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Réplica asíncrona con LRS</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">GZRS</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Copias entre zonas como ZRS</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Réplica asíncrona con LRS</text>
+<rect x="40" y="846" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="877" font-size="22" font-weight="700" fill="#164b92">RA-GRS y RA-GZRS</text>
+<text x="374" y="877" font-size="22" font-weight="500" fill="#162e4b">Igual que GRS o GZRS</text>
+<text x="794" y="877" font-size="22" font-weight="500" fill="#162e4b">Lectura antes de la conmutación</text>
+<rect x="40" y="910" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 928 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="964" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="952" font-size="22" font-weight="500" fill="#0c4746">Si piden tolerar la pérdida de una zona y leer en la secundaria</text>
+<text x="270" y="977" font-size="22" font-weight="500" fill="#0c4746">sin conmutar, busca RA-GZRS y comprueba que el servicio lo admita.</text>
+</g>
 </g>
 </svg>

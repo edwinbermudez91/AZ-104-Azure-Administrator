@@ -113,7 +113,9 @@ flowchart LR
 
 ## 🧠 Mapas mentales del AZ-104
 
-Abre uno de los **5 resúmenes** o elige el número del día para ver uno de los **24 mapas por tema**. Los archivos SVG se pueden ampliar y consultar sin conexión con una copia local del repositorio.
+Abre uno de los **5 resúmenes** o elige el día para ver uno de los **24 mapas por tema**. Cada SVG incluye una tabla comparativa y un consejo para el examen. Puedes ampliar los mapas y consultarlos sin conexión con una copia local del repositorio.
+
+En **Practicar**, intenta resolver el caso y despliega la respuesta para leer cómo se relacionan los componentes. Después cambia un requisito y usa la tabla para explicar si mantendrías tu elección. Por ejemplo, en el [día 5](./02-storage/mapas.md#día-5) compara qué cambia si necesitas leer la réplica secundaria antes de conmutar.
 
 | Mapa del módulo | Mapas por día | Casos y fuentes de Microsoft Learn |
 | --- | --- | --- |

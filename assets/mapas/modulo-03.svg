@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1038" viewBox="0 0 1320 1038" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · MÓDULO 03 · Cómputo</title>
-<desc id="resumen">Máquinas virtuales — Tamaño, discos y red · Zonas y escalado con VMSS. Infraestructura — Bicep describe recursos · ARM gestiona el despliegue. App Service — El plan aporta capacidad · Las ranuras separan versiones. Contenedores — ACR guarda imágenes · ACI o Container Apps las ejecutan</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Máquinas virtuales — Tamaño, discos y red · Zonas y escalado con VMSS. Infraestructura — Bicep describe recursos · ARM gestiona el despliegue. App Service — El plan aporta capacidad · Las ranuras separan versiones. Contenedores — ACR guarda imágenes · ACI o Container Apps las ejecutan. Necesidad · Servicio · Qué administras. Controlar el sistema · Virtual Machines · Sistema operativo, discos y aplicaciones. Escalar varias VM · VM Scale Sets · Capacidad, distribución y escalado. Publicar una API web · App Service · Aplicación, plan y ranuras. Ejecutar una tarea · Container Instances · Grupo de contenedores y recursos. Reaccionar a eventos · Container Apps · Reglas de escalado y réplicas. Distingue almacenar la imagen de ejecutarla. Si el número de réplicas depende de mensajes en una cola, busca escalado por eventos.</desc>
+<rect width="1320" height="1038" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -58,5 +58,36 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Cómputo</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">MÓDULO 03</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Necesidad</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Servicio</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Qué administras</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Controlar el sistema</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Virtual Machines</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Sistema operativo, discos y aplicaciones</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Escalar varias VM</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">VM Scale Sets</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Capacidad, distribución y escalado</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Publicar una API web</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">App Service</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Aplicación, plan y ranuras</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">Ejecutar una tarea</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Container Instances</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Grupo de contenedores y recursos</text>
+<rect x="40" y="846" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="877" font-size="22" font-weight="700" fill="#164b92">Reaccionar a eventos</text>
+<text x="374" y="877" font-size="22" font-weight="500" fill="#162e4b">Container Apps</text>
+<text x="794" y="877" font-size="22" font-weight="500" fill="#162e4b">Reglas de escalado y réplicas</text>
+<rect x="40" y="910" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 928 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="964" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="952" font-size="22" font-weight="500" fill="#0c4746">Distingue almacenar la imagen de ejecutarla. Si el número de réplicas</text>
+<text x="270" y="977" font-size="22" font-weight="500" fill="#0c4746">depende de mensajes en una cola, busca escalado por eventos.</text>
+</g>
 </g>
 </svg>

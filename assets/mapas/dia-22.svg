@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 22 · Azure Monitor</title>
-<desc id="resumen">Métricas — Valores a lo largo del tiempo · ¿Cuánto se usó la CPU?. Actividad — Operaciones de administración · ¿Quién eliminó la VM?. Registros — Operaciones del servicio · Elegir categorías y destino. Análisis — Consultar en Log Analytics · Explorar las vistas de Insights</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Métricas — Valores a lo largo del tiempo · ¿Cuánto se usó la CPU?. Actividad — Operaciones de administración · ¿Quién eliminó la VM?. Registros — Operaciones del servicio · Elegir categorías y destino. Análisis — Consultar en Log Analytics · Explorar las vistas de Insights. Pregunta · Fuente · Dato que buscas. ¿Hubo saturación? · Métrica de CPU · Promedio o máximo en el periodo. ¿Quién borró la VM? · Registro de actividad · Autor, operación y resultado. ¿Falló la lectura? · Registros de recursos de Blob · Solicitud y código de respuesta. ¿Hay un patrón? · Log Analytics · Eventos agrupados con KQL. El registro de actividad se conserva 90 días en Azure. Para investigar periodos más largos, configura antes la exportación y la retención de destino.</desc>
+<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -59,5 +59,32 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Azure Monitor</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 22</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Pregunta</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Fuente</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Dato que buscas</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">¿Hubo saturación?</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Métrica de CPU</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Promedio o máximo en el periodo</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">¿Quién borró la VM?</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Registro de actividad</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Autor, operación y resultado</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">¿Falló la lectura?</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Registros de recursos de Blob</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Solicitud y código de respuesta</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">¿Hay un patrón?</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Log Analytics</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Eventos agrupados con KQL</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">El registro de actividad se conserva 90 días en Azure. Para investigar</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">periodos más largos, configura antes la exportación y la retención de destino.</text>
+</g>
 </g>
 </svg>

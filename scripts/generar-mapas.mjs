@@ -1,7 +1,8 @@
 // Ejecuta node scripts/generar-mapas.mjs desde cualquier directorio.
 // Cada mapa tiene un tema central y cuatro ramas con dos ideas cada una.
-// Las referencias de Microsoft Learn están en las fichas mapas.md de cada módulo.
-import { mkdirSync, writeFileSync } from 'node:fs';
+// Las tablas y los consejos se editan en README.md y mapas.md junto a cada
+// marcador «repaso». Así se mantiene una sola versión del contenido de examen.
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const destino = new URL('../assets/mapas/', import.meta.url);
 mkdirSync(destino, { recursive: true });
@@ -228,6 +229,56 @@ ${rotulo(nombre, x, y, color, 22, 19, 700)}
 </g>`;
 }
 
+function leerRepasos() {
+  const raiz = new URL('../', import.meta.url);
+  const fichas = new Map();
+  for (const carpeta of readdirSync(raiz).filter(n => /^0[1-5]-/.test(n))) {
+    for (const archivo of ['README.md', 'mapas.md']) {
+      const md = readFileSync(new URL(carpeta + '/' + archivo, raiz), 'utf8');
+      for (const parte of md.split('<!-- repaso:').slice(1)) {
+        const id = parte.split(' -->')[0];
+        const seccion = parte.split(/\n(?:<details>|Microsoft Learn · )/)[0];
+        const tabla = seccion.match(/(?:^\| .*\|\n)+/m)?.[0];
+        const consejo = seccion.match(/^> \[!TIP\]\n> (.+)$/m)?.[1];
+        if (!tabla || !consejo || fichas.has(id)) throw Error('Revisa la ficha ' + id);
+        const filas = tabla.trim().split('\n').filter((_, i) => i !== 1)
+          .map(f => f.slice(1, -1).split('|').map(c => c.trim()));
+        if (filas.length < 3 || filas.some(f => f.length !== 3)) throw Error('Tabla inválida en ' + id);
+        fichas.set(id, { filas, consejo });
+      }
+    }
+  }
+  return fichas;
+}
+
+function dibujarRepaso({ filas, consejo }) {
+  const columnas = [62, 374, 794];
+  const limites = [23, 33, 40];
+  let y = 606;
+  const contenido = filas.map((fila, i) => {
+    const alto = fila.some((celda, j) => celda.length > limites[j]) ? 68 : 48;
+    const fondo = i === 0 ? '#19395e' : i % 2 ? '#edf3fa' : '#ffffff';
+    const texto = fila.map((celda, j) => {
+      const color = i === 0 ? '#ffffff' : j === 0 ? '#164b92' : '#162e4b';
+      return rotulo(celda, columnas[j], y + alto / 2, color, 22, limites[j], i && j ? 500 : 700);
+    });
+    const grupo = `<rect x="40" y="${y}" width="1240" height="${alto}" fill="${fondo}"/>`;
+    y += alto;
+    return grupo + '\n' + texto.join('\n');
+  });
+  y += 16;
+  contenido.push(`<rect x="40" y="${y}" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 ${y+18} v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="${y+54}" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+${rotulo(consejo, 270, y+47, '#0c4746', 22, 84)}`);
+  return {
+    alto: y + 128,
+    svg: '<g text-anchor="start">\n' + contenido.join('\n') + '\n</g>',
+    descripcion: filas.map(f => f.join(' · ')).join('. ') + '. ' + consejo,
+  };
+}
+
+const repasos = leerRepasos();
 for (const bloque of mapas.trim().split(/\n\n/)) {
   const [[id, tema], ...ideas] = bloque.split('\n').map(l => l.split(' | '));
   if (ideas.length !== ramas.length || ideas.some(r => r.length !== 3)) throw Error(tema);
@@ -235,11 +286,13 @@ for (const bloque of mapas.trim().split(/\n\n/)) {
   const numero = id.slice(-2);
   const titulo = general ? 'MÓDULO ' + numero : 'DÍA ' + numero;
   const archivo = (general ? 'modulo-' : 'dia-') + numero + '.svg';
+  if (!repasos.has(id)) throw Error('Falta la ficha ' + id);
+  const repaso = dibujarRepaso(repasos.get(id));
   const resumen = ideas.map(([nombre, a, b]) => nombre + ' — ' + a + ' · ' + b).join('. ');
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="${repaso.alto}" viewBox="0 0 1320 ${repaso.alto}" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · ${titulo} · ${escapar(tema)}</title>
-<desc id="resumen">${escapar(resumen)}</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">${escapar(resumen + '. ' + repaso.descripcion)}</desc>
+<rect width="1320" height="${repaso.alto}" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 ${ideas.map((idea, i) => dibujarRama(idea, ramas[i])).join('\n')}
 <circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
@@ -247,6 +300,7 @@ ${ideas.map((idea, i) => dibujarRama(idea, ramas[i])).join('\n')}
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 ${rotulo(tema, 660, 311, '#ffffff', tema.length > 13 ? 25 : 29, 13, 700)}
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">${titulo}</text>
+${repaso.svg}
 </g>
 </svg>\n`;
   writeFileSync(new URL(archivo, destino), svg);

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 04 · Acceso a Storage</title>
-<desc id="resumen">Red — ¿Desde dónde llega la solicitud? · Reglas del firewall. Autorización — Rol de acceso a datos · Clave de cuenta o SAS. Firma SAS — Recursos y permisos · Inicio y vencimiento. Azure Files — Permisos del recurso compartido · Permisos del archivo</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Red — ¿Desde dónde llega la solicitud? · Reglas del firewall. Autorización — Rol de acceso a datos · Clave de cuenta o SAS. Firma SAS — Recursos y permisos · Inicio y vencimiento. Azure Files — Permisos del recurso compartido · Permisos del archivo. Método · Cómo se autoriza · Cuándo distinguirlo. Entra ID y RBAC · Identidad con un rol de datos · Acceso habitual con permisos por ámbito. SAS de delegación · Clave de delegación con Entra ID · Acceso temporal sin dar la clave de cuenta. SAS de servicio · Clave de cuenta para un servicio · Admite directiva de acceso almacenada. SAS de cuenta · Firma con clave de cuenta · Puede abarcar varios servicios. Si necesitas cambiar la vigencia de varias SAS mediante una directiva almacenada, elige SAS de servicio y vincúlalas a esa directiva.</desc>
+<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -55,5 +55,33 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Acceso a</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">Storage</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 04</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Método</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Cómo se autoriza</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Cuándo distinguirlo</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Entra ID y RBAC</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Identidad con un rol de datos</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Acceso habitual con permisos por ámbito</text>
+<rect x="40" y="702" width="1240" height="68" fill="#ffffff"/>
+<text x="62" y="743" font-size="22" font-weight="700" fill="#164b92">SAS de delegación</text>
+<text x="374" y="743" font-size="22" font-weight="500" fill="#162e4b">Clave de delegación con Entra ID</text>
+<text x="794" y="731" font-size="22" font-weight="500" fill="#162e4b">Acceso temporal sin</text>
+<text x="794" y="756" font-size="22" font-weight="500" fill="#162e4b">dar la clave de cuenta</text>
+<rect x="40" y="770" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="801" font-size="22" font-weight="700" fill="#164b92">SAS de servicio</text>
+<text x="374" y="801" font-size="22" font-weight="500" fill="#162e4b">Clave de cuenta para un servicio</text>
+<text x="794" y="801" font-size="22" font-weight="500" fill="#162e4b">Admite directiva de acceso almacenada</text>
+<rect x="40" y="818" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="849" font-size="22" font-weight="700" fill="#164b92">SAS de cuenta</text>
+<text x="374" y="849" font-size="22" font-weight="500" fill="#162e4b">Firma con clave de cuenta</text>
+<text x="794" y="849" font-size="22" font-weight="500" fill="#162e4b">Puede abarcar varios servicios</text>
+<rect x="40" y="882" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 900 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Si necesitas cambiar la vigencia de varias SAS mediante una directiva</text>
+<text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">almacenada, elige SAS de servicio y vincúlalas a esa directiva.</text>
+</g>
 </g>
 </svg>

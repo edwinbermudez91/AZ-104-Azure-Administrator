@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 02 · Azure RBAC</title>
-<desc id="resumen">¿Quién? — Usuario o grupo · Ejemplo · Soporte. ¿Qué? — El rol define los permisos · Reader permite consultar. ¿Dónde? — Ámbito de la asignación · Grupo de recursos Web. Herencia — La VM de Web hereda el rol · Datos queda fuera del ámbito</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">¿Quién? — Usuario o grupo · Ejemplo · Soporte. ¿Qué? — El rol define los permisos · Reader permite consultar. ¿Dónde? — Ámbito de la asignación · Grupo de recursos Web. Herencia — La VM de Web hereda el rol · Datos queda fuera del ámbito. Rol integrado · Gestión de recursos · Asignación de roles de Azure. Reader · Consulta la configuración · Sin permiso para asignar roles. Contributor · Crea, modifica y elimina recursos · Sin permiso para asignar roles. Administrador de RBAC · Administra acceso con Azure RBAC · Puede asignar roles en su ámbito. Owner · Administra recursos y acceso · Puede asignar roles en su ámbito. Un rol más limitado en un recurso no anula otro heredado. Suma las asignaciones directas y las recibidas por grupos.</desc>
+<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -57,5 +57,32 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Azure RBAC</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 02</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Rol integrado</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Gestión de recursos</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Asignación de roles de Azure</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Reader</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Consulta la configuración</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Sin permiso para asignar roles</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Contributor</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Crea, modifica y elimina recursos</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Sin permiso para asignar roles</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Administrador de RBAC</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Administra acceso con Azure RBAC</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Puede asignar roles en su ámbito</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">Owner</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Administra recursos y acceso</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Puede asignar roles en su ámbito</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Un rol más limitado en un recurso no anula otro heredado.</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">Suma las asignaciones directas y las recibidas por grupos.</text>
+</g>
 </g>
 </svg>

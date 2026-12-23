@@ -37,17 +37,17 @@ az storage account create \
 | Redundancia | Copias | Qué fallo tolera | Cuándo usarla |
 | :--- | :---: | :--- | :--- |
 | **LRS** (*Locally Redundant*) | 3 | Fallo de disco o rack dentro de **1 datacenter** | Labs, dev/test o datos reconstruibles (más barata). |
-| **ZRS** (*Zone-Redundant*) | 3 | Caída completa de **1 Availability Zone** (edificio) | Producción crítica dentro de la misma región. |
-| **GRS** (*Geo-Redundant*) | 6 | Caída de **toda una región** (3 LRS local + 3 en región par) | Continuidad regional / desastres naturales. |
-| **GZRS** (*Geo-Zone-Redundant*) | 6 | Caída de zona **y** caída de región (3 ZRS + 3 en región par) | Máxima disponibilidad y durabilidad. |
+| **ZRS** | 3 | Interrupción de una zona de la región primaria | Mantener acceso ante fallos de zona. |
+| **GRS** | 6 | Réplica asíncrona en otra región | Recuperar el servicio tras una conmutación regional. |
+| **GZRS** | 6 | Distribución por zonas y réplica geográfica asíncrona | Combinar protección zonal con recuperación regional. |
 
 *(Nota: las variantes **RA-GRS** y **RA-GZRS** añaden acceso de **solo lectura** a la región secundaria sin esperar un failover).*
 
 ### Paso 3 · Servicios y Capas de Acceso en Blob Storage
 Dentro de **Blob Storage** creas **Containers** (carpetas raíz) y subes **Blobs** (archivos). Para ahorrar costos, cada blob tiene un **Access Tier**:
 - **Hot:** archivos que lees todos los días (almacenamiento más caro, lectura muy barata).
-- **Cool (mín. 30 días) / Cold (mín. 90 días):** respaldos recientes o logs que casi no abres.
-- **Archive (mín. 180 días):** archivos históricos/legales; **no se pueden leer al instante** (requieren *rehidratación*, que tarda horas).
+- **Cool y Cold** mantienen los datos en línea. En cuentas estándar de uso general v2, eliminarlos antes de 30 o 90 días, respectivamente, puede generar cargos.
+- **Archive** requiere rehidratación para leer el contenido. Eliminar o cambiar de nivel antes de 180 días puede generar un cargo por eliminación anticipada.
 - **Lifecycle Management:** reglas automáticas para mover blobs de *Hot → Cool → Archive → Delete* según su antigüedad.
 
 ### Paso 4 · Seguridad y Control de Acceso (¡Clave en AZ-104!)
@@ -56,7 +56,7 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
 2. **Capa de Autorización (¿Cómo te identificas?):**
    - **Access Keys (Llaves compartidas):** dan **control total** sobre toda la cuenta (evita compartirlas).
    - **SAS (Shared Access Signature):** un enlace temporal firmado con fecha de expiración, permisos limitados (ej. solo `Read`) e IP opcional.
-   - **Microsoft Entra ID + RBAC de datos:** la opción más segura. *Ojo:* el rol `Reader` solo deja ver la cuenta en el Portal; para leer archivos necesitas un rol de datos como **`Storage Blob Data Reader`** o **`Storage Blob Data Contributor`**.
+   - **Microsoft Entra ID y roles de datos** permiten limitar el acceso por ámbito. Para leer el contenido de blobs usa Storage Blob Data Reader. Para Azure Files con SMB comprueba los permisos del recurso compartido y los del sistema de archivos.
 
 ### Paso 5 · Protección contra Borrado Accidental
 - **Soft Delete (Blobs / Containers / File Shares):** envía lo borrado a una "papelera" durante X días (ej. 7–365) para poder restaurarlo.
@@ -66,9 +66,9 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
 ---
 
 ## ⚠️ Errores Típicos de Principiante
-1. **Dar rol `Contributor` y no poder ver blobs con Entra ID:** `Contributor` es plano de administración; para leer/subir blobs se requiere `Storage Blob Data Contributor` o `Reader`.
+1. **Confundir administración y acceso a los datos.** Para leer blobs con Entra ID puedes usar Storage Blob Data Reader. Para subirlos, Storage Blob Data Contributor incluye escritura. Reader y Contributor por sí solos no conceden esos permisos de datos mediante Entra ID.
 2. **Poner mayúsculas o guiones en el nombre de la Storage Account:** Azure rechazará el comando inmediatamente.
-3. **Intentar leer un blob en capa `Archive`:** primero debes cambiarlo a `Hot` o `Cool` (*rehydrate*).
+3. **Intentar leer un blob archivado de inmediato.** Primero rehidrátalo a un nivel en línea compatible y espera a que finalice el proceso.
 
 ---
 
@@ -89,6 +89,24 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
 ![Mapa mental de Almacenamiento](../assets/mapas/modulo-02.svg)
 
 [Abrir el mapa a tamaño completo](../assets/mapas/modulo-02.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+
+<!-- repaso:m02 -->
+### Cómo se relacionan los componentes
+
+La **cuenta** agrupa servicios y permite configurar la red y la redundancia. Blob organiza objetos en contenedores. Files ofrece recursos compartidos. Primero identifica qué consume la aplicación. Después comprueba cómo debe acceder y qué tipo de pérdida necesitas cubrir.
+
+| Requisito | Componente | Pista para decidir |
+| --- | --- | --- |
+| Objetos por HTTP | Blob Storage | Contenedores, blobs y niveles de acceso |
+| Carpeta compartida | Azure Files | Acceso mediante SMB o NFS compatible |
+| Fallo de una zona | ZRS o GZRS | Copias en zonas de la región primaria |
+| Sobrescritura | Versiones de blobs | Recuperar el contenido anterior |
+| Borrado accidental | Eliminación temporal | Restaurar antes de vencer la retención |
+
+> [!TIP]
+> Una réplica también puede reflejar un borrado. Para volver al estado de ayer, busca una versión, una instantánea o una copia disponible.
+
+Microsoft Learn · [Redundancia](https://learn.microsoft.com/es-es/azure/storage/common/storage-redundancy) · [Protección de blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/data-protection-overview) · [Instantáneas de Files](https://learn.microsoft.com/es-es/azure/storage/files/storage-snapshots-files)
 
 **¿Qué opción protege los datos si se pierde una zona y cuál permite recuperarlos si se borran?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 

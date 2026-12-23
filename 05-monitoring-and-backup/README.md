@@ -21,7 +21,7 @@ Desplegar servicios es solo la mitad del trabajo: un administrador de Azure debe
 
 ### Paso 1 · Los 3 Tipos de Datos en Azure Monitor
 Cuando investigues un incidente, distingue siempre qué señal necesitas:
-1. **Metrics (Métricas):** series numéricas ligeras tomadas cada minuto (ej. `% CPU`, `Bytes de red`). Ideales para gráficas rápidas y alertas casi en tiempo real.
+1. **Métricas** son series numéricas, como porcentaje de CPU o bytes de red. Comprueba el intervalo disponible y la agregación elegida.
 2. **Activity Log (Registro de actividad):** guarda durante **90 días** eventos del plano de control (*¿quién creó, modificó o eliminó un recurso?*). Para guardarlo más tiempo, envíalo a un **Log Analytics Workspace** mediante **Diagnostic Settings**.
 3. **Logs (Log Analytics Workspace):** almacena registros detallados de sistema operativo, aplicaciones y auditoría, que consultas con **KQL (Kusto Query Language)**.
 
@@ -45,14 +45,14 @@ Una alerta en Azure Monitor tiene **2 piezas separadas**:
 - **Alert Rule (Regla):** define el recurso objetivo, la condición (ej. `CPU > 85% durante 5 minutos`) y la severidad (`Sev 0` a `Sev 4`).
 - **Action Group (Grupo de acciones):** define **qué hacer** cuando salta la alerta (enviar email, SMS, llamada, Webhook, Logic App o Azure Function). Puedes reutilizar un mismo Action Group en decenas de alertas.
 
-### Paso 4 · Azure Backup (Recovery Services Vault)
-**Azure Backup** protege VMs, discos, Azure Files y bases de datos guardando **puntos de recuperación** en un **Recovery Services Vault** (con redundancia LRS, ZRS o GRS):
-- **RPO (Recovery Point Objective):** ¿cuántos datos puedes permitirte perder en tiempo? (ej. copia diaria = RPO 24h).
+### Paso 4 · Azure Backup y elección del almacén
+Azure Backup usa un **almacén de Recovery Services** para las VM de Azure y Azure Files. Para la protección independiente de discos administrados y de blobs compatibles, usa un **almacén de Backup**.
+- **RPO (Recovery Point Objective)** expresa cuánta pérdida de datos se considera aceptable en unidades de tiempo. Verifica la frecuencia de las copias y cuándo se completó la última.
 - **RTO (Recovery Time Objective):** ¿cuánto tiempo máximo puede estar caído el servicio mientras restauras?
-- **Soft Delete en Backup:** protege las copias de seguridad contra borrado malicioso (ransomware) manteniéndolas 14 días extra incluso si alguien borra el backup.
+- La [eliminación temporal de Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-azure-security-feature-cloud) conserva las copias eliminadas durante 14 días de forma predeterminada. Puedes configurar el periodo entre 14 y 180 días.
 
 ### Paso 5 · Azure Site Recovery (ASR — Continuidad de Negocio)
-Si cae una **región entera**, **Azure Backup** restaura datos pero puede tardar; **Azure Site Recovery** replica continuamente tus VMs hacia una región secundaria para hacer **failover** y levantar el servicio en minutos (**RPO y RTO muy bajos**).
+Azure Site Recovery replica las cargas protegidas y permite conmutar a la región de destino. Mide el tiempo de recuperación y la antigüedad del punto utilizado en un simulacro para comprobar si cumples el RTO y el RPO.
 - **Test Failover:** prueba el plan de desastre en una red aislada **sin afectar producción**.
 
 ---
@@ -60,7 +60,7 @@ Si cae una **región entera**, **Azure Backup** restaura datos pero puede tardar
 ## ⚠️ Errores Típicos de Principiante
 1. **Confundir `Azure Backup` con `Azure Site Recovery`:** si necesitas recuperar un archivo borrado hace 10 días → **Backup**; si necesitas seguir operando en otra región ante un desastre → **Site Recovery**.
 2. **Olvidar configurar `Diagnostic Settings`:** el *Activity Log* solo retiene 90 días por defecto y los recursos no envían sus métricas/logs detallados a Log Analytics automáticamente hasta activar Diagnostic Settings.
-3. **Intentar borrar un Recovery Services Vault con backups activos o Soft Delete encendido:** primero debes detener protecciones y deshabilitar/purgar elementos protegidos.
+3. **Confundir retención con eliminación temporal.** La primera determina cuánto se mantienen los puntos de recuperación. La segunda da un plazo adicional para recuperar copias eliminadas.
 
 ---
 
@@ -81,6 +81,23 @@ Si cae una **región entera**, **Azure Backup** restaura datos pero puede tardar
 ![Mapa mental de Monitorización y respaldo](../assets/mapas/modulo-05.svg)
 
 [Abrir el mapa a tamaño completo](../assets/mapas/modulo-05.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+
+<!-- repaso:m05 -->
+### Cómo se relacionan los componentes
+
+Azure Monitor reúne señales de los recursos. Una regla interpreta la señal y un grupo de acciones define cómo responder. En recuperación, el **RPO** indica cuántos datos se acepta perder, expresado en tiempo. El **RTO** indica cuánto tiempo puede permanecer interrumpido el servicio. Son objetivos que debes validar con pruebas.
+
+| Objetivo | Componente | Pregunta decisiva |
+| --- | --- | --- |
+| Investigar | Azure Monitor y Log Analytics | ¿Qué ocurrió y en qué momento? |
+| Avisar | Alerta y grupo de acciones | ¿Qué condición exige actuar? |
+| Recuperar datos | Azure Backup | ¿A qué estado hay que volver? |
+| Continuar el servicio | Azure Site Recovery | ¿Dónde se ejecutará la aplicación? |
+
+> [!TIP]
+> Si se toleran 15 minutos de pérdida de datos y dos horas de interrupción, el RPO es de 15 minutos y el RTO de dos horas.
+
+Microsoft Learn · [Objetivos de recuperación](https://learn.microsoft.com/es-es/azure/reliability/disaster-recovery-overview) · [Alertas](https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-overview) · [Site Recovery](https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview)
 
 **¿Qué usarías para recuperar un archivo borrado? ¿Y para reanudar el servicio en otra región?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 

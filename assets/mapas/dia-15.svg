@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="942" viewBox="0 0 1320 942" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 15 · Máquina virtual</title>
-<desc id="resumen">Capacidad — Tamaño de la VM · CPU y memoria. Almacenamiento — Discos del sistema y de datos · Cifrado en el host. Red — Interfaz de red · Subred y dirección IP. Traslado — Grupo o suscripción · Otra región con Resource Mover</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Capacidad — Tamaño de la VM · CPU y memoria. Almacenamiento — Discos del sistema y de datos · Cifrado en el host. Red — Interfaz de red · Subred y dirección IP. Traslado — Grupo o suscripción · Otra región con Resource Mover. Estado · Capacidad de cómputo · Facturación de la instancia. Running · Asignada y en ejecución · Se cobra el cómputo. Stopped · Apagada y todavía asignada · Se sigue cobrando el cómputo. Deallocated · Capacidad liberada · Cesa el cargo de cómputo de la VM. Si el usuario apagó el sistema operativo, revisa el estado en Azure. Tras desasignar la VM, los discos y otros recursos pueden seguir generando cargos.</desc>
+<rect width="1320" height="942" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -55,5 +55,28 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Máquina</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">virtual</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 15</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Estado</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Capacidad de cómputo</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Facturación de la instancia</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Running</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Asignada y en ejecución</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Se cobra el cómputo</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Stopped</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Apagada y todavía asignada</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Se sigue cobrando el cómputo</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Deallocated</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Capacidad liberada</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Cesa el cargo de cómputo de la VM</text>
+<rect x="40" y="814" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 832 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="868" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="856" font-size="22" font-weight="500" fill="#0c4746">Si el usuario apagó el sistema operativo, revisa el estado en Azure. Tras</text>
+<text x="270" y="881" font-size="22" font-weight="500" fill="#0c4746">desasignar la VM, los discos y otros recursos pueden seguir generando cargos.</text>
+</g>
 </g>
 </svg>

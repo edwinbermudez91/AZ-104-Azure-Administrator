@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 19 · Ranuras de App Service</title>
-<desc id="resumen">Antes — Producción sirve la v1 · Ensayo contiene la v2. Preparación — Probar la versión nueva · Revisar ajustes de cada ranura. Intercambio — Producción sirve la v2 · Ensayo conserva la v1. Reversión — Verificar que sigue la v1 · Repetir el intercambio</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Antes — Producción sirve la v1 · Ensayo contiene la v2. Preparación — Probar la versión nueva · Revisar ajustes de cada ranura. Intercambio — Producción sirve la v2 · Ensayo conserva la v1. Reversión — Verificar que sigue la v1 · Repetir el intercambio. Elemento · Comportamiento predeterminado · Qué comprobar. Contenido de la app · Se intercambia · La versión validada llega a producción. Ajuste de aplicación · Se intercambia salvo si está fijado · Revisar la marca de configuración. Ajuste de ranura · Permanece en su ranura · Conexión propia de cada entorno. Dominio personalizado · Permanece en su ranura · Los usuarios conservan su dirección. Si ensayo y producción usan bases distintas, marca cada cadena de conexión como configuración de ranura antes del intercambio.</desc>
+<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -59,5 +59,33 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Ranuras de</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">App Service</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 19</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Elemento</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Comportamiento predeterminado</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Qué comprobar</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Contenido de la app</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Se intercambia</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">La versión validada llega a producción</text>
+<rect x="40" y="702" width="1240" height="68" fill="#ffffff"/>
+<text x="62" y="743" font-size="22" font-weight="700" fill="#164b92">Ajuste de aplicación</text>
+<text x="374" y="731" font-size="22" font-weight="500" fill="#162e4b">Se intercambia salvo</text>
+<text x="374" y="756" font-size="22" font-weight="500" fill="#162e4b">si está fijado</text>
+<text x="794" y="743" font-size="22" font-weight="500" fill="#162e4b">Revisar la marca de configuración</text>
+<rect x="40" y="770" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="801" font-size="22" font-weight="700" fill="#164b92">Ajuste de ranura</text>
+<text x="374" y="801" font-size="22" font-weight="500" fill="#162e4b">Permanece en su ranura</text>
+<text x="794" y="801" font-size="22" font-weight="500" fill="#162e4b">Conexión propia de cada entorno</text>
+<rect x="40" y="818" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="849" font-size="22" font-weight="700" fill="#164b92">Dominio personalizado</text>
+<text x="374" y="849" font-size="22" font-weight="500" fill="#162e4b">Permanece en su ranura</text>
+<text x="794" y="849" font-size="22" font-weight="500" fill="#162e4b">Los usuarios conservan su dirección</text>
+<rect x="40" y="882" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 900 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Si ensayo y producción usan bases distintas, marca cada cadena</text>
+<text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">de conexión como configuración de ranura antes del intercambio.</text>
+</g>
 </g>
 </svg>

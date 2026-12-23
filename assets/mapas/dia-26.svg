@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1058" viewBox="0 0 1320 1058" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 26 · Recuperación</title>
-<desc id="resumen">Datos — Recuperar un estado anterior · Restaurar con Azure Backup. Continuidad — Reanudar el servicio · Usar Azure Site Recovery. Preparación — Replicar las VM · Preparar la región secundaria. Conmutación — Elegir el punto de recuperación · Validar el servicio en destino</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Datos — Recuperar un estado anterior · Restaurar con Azure Backup. Continuidad — Reanudar el servicio · Usar Azure Site Recovery. Preparación — Replicar las VM · Preparar la región secundaria. Conmutación — Elegir el punto de recuperación · Validar el servicio en destino. Acción · Finalidad · Qué verificar. Restaurar con Backup · Volver a un estado anterior · Integridad de los datos recuperados. Test failover · Ensayar la recuperación · Red de prueba aislada y limpieza posterior. Failover · Activar el entorno secundario · Punto elegido, red y aplicación. Reproteger · Replicar en sentido inverso · Estado de la replicación hacia el origen. Failback · Regresar a la región original · Origen disponible y datos sincronizados. Si se pide demostrar que el plan funciona mientras producción sigue activa, elige una conmutación de prueba en una red aislada.</desc>
+<rect width="1320" height="1058" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -58,5 +58,37 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Recuperación</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 26</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Acción</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Finalidad</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Qué verificar</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Restaurar con Backup</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Volver a un estado anterior</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Integridad de los datos recuperados</text>
+<rect x="40" y="702" width="1240" height="68" fill="#ffffff"/>
+<text x="62" y="743" font-size="22" font-weight="700" fill="#164b92">Test failover</text>
+<text x="374" y="743" font-size="22" font-weight="500" fill="#162e4b">Ensayar la recuperación</text>
+<text x="794" y="731" font-size="22" font-weight="500" fill="#162e4b">Red de prueba aislada</text>
+<text x="794" y="756" font-size="22" font-weight="500" fill="#162e4b">y limpieza posterior</text>
+<rect x="40" y="770" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="801" font-size="22" font-weight="700" fill="#164b92">Failover</text>
+<text x="374" y="801" font-size="22" font-weight="500" fill="#162e4b">Activar el entorno secundario</text>
+<text x="794" y="801" font-size="22" font-weight="500" fill="#162e4b">Punto elegido, red y aplicación</text>
+<rect x="40" y="818" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="849" font-size="22" font-weight="700" fill="#164b92">Reproteger</text>
+<text x="374" y="849" font-size="22" font-weight="500" fill="#162e4b">Replicar en sentido inverso</text>
+<text x="794" y="849" font-size="22" font-weight="500" fill="#162e4b">Estado de la replicación hacia el origen</text>
+<rect x="40" y="866" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="897" font-size="22" font-weight="700" fill="#164b92">Failback</text>
+<text x="374" y="897" font-size="22" font-weight="500" fill="#162e4b">Regresar a la región original</text>
+<text x="794" y="897" font-size="22" font-weight="500" fill="#162e4b">Origen disponible y datos sincronizados</text>
+<rect x="40" y="930" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 948 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="984" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="972" font-size="22" font-weight="500" fill="#0c4746">Si se pide demostrar que el plan funciona mientras producción</text>
+<text x="270" y="997" font-size="22" font-weight="500" fill="#0c4746">sigue activa, elige una conmutación de prueba en una red aislada.</text>
+</g>
 </g>
 </svg>

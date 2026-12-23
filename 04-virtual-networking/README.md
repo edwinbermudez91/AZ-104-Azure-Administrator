@@ -41,26 +41,26 @@ Un **NSG** filtra tráfico mediante reglas con **prioridad** (`100` a `4096`): *
 - **ASG (Application Security Group):** etiqueta lógica para agrupar VMs (ej. `asg-web`) y escribir reglas limpias sin depender de IPs fijas.
 
 ### Paso 3 · Conectar Redes y Controlar Rutas (`Peering` y `UDR`)
-- **VNet Peering:** conecta dos VNets (en la misma región o entre regiones con *Global Peering*) por la red privada troncal de Microsoft. **No es transitivo:** si `A ↔ B` y `B ↔ C`, `A` no llega a `C` salvo que configures un enrutador/Firewall en `B`.
+- **VNet Peering** conecta dos redes directamente. Con enlaces A–B y B–C, comunicar A con C requiere un enlace directo adicional o una ruta de tránsito configurada.
 - **UDR (User-Defined Routes / Route Tables):** cambia la ruta por defecto para enviar tráfico hacia un **NVA / Azure Firewall** (`Next hop: Virtual appliance`). Si hay dos rutas, **gana el prefijo más específico** (ej. `/24` gana sobre `/16` o `0.0.0.0/0`).
 
 ### Paso 4 · DNS Privado, Service Endpoints y Private Endpoints
 - **Azure Private DNS Zone:** resuelve nombres internos como `bd.privado.internal` a IPs privadas de tu VNet sin mantener servidores DNS propios.
 - **Service Endpoint:** mantiene el tráfico hacia Azure Storage/SQL dentro del backbone de Azure usando la **IP pública** del servicio.
-- **Private Endpoint (Private Link):** le da al servicio PaaS (Storage, SQL, Key Vault) una **IP privada real dentro de tu subred** (`10.10.2.5`). Es el estándar empresarial para cerrar acceso público por completo.
+- **Private Endpoint** proporciona una IP privada para llegar a un servicio mediante Private Link. En Storage, revisa por separado el acceso público y la resolución DNS.
 
 ### Paso 5 · Balanceo de Carga y Acceso Seguro (`Bastion` + `Network Watcher`)
 - **Azure Load Balancer (Capa 4 — TCP/UDP):** ultra rápido, balancea por IP y puerto (`Standard` soporta zonas y exige reglas NSG explícitas).
-- **Application Gateway (Capa 7 — HTTP/HTTPS):** entiende URLs (`/api`, `/imagenes`), cookies, TLS termination y trae **WAF** (Web Application Firewall).
-- **Azure Bastion:** te da acceso SSH/RDP seguro **directo desde el navegador por HTTPS (:443)** sin exponer los puertos `22` ni `3389` a internet (requiere una subred llamada exactamente `AzureBastionSubnet`).
+- **Application Gateway** puede dirigir solicitudes HTTP o HTTPS según la URL. Para inspección con un firewall de aplicaciones web, comprueba la configuración de WAF.
+- **Azure Bastion** permite acceder a las VM por SSH o RDP sin asignar una IP pública a cada VM.
 - **Network Watcher:** herramientas **IP Flow Verify** (¿qué regla NSG bloqueó?), **Next Hop** y **Connection Troubleshoot** para diagnosticar fallos de red en segundos.
 
 ---
 
 ## ⚠️ Errores Típicos de Principiante
-1. **Crear `AzureBastionSubnet` con otro nombre o tamaño `/28`:** debe llamarse exactamente `AzureBastionSubnet` y tener al menos `/26`.
+1. **Reservar una subred demasiado pequeña para Bastion dedicado.** Los despliegues dedicados nuevos requieren `AzureBastionSubnet` de tamaño /26 o mayor. Developer utiliza infraestructura compartida.
 2. **Olvidar que los NSGs se evalúan en ambos niveles:** abrir el puerto `:80` en el NSG de la NIC no sirve si el NSG de la Subred lo bloquea.
-3. **Asumir que VNet Peering es transitivo:** `A → B → C` requiere VPN Gateway (`Allow Gateway Transit`) o una NVA con UDR.
+3. **Asumir que el peering aporta tránsito automático.** Si el tráfico debe atravesar un dispositivo en la red central, revisa las rutas de ida y vuelta y el reenvío.
 
 ---
 
@@ -81,6 +81,23 @@ Un **NSG** filtra tráfico mediante reglas con **prioridad** (`100` a `4096`): *
 ![Mapa mental de Redes virtuales](../assets/mapas/modulo-04.svg)
 
 [Abrir el mapa a tamaño completo](../assets/mapas/modulo-04.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+
+<!-- repaso:m04 -->
+### Cómo se relacionan los componentes
+
+El **DNS** convierte el nombre en una dirección IP. La tabla de rutas indica por dónde saldrá el tráfico. Los grupos de seguridad de red (NSG) permiten o deniegan conexiones. Aunque el paquete llegue a la máquina virtual, todavía deben responder el puerto y la aplicación. Usa una prueba distinta para cada hipótesis.
+
+| Síntoma | Qué revisar | Comprobación |
+| --- | --- | --- |
+| Nombre con IP errónea | DNS privado | Registro y vínculo con la VNet |
+| Destino inalcanzable | Ruta efectiva | Siguiente salto desde el origen |
+| Puerto bloqueado | Reglas de seguridad | NSG de la subred y de la interfaz |
+| Servidor excluido | Sondeo de Load Balancer | Puerto y respuesta de la aplicación |
+
+> [!TIP]
+> Si la IP funciona y el nombre falla, empieza por DNS. Si el nombre resuelve bien, sigue la ruta y evalúa la conexión con su puerto real.
+
+Microsoft Learn · [Diagnóstico](https://learn.microsoft.com/es-es/azure/network-watcher/network-watcher-overview) · [Reglas de red](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-group-how-it-works) · [Sondeos](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-custom-probe-overview)
 
 **Si una aplicación falla por nombre, ¿cómo comprobarías la IP, la ruta y las reglas de seguridad?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 

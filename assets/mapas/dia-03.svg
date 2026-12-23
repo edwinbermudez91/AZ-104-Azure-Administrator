@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1038" viewBox="0 0 1320 1038" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · DÍA 03 · Gobernanza y costos</title>
-<desc id="resumen">Azure Policy — Evaluar la región elegida · Deny rechaza una región excluida. Bloqueos — CanNotDelete impide eliminar · ReadOnly restringe cambios. Etiquetas — Agrupar por proyecto · Identificar al responsable. Presupuestos — Definir un umbral de gasto · Avisar sin detener los recursos</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Azure Policy — Evaluar la región elegida · Deny rechaza una región excluida. Bloqueos — CanNotDelete impide eliminar · ReadOnly restringe cambios. Etiquetas — Agrupar por proyecto · Identificar al responsable. Presupuestos — Definir un umbral de gasto · Avisar sin detener los recursos. Control · Efecto · Consecuencia. Audit · Registra incumplimientos · El despliegue puede continuar. Deny · Rechaza una solicitud no conforme · Evita crear recursos fuera de la regla. Modify · Ajusta propiedades compatibles · Puede copiar una etiqueta del grupo. CanNotDelete · Impide la eliminación · Admite modificaciones autorizadas. ReadOnly · Restringe cambios y borrado · También puede impedir acciones POST. Las etiquetas del grupo no se heredan automáticamente. Para corregir recursos existentes con Modify, revisa la tarea de corrección y su identidad.</desc>
+<rect width="1320" height="1038" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -60,5 +60,36 @@
 <text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Gobernanza</text>
 <text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">y costos</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 03</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Control</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Efecto</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Consecuencia</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Audit</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Registra incumplimientos</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">El despliegue puede continuar</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Deny</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Rechaza una solicitud no conforme</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Evita crear recursos fuera de la regla</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Modify</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Ajusta propiedades compatibles</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Puede copiar una etiqueta del grupo</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">CanNotDelete</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Impide la eliminación</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Admite modificaciones autorizadas</text>
+<rect x="40" y="846" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="877" font-size="22" font-weight="700" fill="#164b92">ReadOnly</text>
+<text x="374" y="877" font-size="22" font-weight="500" fill="#162e4b">Restringe cambios y borrado</text>
+<text x="794" y="877" font-size="22" font-weight="500" fill="#162e4b">También puede impedir acciones POST</text>
+<rect x="40" y="910" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 928 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="964" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="952" font-size="22" font-weight="500" fill="#0c4746">Las etiquetas del grupo no se heredan automáticamente. Para corregir recursos</text>
+<text x="270" y="977" font-size="22" font-weight="500" fill="#0c4746">existentes con Modify, revisa la tarea de corrección y su identidad.</text>
+</g>
 </g>
 </svg>

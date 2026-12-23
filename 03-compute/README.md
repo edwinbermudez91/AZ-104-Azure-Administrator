@@ -36,10 +36,10 @@ az vm create \
 ```
 
 ### Paso 2 · Alta Disponibilidad: Availability Sets vs Availability Zones
-Para que tu aplicación no se caiga si falla un servidor físico o un edificio entero:
-- **Availability Set (Conjunto de disponibilidad):** reparte tus VMs dentro del mismo datacenter en **Fault Domains** (racks/energía distintos) y **Update Domains** (grupos de reinicio por mantenimiento). SLA ~`99.95%`.
-- **Availability Zones (Zonas de disponibilidad):** reparte tus VMs en **edificios físicos separados** dentro de la misma región (Zonas 1, 2 y 3, con energía y red independientes). SLA **`99.99%`**.
-- **VMSS (Virtual Machine Scale Sets):** crea y escala automáticamente de 2 a N VMs idénticas según carga de CPU o horario.
+Selecciona el mecanismo según el fallo que deba tolerar la aplicación y el tipo de escalado que necesite.
+- **Availability Set** distribuye las VM entre dominios de error y de actualización para reducir el impacto de fallos de hardware y reinicios de mantenimiento.
+- **Availability Zones** permiten distribuir réplicas entre zonas físicamente separadas dentro de una región. Comprueba la compatibilidad del tamaño de VM y la disponibilidad de los datos.
+- **VMSS (Virtual Machine Scale Sets)** administra un grupo de VM. Puedes configurar el escalado por demanda o según una programación.
 
 ### Paso 3 · Infraestructura como Código: Plantillas ARM y Bicep
 En lugar de hacer 50 clics en el Portal cada vez, defines tus recursos en un archivo declarativo:
@@ -56,7 +56,7 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
 **App Service** ejecuta aplicaciones web/API sin administrar el SO. Su tamaño y costo dependen del **App Service Plan** (ej. *Free/Basic* vs *Standard/Premium*):
 - **Scale Up (Vertical):** subir a un plan con más CPU/RAM (cambia la serie).
 - **Scale Out (Horizontal):** aumentar el número de instancias (ej. de 1 a 3 copias en paralelo, requiere plan *Basic* o superior).
-- **Deployment Slots (Ranuras, desde *Standard*):** despliegas la versión nueva en un slot `staging`, la pruebas y haces **Swap** instantáneo con `production` sin caída. Si falla, haces *Swap* de vuelta en segundos.
+- **Deployment Slots** permiten probar una versión en ensayo antes de intercambiarla con producción en los niveles compatibles. Comprueba qué ajustes se mantienen en cada ranura.
 
 ### Paso 5 · Contenedores en Azure (`ACR` y `ACI` / `Container Apps`)
 - **ACR (Azure Container Registry):** tu registro privado de imágenes Docker (`miempresa.azurecr.io`).
@@ -66,7 +66,7 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
 ---
 
 ## ⚠️ Errores Típicos de Principiante
-1. **Confundir `Stopped` vs `Stopped (Deallocated)`:** si apagas una VM dentro de Windows/Linux (`shutdown`), Azure **sigue cobrando el cómputo**. Debes detenerla desde Portal/CLI (`az vm deallocate`) para dejar de pagar CPU/RAM (solo pagas el disco).
+1. **Apagar la VM desde el sistema operativo** puede dejarla en Stopped y con cargos de cómputo. Comprueba el estado Deallocated después de desasignarla. Los discos y otros recursos asociados pueden seguir generando cargos.
 2. **Olvidar el tamaño de disco/red al redimensionar o mover:** no puedes poner una VM dentro de un Availability Set después de haberla creado; debe elegirse al crearla.
 3. **Intentar usar Deployment Slots en plan `Free` o `Basic`:** los slots requieren **Standard (`S1`) o superior**.
 
@@ -89,6 +89,24 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
 ![Mapa mental de Cómputo](../assets/mapas/modulo-03.svg)
 
 [Abrir el mapa a tamaño completo](../assets/mapas/modulo-03.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+
+<!-- repaso:m03 -->
+### Cómo se relacionan los componentes
+
+Elige el servicio según el nivel de control que necesita la carga. Una **VM** permite administrar el sistema operativo. **App Service** administra la plataforma web. Los servicios de contenedores ejecutan imágenes y **Azure Container Registry** las almacena. Para implementar la infraestructura de forma repetible, describe los recursos en Bicep o en una plantilla de ARM.
+
+| Necesidad | Servicio | Qué administras |
+| --- | --- | --- |
+| Controlar el sistema | Virtual Machines | Sistema operativo, discos y aplicaciones |
+| Escalar varias VM | VM Scale Sets | Capacidad, distribución y escalado |
+| Publicar una API web | App Service | Aplicación, plan y ranuras |
+| Ejecutar una tarea | Container Instances | Grupo de contenedores y recursos |
+| Reaccionar a eventos | Container Apps | Reglas de escalado y réplicas |
+
+> [!TIP]
+> Distingue almacenar la imagen de ejecutarla. Si el número de réplicas depende de mensajes en una cola, busca escalado por eventos.
+
+Microsoft Learn · [Opciones de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/availability) · [Planes de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans) · [Opciones de contenedores](https://learn.microsoft.com/es-es/azure/container-apps/compare-options)
 
 **¿Qué cambiarías si una aplicación necesita más memoria por instancia? ¿Y si necesita más instancias?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 

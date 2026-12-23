@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1038" viewBox="0 0 1320 1038" role="img" aria-labelledby="titulo resumen">
 <title id="titulo">AZ-104 · MÓDULO 02 · Almacenamiento</title>
-<desc id="resumen">Datos — Blob para objetos · Files para archivos compartidos. Acceso — Red y firewall · Identidad, SAS o clave. Redundancia — LRS y ZRS en una región · GRS y GZRS en dos regiones. Protección — Versiones e instantáneas · Eliminación temporal</desc>
-<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<desc id="resumen">Datos — Blob para objetos · Files para archivos compartidos. Acceso — Red y firewall · Identidad, SAS o clave. Redundancia — LRS y ZRS en una región · GRS y GZRS en dos regiones. Protección — Versiones e instantáneas · Eliminación temporal. Requisito · Componente · Pista para decidir. Objetos por HTTP · Blob Storage · Contenedores, blobs y niveles de acceso. Carpeta compartida · Azure Files · Acceso mediante SMB o NFS compatible. Fallo de una zona · ZRS o GZRS · Copias en zonas de la región primaria. Sobrescritura · Versiones de blobs · Recuperar el contenido anterior. Borrado accidental · Eliminación temporal · Restaurar antes de vencer la retención. Una réplica también puede reflejar un borrado. Para volver al estado de ayer, busca una versión, una instantánea o una copia disponible.</desc>
+<rect width="1320" height="1038" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
@@ -57,5 +57,36 @@
 <path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
 <text x="660" y="320" font-size="25" font-weight="700" fill="#ffffff">Almacenamiento</text>
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">MÓDULO 02</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Requisito</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Componente</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Pista para decidir</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Objetos por HTTP</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Blob Storage</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Contenedores, blobs y niveles de acceso</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Carpeta compartida</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Azure Files</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Acceso mediante SMB o NFS compatible</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Fallo de una zona</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">ZRS o GZRS</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Copias en zonas de la región primaria</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">Sobrescritura</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Versiones de blobs</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Recuperar el contenido anterior</text>
+<rect x="40" y="846" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="877" font-size="22" font-weight="700" fill="#164b92">Borrado accidental</text>
+<text x="374" y="877" font-size="22" font-weight="500" fill="#162e4b">Eliminación temporal</text>
+<text x="794" y="877" font-size="22" font-weight="500" fill="#162e4b">Restaurar antes de vencer la retención</text>
+<rect x="40" y="910" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 928 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="964" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="952" font-size="22" font-weight="500" fill="#0c4746">Una réplica también puede reflejar un borrado. Para volver al estado</text>
+<text x="270" y="977" font-size="22" font-weight="500" fill="#0c4746">de ayer, busca una versión, una instantánea o una copia disponible.</text>
+</g>
 </g>
 </svg>

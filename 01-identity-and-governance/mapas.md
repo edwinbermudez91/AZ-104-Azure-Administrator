@@ -27,6 +27,21 @@ Una invitada ya pertenece a un grupo. ¿Basta ese dato para asegurar que puede r
 
 **La pertenencia al grupo es insuficiente.** Comprueba qué organización administra la contraseña, si la cuenta está incluida en el autoservicio y si dispone de los métodos requeridos. Para una identidad externa, la recuperación puede depender de su proveedor de identidad.
 
+<!-- repaso:01 -->
+#### Cómo se relacionan los componentes
+
+El **tipo de usuario** describe la relación con el inquilino. El **proveedor de identidad** indica dónde se autentica. Un invitado B2B puede usar credenciales externas. La pertenencia a un grupo puede dar acceso o licencias, pero para restablecer la contraseña también cuentan el origen de la identidad, la directiva de autoservicio (SSPR) y los métodos registrados.
+
+| Componente | Qué determina | Qué revisar |
+| --- | --- | --- |
+| Usuario | Identidad y propiedades | Tipo de usuario y origen de la cuenta |
+| Grupo asignado | Miembros elegidos expresamente | Quién agregó o quitó a la persona |
+| Grupo dinámico | Miembros según una regla | Atributos que cumplen la condición |
+| SSPR | Recuperación de la contraseña | Cobertura y métodos de verificación |
+
+> [!TIP]
+> Si la pertenencia debe cambiar al cambiar de departamento, busca una regla dinámica y comprueba que el atributo esté actualizado.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -48,7 +63,7 @@ flowchart TD
 
 Cambia de invitada a miembro interno. Rodea los datos que comprobarías antes de concluir que el autoservicio está disponible.
 
-Microsoft Learn · [Grupos](https://learn.microsoft.com/es-es/entra/fundamentals/concept-learn-about-groups) · [Restablecimiento de contraseña](https://learn.microsoft.com/es-es/entra/identity/authentication/concept-sspr-howitworks) · [Identidades externas](https://learn.microsoft.com/es-es/entra/external-id/user-properties) · [Licencias de grupo](https://learn.microsoft.com/es-es/entra/fundamentals/concept-group-based-licensing)
+Microsoft Learn · [Grupos](https://learn.microsoft.com/es-es/entra/fundamentals/concept-learn-about-groups) · [Restablecimiento de contraseña](https://learn.microsoft.com/es-es/entra/identity/authentication/concept-sspr-howitworks) · [Identidades externas](https://learn.microsoft.com/es-es/entra/external-id/user-properties) · [Licencias de grupo](https://learn.microsoft.com/es-es/entra/fundamentals/concept-group-based-licensing) · [Pertenencia dinámica](https://learn.microsoft.com/es-es/entra/identity/users/groups-dynamic-membership)
 
 ## Día 2
 
@@ -71,6 +86,21 @@ El grupo Soporte tiene el rol Reader en el grupo de recursos Web. ¿Qué permite
 
 **Permite consultar la configuración de la VM de Web.** El rol se hereda hacia los recursos del grupo. Esta asignación no concede permisos sobre la VM de Datos. Para calcular el acceso total, revisa las demás asignaciones aplicables.
 
+<!-- repaso:02 -->
+#### Cómo se relacionan los componentes
+
+Una **asignación** une una identidad, un rol y un ámbito. La jerarquía va de grupo de administración a suscripción, grupo de recursos y recurso. Los permisos se acumulan. Si Ana es Contributor en la suscripción y Reader en un grupo de recursos, la segunda asignación conserva los permisos heredados. Revisa también posibles denegaciones y condiciones. El nombre en inglés del rol de administración de RBAC es **Role Based Access Control Administrator**.
+
+| Rol integrado | Gestión de recursos | Asignación de roles de Azure |
+| --- | --- | --- |
+| Reader | Consulta la configuración | Sin permiso para asignar roles |
+| Contributor | Crea, modifica y elimina recursos | Sin permiso para asignar roles |
+| Administrador de RBAC | Administra acceso con Azure RBAC | Puede asignar roles en su ámbito |
+| Owner | Administra recursos y acceso | Puede asignar roles en su ámbito |
+
+> [!TIP]
+> Un rol más limitado en un recurso no anula otro heredado. Suma las asignaciones directas y las recibidas por grupos.
+
 <details>
 <summary>Ver también el diagrama del caso</summary>
 
@@ -90,7 +120,7 @@ flowchart TD
 
 Mueve la asignación a la suscripción que contiene ambos grupos. Redibuja las dos ramas que ahora heredan Reader.
 
-Microsoft Learn · [Asignaciones y ámbito](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Roles integrados](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles) · [Grupos de administración](https://learn.microsoft.com/es-es/azure/governance/management-groups/overview)
+Microsoft Learn · [Asignaciones y ámbito](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Roles integrados](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles) · [Grupos de administración](https://learn.microsoft.com/es-es/azure/governance/management-groups/overview) · [Permisos de los roles generales](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles/general)
 
 ## Día 3
 
@@ -112,6 +142,22 @@ Quieres impedir que se elimine una VM y recibir un aviso al alcanzar el 80 % del
 [Abrir el mapa del día 3 a tamaño completo](../assets/mapas/dia-03.svg)
 
 **Un bloqueo CanNotDelete y una alerta de presupuesto al 80 %.** El bloqueo protege la VM frente a su eliminación en el plano de administración. El aviso por sí solo deja los recursos en ejecución.
+
+<!-- repaso:03 -->
+#### Cómo se relacionan los componentes
+
+Una **definición de directiva** contiene la condición y el efecto. La asignación determina dónde se evalúa. Una iniciativa agrupa definiciones. Un bloqueo se hereda desde el ámbito superior y afecta al plano de administración. Por ejemplo, proteger la cuenta contra el borrado deja aparte las operaciones sobre sus blobs.
+
+| Control | Efecto | Consecuencia |
+| --- | --- | --- |
+| Audit | Registra incumplimientos | El despliegue puede continuar |
+| Deny | Rechaza una solicitud no conforme | Evita crear recursos fuera de la regla |
+| Modify | Ajusta propiedades compatibles | Puede copiar una etiqueta del grupo |
+| CanNotDelete | Impide la eliminación | Admite modificaciones autorizadas |
+| ReadOnly | Restringe cambios y borrado | También puede impedir acciones POST |
+
+> [!TIP]
+> Las etiquetas del grupo no se heredan automáticamente. Para corregir recursos existentes con Modify, revisa la tarea de corrección y su identidad.
 
 <details>
 <summary>Ver también el diagrama del caso</summary>
@@ -136,4 +182,4 @@ flowchart LR
 
 Escribe «grupo de administración → suscripción → grupo de recursos → recurso». Marca qué recursos heredan un bloqueo del grupo y añade una recomendación de ahorro de Azure Advisor como tema de consulta.
 
-Microsoft Learn · [Azure Policy](https://learn.microsoft.com/es-es/azure/governance/policy/overview) · [Bloqueos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources) · [Presupuestos](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets) · [Organización y etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/overview) · [Azure Advisor](https://learn.microsoft.com/es-es/azure/advisor/advisor-cost-recommendations)
+Microsoft Learn · [Azure Policy](https://learn.microsoft.com/es-es/azure/governance/policy/overview) · [Bloqueos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources) · [Presupuestos](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets) · [Organización y etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/overview) · [Azure Advisor](https://learn.microsoft.com/es-es/azure/advisor/advisor-cost-recommendations) · [Herencia de etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/tag-resources) · [Efecto Modify](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-modify) · [Efecto Audit](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-audit)
