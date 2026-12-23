@@ -5,7 +5,7 @@
 ¿Qué impide eliminar un recurso incluso con Contributor?
 
 <details>
-<summary>Respuesta</summary>
+<summary><img src="../../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Respuesta</b></summary>
 
 Un lock CanNotDelete; debe retirarse con permisos adecuados.
 

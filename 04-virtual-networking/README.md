@@ -116,7 +116,7 @@ Una empresa publica /api y /fotos en el mismo dominio y puerto HTTPS. Cada ruta 
 - **D.** Load Balancer interno con sondeos HTTP
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -142,7 +142,7 @@ Una VM con Storage Blob Data Reader descarga por IP pública. La organización q
 - **D.** Deshabilitar el acceso público y ampliar el rol de datos
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 

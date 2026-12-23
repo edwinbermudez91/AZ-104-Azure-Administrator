@@ -23,7 +23,7 @@ Parte de una VM que dejó de responder. Separa las preguntas sobre rendimiento, 
 Quieres saber quién eliminó una VM y cómo se comportaba su CPU antes de la eliminación. ¿Qué fuente consultarías para cada pregunta?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Métricas, actividad y registros](../assets/mapas/dia-22.svg)
 
@@ -47,7 +47,7 @@ Una **métrica** es una serie de valores con marcas de tiempo. El **registro de 
 > El registro de actividad se conserva 90 días en Azure. Para investigar periodos más largos, configura antes la exportación y la retención de destino.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -83,7 +83,7 @@ Auditoría necesita consultar con KQL quién eliminó recursos durante los próx
 - **D.** Una alerta por cada eliminación sin exportar el registro
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -109,7 +109,7 @@ Una aplicación recibe errores 403 al descargar blobs. Para las próximas solici
 - **D.** Solo registros de escritura de Blob
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -140,7 +140,7 @@ Imagina una tabla en la que cada fila es un evento. Dibuja qué filas entran, cu
 El registro de actividad ya se envía al área de trabajo. Quieres contar los eventos por operación durante las últimas 24 horas. ¿En qué orden van el filtro y el recuento?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Consultas KQL en Log Analytics](../assets/mapas/dia-23.svg)
 
@@ -172,7 +172,7 @@ KQL procesa una tabla en cada paso. En AzureActivity, **TimeGenerated** indica c
 > Para obtener los diez eventos más recientes, ordena por TimeGenerated en orden descendente antes de usar take 10. Sin orden, la selección puede variar.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -205,7 +205,7 @@ AzureActivity ya contiene eventos de varias semanas. ¿Qué consulta KQL devuelv
 - **D.** `AzureActivity | where TimeGenerated > ago(24h) | summarize count() by Caller | take 10`
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -231,7 +231,7 @@ Después de filtrar AzureActivity al intervalo requerido, debes producir una fil
 - **D.** `summarize Total=count() by Caller`
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -262,7 +262,7 @@ Dibuja por separado la condición que detecta un problema y la acción que avisa
 Durante un mantenimiento quieres conservar las alertas generadas y suprimir los avisos. ¿Dónde aplicarías el horario?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Alertas y grupos de acciones](../assets/mapas/dia-24.svg)
 
@@ -285,7 +285,7 @@ El **ámbito** identifica el recurso supervisado. La **condición** combina la s
 > Si debes conservar la alerta y evitar correos durante dos horas, suprime las acciones con una regla programada. Deshabilitar la alerta impediría generarla.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -320,7 +320,7 @@ Cada domingo entre las 02:00 y las 03:00 se reinician varias VM de un grupo. Qui
 - **D.** Subir permanentemente el umbral de CPU
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -346,7 +346,7 @@ Debes evaluar cada minuto si la CPU media de los cinco minutos anteriores supera
 - **D.** Promedio, ventana de cinco minutos y frecuencia de cinco minutos
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -377,7 +377,7 @@ Sitúa una copia correcta, un cambio accidental y una restauración en una líne
 Una VM se dañó a las 15:00. Hay puntos de recuperación válidos de las 12:00 y las 16:00. ¿Cuál usarías para volver al estado más reciente anterior al daño?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Azure Backup y restauración](../assets/mapas/dia-25.svg)
 
@@ -401,7 +401,7 @@ El **almacén** administra la protección de cargas compatibles. La **directiva*
 > Distingue una VM completa de un disco independiente. Para restaurar tras un daño, elige el último punto válido anterior al incidente y verifica el resultado.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -436,7 +436,7 @@ Necesitas proteger un disco administrado de Azure de forma independiente del res
 - **D.** Un almacén de Backup con una directiva de Azure Disk Backup
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -462,7 +462,7 @@ Un archivo se dañó a las 14:20. Hay copias válidas a las 08:00, 13:00 y 16:00
 - **D.** 16:00
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -493,7 +493,7 @@ Dibuja dos incidentes. En uno hay que recuperar datos anteriores. En el otro hay
 Se pierde la región principal y tienes VM replicadas con Site Recovery. ¿Qué operación permite iniciarlas en la región secundaria?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Azure Site Recovery y continuidad](../assets/mapas/dia-26.svg)
 
@@ -518,7 +518,7 @@ La **replicación** mantiene una copia de la carga en el destino. Una **conmutac
 > Si se pide demostrar que el plan funciona mientras producción sigue activa, elige una conmutación de prueba en una red aislada.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -554,7 +554,7 @@ El equipo debe demostrar que las VM replicadas pueden arrancar en la región sec
 - **D.** Una reprotección en dirección inversa
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -580,7 +580,7 @@ Ya se confirmó la conmutación de las VM a la región secundaria. La región or
 - **D.** Limpiar los recursos de una prueba de recuperación
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 

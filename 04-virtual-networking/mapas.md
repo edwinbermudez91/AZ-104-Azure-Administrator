@@ -23,7 +23,7 @@ Dibuja una red virtual (VNet) con dos subredes. Coloca una máquina virtual (VM)
 Dos VM de la misma VNet necesitan comunicarse entre subredes. ¿Es obligatorio asignarles direcciones IP públicas?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Red virtual, subredes e IP](../assets/mapas/dia-08.svg)
 
@@ -47,7 +47,7 @@ El **prefijo CIDR** indica cuántos bits de una dirección pertenecen a la red. 
 > Para 28 interfaces con una IP cada una, una /27 se queda corta. Elige /26 si buscas la subred más pequeña que las admite.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -81,7 +81,7 @@ Una subred IPv4 nueva debe alojar ahora 25 interfaces y otras cuatro el próximo
 - **D.** /26
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -107,7 +107,7 @@ Creas la subred 10.8.2.64/27. Quieres asignar a una interfaz la primera IP priva
 - **D.** 10.8.2.95
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -138,7 +138,7 @@ Representa los grupos de seguridad de red (NSG) como dos controles. Dibuja uno e
 Una nueva conexión entrante está permitida en la subred y denegada en la NIC. ¿Llega a la VM?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Reglas efectivas de NSG y ASG](../assets/mapas/dia-09.svg)
 
@@ -162,7 +162,7 @@ Un **NSG** controla el tráfico mediante reglas. Cada regla compara origen, dest
 > Un NSG mantiene el estado de los flujos. Para comprobar una regla modificada, abre una conexión nueva. Una sesión previa puede seguir activa.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -197,7 +197,7 @@ Para una conexión TCP nueva al puerto 443, el NSG de subred tiene dos reglas co
 - **D.** Deniegan porque gana la última regla de la subred
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -223,7 +223,7 @@ Retiras la única regla que permitía conexiones SSH entrantes desde una oficina
 - **D.** Cambiar simultáneamente el puerto y la dirección de origen
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -254,7 +254,7 @@ Dibuja tres redes como puntos. Marca solo los emparejamientos que se han creado.
 Hay emparejamiento entre A y B, y entre B y C. ¿Qué conexión falta para comunicar A y C directamente?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Emparejamiento de redes](../assets/mapas/dia-10.svg)
 
@@ -278,7 +278,7 @@ El **emparejamiento** conecta dos redes por la infraestructura privada de Micros
 > Dibuja solo los enlaces configurados. Si el caso exige inspección en B, revisa el reenvío y el retorno antes de proponer un enlace directo.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -311,7 +311,7 @@ Las redes A y B tienen espacios 10.0.0.0/16 y 10.0.8.0/24. Se exige un emparejam
 - **D.** Cambiar los rangos para que no se solapen
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -337,7 +337,7 @@ Las redes Norte y Sur están emparejadas con Central. Todo flujo entre ellas deb
 - **D.** Añadir solo una ruta en Norte hacia Sur
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -368,7 +368,7 @@ Dibuja una IP de destino y dos rutas efectivas que coincidan con ella. Escribe e
 Para 10.2.1.8 están activas dos rutas definidas por el usuario (UDR). Una cubre 10.2.0.0/16 y otra 0.0.0.0/0. ¿Cuál se elige?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Rutas definidas por el usuario](../assets/mapas/dia-11.svg)
 
@@ -391,7 +391,7 @@ Una **UDR** es una ruta definida por el usuario en una tabla asociada a una subr
 > Compara primero la longitud del prefijo. Una ruta de usuario /0 no sustituye automáticamente una ruta más específica.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -425,7 +425,7 @@ Una interfaz tiene tres rutas de usuario activas. 0.0.0.0/0 apunta al dispositiv
 - **D.** Ningún salto porque el tercer octeto debe ser 32
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -451,7 +451,7 @@ Para una red local 172.30.0.0/16 se aprende una ruta por BGP y se configura una 
 - **D.** Se descartan los paquetes por duplicidad
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -482,7 +482,7 @@ Dibuja dos caminos desde una subred hacia Storage. Anota qué dirección debe de
 Una aplicación debe llegar a Blob mediante una IP privada asignada en la VNet. ¿Qué tipo de punto de conexión eliges y qué verificas en DNS?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de DNS privado y acceso a servicios](../assets/mapas/dia-12.svg)
 
@@ -506,7 +506,7 @@ Un **punto de conexión de servicio** identifica la subred ante el servicio. Un 
 > Crear un punto privado deja intacto el acceso público de Storage. Si el caso exige acceso exclusivamente privado, restringe también el punto público.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -541,7 +541,7 @@ Una cuenta de Blob tiene un punto privado aprobado y acceso público deshabilita
 - **D.** Habilitar el acceso público para B
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -567,7 +567,7 @@ Debes permitir el acceso a Storage por su punto público solo desde una subred c
 - **D.** Un punto de servicio de Storage y una regla de red para esa subred
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -598,7 +598,7 @@ Traza el recorrido de una conexión nueva desde el cliente hasta dos VM detrás 
 El sondeo declara que la VM 2 no está disponible y que la VM 1 está sana. ¿A cuál se dirigirán las nuevas conexiones de la regla?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Balanceo de carga](../assets/mapas/dia-13.svg)
 
@@ -621,7 +621,7 @@ Una **regla** relaciona la IP y el puerto de entrada con un grupo de servidores 
 > Si /api y /imagenes deben ir a grupos diferentes por la misma IP y puerto, se necesita interpretar la URL. Considera Application Gateway.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -656,7 +656,7 @@ Un Load Balancer Standard distribuye tráfico entre dos VM. El sondeo HTTP a /sa
 - **D.** A ninguna mientras alguna esté en mal estado
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -682,7 +682,7 @@ Un servicio TCP en el puerto 9000 se ejecuta en tres VM. Solo lo consumen client
 - **D.** Una zona DNS privada con tres registros A
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -713,7 +713,7 @@ Separa la administración de una VM del tráfico de su aplicación. Escribe qué
 Necesitas administrar una VM sin IP pública propia y observar a lo largo del tiempo la conectividad entre dos máquinas. ¿Qué usarías?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Bastion y diagnóstico de red](../assets/mapas/dia-14.svg)
 
@@ -737,7 +737,7 @@ Necesitas administrar una VM sin IP pública propia y observar a lo largo del ti
 > Para un Bastion dedicado nuevo, reserva AzureBastionSubnet de tamaño /26 o mayor. La oferta Developer usa una arquitectura compartida.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -773,7 +773,7 @@ Se sospecha que una regla de seguridad impide una conexión TCP desde 10.1.0.4 h
 - **D.** IP flow verify
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -799,7 +799,7 @@ Vas a crear un Bastion Standard nuevo en una VNet. Quieres cumplir el tamaño m�
 - **D.** AzureBastionSubnet con /25
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 

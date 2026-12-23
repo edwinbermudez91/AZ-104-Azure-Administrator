@@ -5,7 +5,7 @@
 ¿Qué redundancia protege frente a pérdida de una zona?
 
 <details>
-<summary>Respuesta</summary>
+<summary><img src="../../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Respuesta</b></summary>
 
 ZRS, dentro de una región compatible.
 

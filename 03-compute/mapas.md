@@ -23,7 +23,7 @@ Coloca la máquina virtual en el centro. Dibuja una rama para la capacidad, otra
 La VM debe pasar a otro grupo de recursos en la misma región. ¿Es la misma operación que trasladarla a otra región?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Componentes y traslado de una VM](../assets/mapas/dia-15.svg)
 
@@ -46,7 +46,7 @@ El **tamaño** determina capacidad de proceso y límites de la VM. La **NIC** la
 > Si el usuario apagó el sistema operativo, revisa el estado en Azure. Tras desasignar la VM, los discos y otros recursos pueden seguir generando cargos.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -82,7 +82,7 @@ Una VM de laboratorio se apaga desde Linux por la noche. El portal indica Stoppe
 - **D.** Cambiar a una VM de menor tamaño sin desasignarla por la noche
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -108,7 +108,7 @@ Una VM y sus dependencias deben pasar a otra región compatible. Se requiere eva
 - **D.** Usar Azure Resource Mover para preparar el traslado
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -139,7 +139,7 @@ Separa dos preguntas. ¿Qué fallo debe tolerar la aplicación? ¿Cuántas insta
 Necesitas variar el número de VM según la demanda y distribuirlas entre zonas. ¿Qué dos decisiones combinarías?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Disponibilidad y conjuntos de escalado](../assets/mapas/dia-16.svg)
 
@@ -163,7 +163,7 @@ Un **dominio de error** agrupa infraestructura que comparte elementos como alime
 > Una sola VM en una zona sigue siendo una sola instancia. Para tolerar la pérdida de una zona, distribuye réplicas y revisa también los datos.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -198,7 +198,7 @@ Dos VM pertenecen a un conjunto de disponibilidad. El equipo quiere identificar 
 - **D.** La región
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -224,7 +224,7 @@ Un sitio debe seguir atendiendo solicitudes si una zona deja de estar disponible
 - **D.** Un conjunto de escalado de dos instancias limitado a una zona
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -255,7 +255,7 @@ Dibuja dos entradas que describan los mismos recursos. Marca cómo se llega a Az
 Recibes una plantilla JSON de ARM y quieres mantenerla en Bicep. ¿En qué sentido haces la conversión y qué revisas?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Plantillas ARM y Bicep](../assets/mapas/dia-17.svg)
 
@@ -279,7 +279,7 @@ Un archivo **Bicep** expresa el estado deseado. Los parámetros reciben valores 
 > Si te piden anticipar qué recursos cambiarán, usa what-if en el ámbito de destino. Compilar solo transforma el archivo.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -313,7 +313,7 @@ Tu archivo main.bicep modifica una red existente en rg-app. El responsable quier
 - **D.** az deployment group what-if
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -339,7 +339,7 @@ El equipo solo conserva el historial de una implementación correcta. Quiere rec
 - **D.** Usar what-if para generar un archivo Bicep a partir del historial
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -370,7 +370,7 @@ Dibuja dos aplicaciones alojadas en un plan de App Service. Anota qué comparten
 Necesitas más memoria por instancia. ¿Qué diferencia hay entre elegir un tamaño mayor y añadir más instancias del mismo tamaño?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Plan de App Service y escalado](../assets/mapas/dia-18.svg)
 
@@ -394,7 +394,7 @@ El **plan de App Service** proporciona las instancias y determina qué funciones
 > Si la aplicación debe consultar una base de datos privada, empieza por la salida mediante integración con VNet. Revisa después DNS y permisos.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -428,7 +428,7 @@ Una aplicación de App Service debe conservar su entrada pública y conectarse a
 - **D.** Una ranura de implementación en el mismo plan
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -454,7 +454,7 @@ Dos aplicaciones comparten un plan dedicado. Un proceso indivisible de una de el
 - **D.** Repartir el tráfico entre tres instancias del tamaño actual
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -485,7 +485,7 @@ Dibuja dos columnas, ensayo y producción. Escribe qué versión sirve cada ranu
 La versión 1 está en producción y la versión 2 ya pasó las pruebas en ensayo. ¿Dónde queda la versión 1 después del intercambio?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Ranuras de implementación](../assets/mapas/dia-19.svg)
 
@@ -509,7 +509,7 @@ Una **ranura de implementación** tiene su propio nombre de host y comparte los 
 > Si ensayo y producción usan bases distintas, marca cada cadena de conexión como configuración de ranura antes del intercambio.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -541,7 +541,7 @@ Las ranuras ensayo y producción usan bases diferentes. Tras intercambiar el có
 - **D.** Configurar el valor de cada entorno y marcar la cadena como ajuste de ranura
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -567,7 +567,7 @@ Tras un intercambio manual, producción sirve v3 y ensayo conserva v2. La v3 tie
 - **D.** Aumentar el número de instancias
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -598,7 +598,7 @@ Separa el lugar donde se guarda la imagen de los servicios donde se ejecuta. Añ
 Una aplicación debe aumentar o reducir sus réplicas según los mensajes de una cola. ¿Qué servicio de los dos dibujados ofrece ese escalado integrado y dónde puedes guardar la imagen?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Registro y ejecución de contenedores](../assets/mapas/dia-20.svg)
 
@@ -621,7 +621,7 @@ Una **imagen** empaqueta la aplicación y sus dependencias. Un **registro** alma
 > Si la imagen ya está en ACR y la tarea debe ejecutarse una vez, elige un entorno de ejecución. Comprueba que tenga permiso para extraer la imagen.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -655,7 +655,7 @@ Una imagen privada ya está en Azure Container Registry. Debes ejecutar un únic
 - **D.** Una nueva etiqueta para la imagen en el registro
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -681,7 +681,7 @@ Una aplicación de Container Apps consume una cola. Debe llegar a cero réplicas
 - **D.** Una tarea que reconstruya la imagen en ACR al cambiar el código
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 

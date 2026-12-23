@@ -130,7 +130,7 @@ El equipo puede crear máquinas virtuales en una suscripción. Debe conservar es
 - **D.** El rol Contributor en cada grupo
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -156,7 +156,7 @@ Operaciones debe poder cambiar la configuración de una cuenta de almacenamiento
 - **D.** Un bloqueo CanNotDelete
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 

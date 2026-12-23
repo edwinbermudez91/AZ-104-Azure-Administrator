@@ -1,7 +1,7 @@
 // Las preguntas se mantienen en las fichas Markdown. Valida antes de generar
 // el SVG para no publicar una solución que omita una de las alternativas.
 export function leerPreguntas(parte, id) {
-  const bloques = [...parte.matchAll(/^\*\*Caso (\d+) · (.+?)\*\*\n\n(.+?)\n\n([\s\S]*?)\n\n<details>\n<summary>Ver respuesta[^\n]*\n\n([\s\S]*?)\n<\/details>/gm)];
+  const bloques = [...parte.matchAll(/^\*\*Caso (\d+) · (.+?)\*\*\n\n(.+?)\n\n([\s\S]*?)\n\n<details>\n<summary>(?:<img [^>]+>\s*&nbsp;<b>)?Ver respuesta[^\n]*\n\n([\s\S]*?)\n<\/details>/gm)];
   if (bloques.length !== 2) throw Error('Se esperan dos casos en ' + id);
   return bloques.map(([, numero, titulo, pregunta, opciones, respuesta], i) => {
     const filas = texto => [...texto.matchAll(/^- \*\*([A-D])\.\*\* (.+)$/gm)]

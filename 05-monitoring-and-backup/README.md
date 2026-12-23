@@ -116,7 +116,7 @@ Una aplicación admite perder como máximo los últimos 20 minutos de cambios. E
 - **D.** RPO de 20 minutos y RTO de 90 minutos
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -142,7 +142,7 @@ Una VM protegida con Azure Backup sufrió un cambio de tamaño ayer. Hoy un usua
 - **D.** Informe de copias y restauración de archivos
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 

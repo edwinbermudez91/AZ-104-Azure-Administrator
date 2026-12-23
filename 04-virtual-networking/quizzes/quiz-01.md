@@ -5,7 +5,7 @@
 ¿Una conexión de peering es transitiva?
 
 <details>
-<summary>Respuesta</summary>
+<summary><img src="../../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Respuesta</b></summary>
 
 No, requiere configuración adicional de enrutamiento.
 

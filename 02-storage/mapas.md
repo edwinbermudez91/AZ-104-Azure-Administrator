@@ -23,7 +23,7 @@ Traza el camino desde una aplicación hasta un blob. Dibuja una pregunta sobre l
 Una aplicación usa el punto de conexión público y tiene una SAS de lectura válida. El firewall de la cuenta excluye su red. ¿Puede descargar el blob?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Acceso a Azure Storage](../assets/mapas/dia-04.svg)
 
@@ -47,7 +47,7 @@ El **firewall** limita el origen de las solicitudes al punto público. La **auto
 > Si necesitas cambiar la vigencia de varias SAS mediante una directiva almacenada, elige SAS de servicio y vincúlalas a esa directiva.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -82,7 +82,7 @@ Cuatro proveedores recibirán enlaces SAS para leer blobs del mismo contenedor. 
 - **D.** Cuatro SAS de servicio independientes
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -108,7 +108,7 @@ Una aplicación accede al punto público de Blob con una SAS válida. Funciona d
 - **D.** Autorizar la IP pública de salida de la nueva sede
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -139,7 +139,7 @@ Separa primero las copias locales de las distribuidas entre zonas. Divide cada r
 ¿Qué opción distribuye las copias entre zonas de la región principal y además replica en otra región, sin pedir lectura secundaria?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Cuenta y redundancia](../assets/mapas/dia-05.svg)
 
@@ -164,7 +164,7 @@ La **redundancia** determina dónde conserva Azure las copias de una cuenta. La 
 > Si piden tolerar la pérdida de una zona y leer en la secundaria sin conmutar, busca RA-GZRS y comprueba que el servicio lo admita.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -200,7 +200,7 @@ Una aplicación de Blob requiere copias entre zonas de la región primaria y lec
 - **D.** GZRS
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -226,7 +226,7 @@ Una cuenta de almacenamiento RA-GRS confirma una escritura a las 10:05. A las 10
 - **D.** La escritura se perdió con certeza
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -257,7 +257,7 @@ Dibuja dos ramas a partir de una cuenta de almacenamiento. En cada rama escribe 
 Se sobrescribió un blob y se eliminó un recurso compartido completo. ¿Qué característica buscarías en cada caso?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Azure Files y Blob Storage](../assets/mapas/dia-06.svg)
 
@@ -281,7 +281,7 @@ En Blob, el **nivel de acceso** determina disponibilidad y costos. El **ciclo de
 > Si exigen lectura inmediata, descarta Archive. Para archivar, comprueba también la redundancia de la cuenta. Son compatibles LRS, GRS y RA-GRS.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -317,7 +317,7 @@ En una cuenta estándar de uso general v2 se conservarán blobs en bloques duran
 - **D.** Cold
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -343,7 +343,7 @@ Se borró un archivo de Azure Files. El recurso compartido sigue disponible y ex
 - **D.** Recuperar un contenedor de Blob eliminado
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 

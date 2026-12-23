@@ -23,7 +23,7 @@ Dibuja la ficha de una persona. Separa su identidad, los grupos a los que perten
 Una invitada ya pertenece a un grupo. ¿Basta ese dato para asegurar que puede restablecer su contraseña por sí misma?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Usuarios y grupos de Microsoft Entra](../assets/mapas/dia-01.svg)
 
@@ -47,7 +47,7 @@ El **tipo de usuario** describe la relación con el inquilino. El **proveedor de
 > Si la pertenencia debe cambiar al cambiar de departamento, busca una regla dinámica y comprueba que el atributo esté actualizado.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -83,7 +83,7 @@ Cada noche se sincroniza el atributo department de los empleados. Debes mantener
 - **D.** Un grupo asignado con una licencia de producto
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 
@@ -109,7 +109,7 @@ Una empleada sin rol administrativo tiene una cuenta nativa de Entra ID incluida
 - **D.** Cambiar el tipo de usuario a Guest
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -140,7 +140,7 @@ Escribe tres preguntas junto a una asignación de rol. ¿Quién recibe el permis
 El grupo Soporte tiene el rol Reader en el grupo de recursos Web. ¿Qué permite esa asignación sobre una VM de Web y otra de Datos?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Roles y ámbitos de Azure RBAC](../assets/mapas/dia-02.svg)
 
@@ -164,7 +164,7 @@ Una **asignación** une una identidad, un rol y un ámbito. La jerarquía va de 
 > Un rol más limitado en un recurso no anula otro heredado. Suma las asignaciones directas y las recibidas por grupos.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart TD
@@ -198,7 +198,7 @@ Una auditora debe consultar la configuración de todos los recursos actuales y f
 - **D.** Reader en rg-pagos
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · D**
 
@@ -224,7 +224,7 @@ Luis recibe Contributor en la suscripción mediante el grupo Operadores. Tambié
 - **D.** Asignar Reader a Luis también en la suscripción
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -255,7 +255,7 @@ Dibuja cuatro necesidades y el control que corresponde a cada una. Encima escrib
 Quieres impedir que se elimine una VM y recibir un aviso al alcanzar el 80 % del presupuesto. ¿Qué dos controles necesitas?
 
 <details>
-<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver el mapa mental y comprobar mi respuesta</b></summary>
 
 ![Mapa mental de Gobernanza y costos](../assets/mapas/dia-03.svg)
 
@@ -280,7 +280,7 @@ Una **definición de directiva** contiene la condición y el efecto. La asignaci
 > Las etiquetas del grupo no se heredan automáticamente. Para corregir recursos existentes con Modify, revisa la tarea de corrección y su identidad.
 
 <details>
-<summary>Ver también el diagrama del caso</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver también el diagrama del caso</b></summary>
 
 ```mermaid
 flowchart LR
@@ -318,7 +318,7 @@ Cada grupo de recursos tiene la etiqueta CentroCosto. Cientos de recursos compat
 - **D.** Modify y esperar únicamente la evaluación periódica
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -344,7 +344,7 @@ El presupuesto mensual es de 2 000 USD. Hoy se han consumido 1 300 USD y la prev
 - **D.** Costo previsto al 120 %
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 

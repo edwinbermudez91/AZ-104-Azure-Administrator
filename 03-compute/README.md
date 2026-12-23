@@ -125,7 +125,7 @@ Una aplicación requiere instalar un controlador en el sistema operativo anfitri
 - **D.** Container Apps con escalado por eventos
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · B**
 
@@ -151,7 +151,7 @@ Una API ya funciona en App Service Standard. Cada entrega debe probarse en otra 
 - **D.** Un cambio de tamaño del plan
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 

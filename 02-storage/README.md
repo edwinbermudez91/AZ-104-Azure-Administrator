@@ -125,7 +125,7 @@ Una aplicación con identidad administrada utiliza Entra ID y la API de Blob. Ne
 - **D.** Storage Blob Data Reader en la cuenta
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · A**
 
@@ -151,7 +151,7 @@ Un proceso sustituye por error un contrato cada viernes. Debes recuperar el cont
 - **D.** Eliminación temporal de contenedores
 
 <details>
-<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Ver respuesta y explicación de las cuatro opciones</b></summary>
 
 **Respuesta correcta · C**
 

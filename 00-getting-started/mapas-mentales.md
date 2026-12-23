@@ -97,7 +97,7 @@ En los días 7 y 21, usa 12 minutos para reconstruir los mapas, 12 para resolver
 Une los días 2, 3 y 4. Una persona tiene Reader sobre una cuenta de almacenamiento con un bloqueo CanNotDelete y llega por una red permitida. Quiere leer un blob mediante Microsoft Entra ID. Dibuja por separado el acceso de administración y el acceso al dato.
 
 <details>
-<summary>Comprobar la decisión</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Comprobar la decisión</b></summary>
 
 Reader permite consultar la configuración de la cuenta y el bloqueo protege la cuenta contra la eliminación. Para leer el contenido con Entra ID se necesitan permisos sobre los datos, por ejemplo, el rol Storage Blob Data Reader en un ámbito adecuado. Marca el contenedor como posible ámbito y explica qué cambiaría al ampliar el rol a la cuenta. [Acceso a blobs con roles de Azure](https://learn.microsoft.com/es-es/azure/storage/blobs/assign-azure-role-data-access) · [Alcance de los bloqueos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources).
 
@@ -108,7 +108,7 @@ Reader permite consultar la configuración de la cuenta y el bloqueo protege la 
 Dibuja una aplicación web en dos VM con un balanceador. Luego dibuja otra versión en App Service. Marca dónde decides la capacidad, el número de instancias y la publicación de una versión nueva. Comprueba el resultado con los días 13, 16, 18 y 19.
 
 <details>
-<summary>Comprobar la decisión</summary>
+<summary><img src="../assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>Comprobar la decisión</b></summary>
 
 En las VM señala el tamaño, el número de instancias y el sondeo del balanceador. En App Service marca el plan, su escalado y, si el nivel las admite, las ranuras de ensayo y producción. El intercambio de ranuras cambia la versión publicada. [Opciones de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/availability) · [Planes de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans) · [Ranuras](https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots).
 
