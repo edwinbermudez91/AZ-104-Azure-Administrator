@@ -1,6 +1,6 @@
 # Almacenamiento en mapas
 
-[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Volver al módulo](README.md)
+[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Mapa del módulo 02](../assets/mapas/modulo-02.svg) · [Volver al módulo](README.md)
 
 **¿Cómo llego al dato, dónde están las copias y cómo lo recupero?**
 
@@ -19,7 +19,16 @@ Traza el camino desde una aplicación hasta un blob. Dibuja una pregunta sobre l
 Una aplicación usa el punto de conexión público y tiene una SAS de lectura válida. El firewall de la cuenta excluye su red. ¿Puede descargar el blob?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Acceso a Azure Storage](../assets/mapas/dia-04.svg)
+
+[Abrir el mapa del día 4 a tamaño completo](../assets/mapas/dia-04.svg)
+
+**El firewall bloquea la descarga.** La firma de acceso compartido (SAS) delimita recursos, permisos y vigencia. La solicitud también debe cumplir las reglas de red. Las dos preguntas son una guía de comprobación.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -30,7 +39,7 @@ flowchart TD
     C -->|Sí| D["Lectura permitida por ambos controles"]
 ```
 
-**El firewall bloquea la descarga.** La firma de acceso compartido (SAS) delimita recursos, permisos y vigencia. La solicitud también debe cumplir las reglas de red. Las dos preguntas son una guía de comprobación.
+</details>
 
 </details>
 
@@ -53,7 +62,16 @@ Separa primero las copias locales de las distribuidas entre zonas. Divide cada r
 ¿Qué opción distribuye las copias entre zonas de la región principal y además replica en otra región, sin pedir lectura secundaria?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Cuenta y redundancia](../assets/mapas/dia-05.svg)
+
+[Abrir el mapa del día 5 a tamaño completo](../assets/mapas/dia-05.svg)
+
+**GZRS.** La Z recuerda las zonas de la región principal y la G recuerda la copia geográfica asíncrona. En servicios compatibles, el prefijo RA añade lectura en la región secundaria.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -65,7 +83,7 @@ flowchart TD
     Z -->|Con secundaria| E["GZRS"]
 ```
 
-**GZRS.** La Z recuerda las zonas de la región principal y la G recuerda la copia geográfica asíncrona. En servicios compatibles, el prefijo RA añade lectura en la región secundaria.
+</details>
 
 </details>
 
@@ -88,7 +106,16 @@ Dibuja dos ramas a partir de una cuenta de almacenamiento. En cada rama escribe 
 Se sobrescribió un blob y se eliminó un recurso compartido completo. ¿Qué característica buscarías en cada caso?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Azure Files y Blob Storage](../assets/mapas/dia-06.svg)
+
+[Abrir el mapa del día 6 a tamaño completo](../assets/mapas/dia-06.svg)
+
+**Busca una versión anterior del blob y la opción de recuperar el recurso compartido eliminado.** Para este caso, las protecciones debían estar habilitadas y los datos aún disponibles. La eliminación temporal de un recurso compartido no recupera por sí sola un archivo borrado dentro de él.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -100,7 +127,7 @@ flowchart TD
     F --> T["Borrado del recurso compartido · eliminación temporal"]
 ```
 
-**Busca una versión anterior del blob y la opción de recuperar el recurso compartido eliminado.** Para este caso, las protecciones debían estar habilitadas y los datos aún disponibles. La eliminación temporal de un recurso compartido no recupera por sí sola un archivo borrado dentro de él.
+</details>
 
 </details>
 

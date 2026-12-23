@@ -1,6 +1,6 @@
 # Redes virtuales en mapas
 
-[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Volver al módulo](README.md)
+[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Mapa del módulo 04](../assets/mapas/modulo-04.svg) · [Volver al módulo](README.md)
 
 **¿A qué IP va la solicitud, por dónde pasa y qué regla la deja entrar?**
 
@@ -19,7 +19,16 @@ Dibuja una red virtual (VNet) con dos subredes. Coloca una máquina virtual (VM)
 Dos VM de la misma VNet necesitan comunicarse entre subredes. ¿Es obligatorio asignarles direcciones IP públicas?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Red virtual, subredes e IP](../assets/mapas/dia-08.svg)
+
+[Abrir el mapa del día 8 a tamaño completo](../assets/mapas/dia-08.svg)
+
+**Pueden usar sus IP privadas.** Azure proporciona rutas entre subredes de la VNet. Revisa que las rutas efectivas y las reglas de seguridad permitan la comunicación.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -29,7 +38,7 @@ flowchart TD
     B --> D["VM datos · 10.0.2.4"]
 ```
 
-**Pueden usar sus IP privadas.** Azure proporciona rutas entre subredes de la VNet. Revisa que las rutas efectivas y las reglas de seguridad permitan la comunicación.
+</details>
 
 </details>
 
@@ -52,7 +61,16 @@ Representa los grupos de seguridad de red (NSG) como dos controles. Dibuja uno e
 Una nueva conexión entrante está permitida en la subred y denegada en la NIC. ¿Llega a la VM?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Reglas efectivas de NSG y ASG](../assets/mapas/dia-09.svg)
+
+[Abrir el mapa del día 9 a tamaño completo](../assets/mapas/dia-09.svg)
+
+**Queda bloqueada en la NIC.** Para que pase una conexión nueva, los dos NSG asociados deben permitirla. Dentro de cada NSG se evalúa primero la regla coincidente con el número de prioridad más bajo.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart LR
@@ -63,7 +81,7 @@ flowchart LR
     C -->|Sí| V["VM"]
 ```
 
-**Queda bloqueada en la NIC.** Para que pase una conexión nueva, los dos NSG asociados deben permitirla. Dentro de cada NSG se evalúa primero la regla coincidente con el número de prioridad más bajo.
+</details>
 
 </details>
 
@@ -86,7 +104,16 @@ Dibuja tres redes como puntos. Marca solo los emparejamientos que se han creado.
 Hay emparejamiento entre A y B, y entre B y C. ¿Qué conexión falta para comunicar A y C directamente?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Emparejamiento de redes](../assets/mapas/dia-10.svg)
+
+[Abrir el mapa del día 10 a tamaño completo](../assets/mapas/dia-10.svg)
+
+**Falta emparejar A con C.** Los emparejamientos por sí solos no son transitivos. La línea punteada representa el enlace que falta.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart LR
@@ -95,7 +122,7 @@ flowchart LR
     A -.- C
 ```
 
-**Falta emparejar A con C.** Los emparejamientos por sí solos no son transitivos. La línea punteada representa el enlace que falta.
+</details>
 
 </details>
 
@@ -118,7 +145,16 @@ Dibuja una IP de destino y dos rutas efectivas que coincidan con ella. Escribe e
 Para 10.2.1.8 están activas dos rutas definidas por el usuario (UDR). Una cubre 10.2.0.0/16 y otra 0.0.0.0/0. ¿Cuál se elige?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Rutas definidas por el usuario](../assets/mapas/dia-11.svg)
+
+[Abrir el mapa del día 11 a tamaño completo](../assets/mapas/dia-11.svg)
+
+**Se elige 10.2.0.0/16.** Entre estas dos rutas gana el prefijo coincidente más largo. El siguiente salto indica hacia dónde se envía el tráfico. Las reglas de seguridad siguen siendo relevantes.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -128,7 +164,7 @@ flowchart TD
     C --> E["Predeterminada · queda en segundo lugar"]
 ```
 
-**Se elige 10.2.0.0/16.** Entre estas dos rutas gana el prefijo coincidente más largo. El siguiente salto indica hacia dónde se envía el tráfico. Las reglas de seguridad siguen siendo relevantes.
+</details>
 
 </details>
 
@@ -151,7 +187,16 @@ Dibuja dos caminos desde una subred hacia Storage. Anota qué dirección debe de
 Una aplicación debe llegar a Blob mediante una IP privada asignada en la VNet. ¿Qué tipo de punto de conexión eliges y qué verificas en DNS?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de DNS privado y acceso a servicios](../assets/mapas/dia-12.svg)
+
+[Abrir el mapa del día 12 a tamaño completo](../assets/mapas/dia-12.svg)
+
+**Punto de conexión privado.** Desde la red cliente, el nombre del servicio debe resolverse a la IP privada del punto. Con un punto de conexión de servicio, el destino conserva su dirección pública y el tráfico recorre la red troncal de Azure.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -162,7 +207,7 @@ flowchart TD
     C --> D["Private Link hacia Blob"]
 ```
 
-**Punto de conexión privado.** Desde la red cliente, el nombre del servicio debe resolverse a la IP privada del punto. Con un punto de conexión de servicio, el destino conserva su dirección pública y el tráfico recorre la red troncal de Azure.
+</details>
 
 </details>
 
@@ -185,7 +230,16 @@ Traza el recorrido de una conexión nueva desde el cliente hasta dos VM detrás 
 El sondeo declara que la VM 2 no está disponible y que la VM 1 está sana. ¿A cuál se dirigirán las nuevas conexiones de la regla?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Balanceo de carga](../assets/mapas/dia-13.svg)
+
+[Abrir el mapa del día 13 a tamaño completo](../assets/mapas/dia-13.svg)
+
+**A la VM 1.** El sondeo determina qué instancias pueden recibir nuevas conexiones. Si falla una comprobación, revisa el servicio, el puerto del sondeo y las reglas de red.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -196,7 +250,7 @@ flowchart TD
     S -.-> E["VM 2 · no disponible"]
 ```
 
-**A la VM 1.** El sondeo determina qué instancias pueden recibir nuevas conexiones. Si falla una comprobación, revisa el servicio, el puerto del sondeo y las reglas de red.
+</details>
 
 </details>
 
@@ -219,7 +273,16 @@ Separa la administración de una VM del tráfico de su aplicación. Escribe qué
 Necesitas administrar una VM sin IP pública propia y observar a lo largo del tiempo la conectividad entre dos máquinas. ¿Qué usarías?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Bastion y diagnóstico de red](../assets/mapas/dia-14.svg)
+
+[Abrir el mapa del día 14 a tamaño completo](../assets/mapas/dia-14.svg)
+
+**Azure Bastion para la sesión administrativa y Monitor de conexión para el seguimiento.** Si buscas explicar una ruta concreta, consulta el siguiente salto en Network Watcher.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart LR
@@ -231,7 +294,7 @@ flowchart LR
     E --> G["Siguiente salto · ruta"]
 ```
 
-**Azure Bastion para la sesión administrativa y Monitor de conexión para el seguimiento.** Si buscas explicar una ruta concreta, consulta el siguiente salto en Network Watcher.
+</details>
 
 </details>
 

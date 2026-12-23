@@ -84,42 +84,19 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
 
 ---
 
-## 🧠 Mapa Mental del Módulo 02
+## 🧠 Mapa mental del módulo 02
 
-```mermaid
-mindmap
-  root((02 · Azure Storage))
-    Servicios Principales
-      Blob Storage · Objetos no estructurados
-      Azure Files · Carpetas SMB y NFS
-      Queues y Tables · Mensajes y NoSQL simple
-    Redundancia y Costos
-      LRS · 1 datacenter 3 copias
-      ZRS · 3 zonas en 1 región
-      GRS y GZRS · 2 regiones 6 copias
-      Tiers · Hot · Cool · Cold · Archive
-    Acceso y Seguridad
-      Filtro 1 · Firewall VNet y Private Endpoint
-      Filtro 2 · RBAC Datos vs SAS vs Access Keys
-      Soft Delete · Versioning · Inmutabilidad
-    Herramientas
-      Azure CLI y AzCopy
-      Lifecycle Management automático
-```
+![Mapa mental de Almacenamiento](../assets/mapas/modulo-02.svg)
 
----
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-02.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
-## 🎧 Estudio Interactivo con NotebookLM (`notellm`)
+**¿Qué opción protege los datos si se pierde una zona y cuál permite recuperarlos si se borran?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
-1. Abre [**NotebookLM**](https://notebooklm.google.com/) y carga `02-storage/README.md` y `02-storage/mapas.md`.
-2. Genera el **Mapa mental** automático para explorar los tipos de redundancia, capas de acceso y métodos de autenticación.
-3. Usa este prompt interactivo en el chat de NotebookLM:
-
-```text
-Actúa como tutor de AZ-104. Con base en mis fuentes del Módulo 02 (Almacenamiento):
-1. Explícame con un cuadro comparativo rápido cuándo elegir LRS, ZRS, GRS o GZRS y qué pasa con las capas Hot/Cool/Archive.
-2. Luego hazme 4 preguntas de escenario real donde deba decidir entre Access Keys, SAS o RBAC de datos (Storage Blob Data Reader) y verifica mis respuestas.
-```
+| Día | Mapa mental | Práctica |
+| --- | --- | --- |
+| 4 | [Acceso a Azure Storage](../assets/mapas/dia-04.svg) | [Resolver el caso](mapas.md#día-4) |
+| 5 | [Cuenta y redundancia](../assets/mapas/dia-05.svg) | [Resolver el caso](mapas.md#día-5) |
+| 6 | [Azure Files y Blob Storage](../assets/mapas/dia-06.svg) | [Resolver el caso](mapas.md#día-6) |
 
 ---
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="182" height="26" role="img" aria-label="INTERACTIVO: NOTEBOOKLM">
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="26" role="img" aria-label="MAPAS MENTALES">
   <defs>
     <clipPath id="r"><rect width="182" height="26" rx="5" fill="#fff"/></clipPath>
   </defs>
@@ -7,7 +7,7 @@
     <rect x="94" width="88" height="26" fill="#7C3AED"/>
   </g>
   <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="9.5" font-weight="700">
-    <text x="47.0" y="16.6">INTERACTIVO</text>
-    <text x="138.0" y="16.6">NOTEBOOKLM</text>
+    <text x="47.0" y="16.6">MAPAS</text>
+    <text x="138.0" y="16.6">MENTALES</text>
   </g>
 </svg>

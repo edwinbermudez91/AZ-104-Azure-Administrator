@@ -84,41 +84,22 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
 
 ---
 
-## 🧠 Mapa Mental del Módulo 03
+## 🧠 Mapa mental del módulo 03
 
-```mermaid
-mindmap
-  root((03 · Cómputo en Azure))
-    Virtual Machines IaaS
-      Componentes · VM + Disco + NIC + NSG
-      Stopped vs Deallocated
-      Custom Script y Cloud-init
-    Disponibilidad y Escalado
-      Availability Sets · Fault y Update Domains
-      Availability Zones · 99.99% SLA
-      VMSS · Autoescalado de instancias
-    IaC · ARM y Bicep
-      Bicep · Compilar y Desplegar
-      what-if antes de aplicar cambios
-    PaaS y Contenedores
-      App Service Plan · Scale Up vs Scale Out
-      Deployment Slots · Swap sin caídas
-      ACR Registro Privado y ACI Contenedores
-```
+![Mapa mental de Cómputo](../assets/mapas/modulo-03.svg)
 
----
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-03.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
-## 🎧 Estudio Interactivo con NotebookLM (`notellm`)
+**¿Qué cambiarías si una aplicación necesita más memoria por instancia? ¿Y si necesita más instancias?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
-1. Abre [**NotebookLM**](https://notebooklm.google.com/) y agrega `03-compute/README.md` y `03-compute/mapas.md`.
-2. Haz clic en **Mapa mental** para repasar visualmente cuándo usar VM, VMSS, App Service o ACI.
-3. Pega este prompt en NotebookLM:
-
-```text
-Actúa como mentor de AZ-104. Con mis fuentes del Módulo 03 (Cómputo):
-1. Explícame de forma sencilla la diferencia entre Availability Sets, Availability Zones y VMSS, y entre Scale Up vs Scale Out en App Service.
-2. Dame 4 mini-casos de examen (ej. Deployment Slots, Stopped vs Deallocated, Bicep what-if) y corrige mis respuestas paso a paso.
-```
+| Día | Mapa mental | Práctica |
+| --- | --- | --- |
+| 15 | [Componentes y traslado de una VM](../assets/mapas/dia-15.svg) | [Resolver el caso](mapas.md#día-15) |
+| 16 | [Disponibilidad y conjuntos de escalado](../assets/mapas/dia-16.svg) | [Resolver el caso](mapas.md#día-16) |
+| 17 | [Plantillas ARM y Bicep](../assets/mapas/dia-17.svg) | [Resolver el caso](mapas.md#día-17) |
+| 18 | [Plan de App Service y escalado](../assets/mapas/dia-18.svg) | [Resolver el caso](mapas.md#día-18) |
+| 19 | [Ranuras de implementación](../assets/mapas/dia-19.svg) | [Resolver el caso](mapas.md#día-19) |
+| 20 | [Registro y ejecución de contenedores](../assets/mapas/dia-20.svg) | [Resolver el caso](mapas.md#día-20) |
 
 ---
 

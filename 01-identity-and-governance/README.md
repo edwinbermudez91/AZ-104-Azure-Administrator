@@ -90,44 +90,19 @@ az lock create --name "no-borrar-prod" --lock-type CanNotDelete --resource-group
 
 ---
 
-## 🧠 Mapa Mental del Módulo 01
+## 🧠 Mapa mental del módulo 01
 
-```mermaid
-mindmap
-  root((01 · Identidad y Gobernanza))
-    Microsoft Entra ID
-      Usuarios Miembros e Invitados B2B
-      Grupos de Seguridad y Licencias
-      SSPR Autoservicio de Contraseña
-    Ámbitos y Herencia
-      Management Group
-      Suscripción
-      Resource Group
-      Recurso individual
-    Azure RBAC
-      Quién · Principal
-      Qué · Owner vs Contributor vs Reader
-      Dónde · Scope heredado hacia abajo
-    Gobernanza y Costos
-      Azure Policy · Reglas sobre propiedades
-      Locks · CanNotDelete y ReadOnly
-      Tags y Alertas de Presupuesto
-```
+![Mapa mental de Identidad y gobernanza](../assets/mapas/modulo-01.svg)
 
----
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-01.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
-## 🎧 Estudio Interactivo con NotebookLM (`notellm`)
+**¿Qué cambia al asignar un rol a la suscripción en lugar de asignarlo a un solo recurso?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
-Lleva este módulo a [**NotebookLM**](https://notebooklm.google.com/) para estudiar de forma interactiva:
-1. Abre [notebooklm.google.com](https://notebooklm.google.com/) y sube este archivo (`01-identity-and-governance/README.md`) junto con [`mapas.md`](mapas.md).
-2. En el panel derecho pulsa **Mapa mental** para navegar cada concepto haciendo clic en las ramas, o **Resumen de audio** para escucharlo como podcast.
-3. Pega este prompt en el chat de NotebookLM para practicar como en el examen:
-
-```text
-Actúa como instructor experto de AZ-104. Usando únicamente mis fuentes del Módulo 01 (Identidad y Gobernanza):
-1. Hazme 5 preguntas tipo caso práctico de examen (una a la vez) sobre Entra ID, herencia de RBAC, diferencia entre RBAC y Azure Policy, y Resource Locks.
-2. Espera mi respuesta antes de mostrar la solución y explícame paso a paso por qué las otras opciones son incorrectas.
-```
+| Día | Mapa mental | Práctica |
+| --- | --- | --- |
+| 1 | [Usuarios y grupos de Microsoft Entra](../assets/mapas/dia-01.svg) | [Resolver el caso](mapas.md#día-1) |
+| 2 | [Roles y ámbitos de Azure RBAC](../assets/mapas/dia-02.svg) | [Resolver el caso](mapas.md#día-2) |
+| 3 | [Gobernanza y costos](../assets/mapas/dia-03.svg) | [Resolver el caso](mapas.md#día-3) |
 
 ---
 

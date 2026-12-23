@@ -1,6 +1,6 @@
 # Identidad y gobernanza en mapas
 
-[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Volver al módulo](README.md)
+[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Mapa del módulo 01](../assets/mapas/modulo-01.svg) · [Volver al módulo](README.md)
 
 **¿Quién puede actuar, sobre qué recurso y bajo qué condiciones?**
 
@@ -19,7 +19,16 @@ Dibuja la ficha de una persona. Separa su identidad, los grupos a los que perten
 Una invitada ya pertenece a un grupo. ¿Basta ese dato para asegurar que puede restablecer su contraseña por sí misma?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Usuarios y grupos de Microsoft Entra](../assets/mapas/dia-01.svg)
+
+[Abrir el mapa del día 1 a tamaño completo](../assets/mapas/dia-01.svg)
+
+**La pertenencia al grupo es insuficiente.** Comprueba qué organización administra la contraseña, si la cuenta está incluida en el autoservicio y si dispone de los métodos requeridos. Para una identidad externa, la recuperación puede depender de su proveedor de identidad.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -31,7 +40,7 @@ flowchart TD
     R --> M["Directiva y métodos registrados"]
 ```
 
-**La pertenencia al grupo es insuficiente.** Comprueba qué organización administra la contraseña, si la cuenta está incluida en el autoservicio y si dispone de los métodos requeridos. Para una identidad externa, la recuperación puede depender de su proveedor de identidad.
+</details>
 
 </details>
 
@@ -54,7 +63,16 @@ Escribe tres preguntas junto a una asignación de rol. ¿Quién recibe el permis
 El grupo Soporte tiene el rol Reader en el grupo de recursos Web. ¿Qué permite esa asignación sobre una VM de Web y otra de Datos?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Roles y ámbitos de Azure RBAC](../assets/mapas/dia-02.svg)
+
+[Abrir el mapa del día 2 a tamaño completo](../assets/mapas/dia-02.svg)
+
+**Permite consultar la configuración de la VM de Web.** El rol se hereda hacia los recursos del grupo. Esta asignación no concede permisos sobre la VM de Datos. Para calcular el acceso total, revisa las demás asignaciones aplicables.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -64,7 +82,7 @@ flowchart TD
     D --> V["VM de Web · hereda el rol"]
 ```
 
-**Permite consultar la configuración de la VM de Web.** El rol se hereda hacia los recursos del grupo. Esta asignación no concede permisos sobre la VM de Datos. Para calcular el acceso total, revisa las demás asignaciones aplicables.
+</details>
 
 </details>
 
@@ -87,7 +105,16 @@ Dibuja cuatro necesidades y el control que corresponde a cada una. Encima escrib
 Quieres impedir que se elimine una VM y recibir un aviso al alcanzar el 80 % del presupuesto. ¿Qué dos controles necesitas?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Gobernanza y costos](../assets/mapas/dia-03.svg)
+
+[Abrir el mapa del día 3 a tamaño completo](../assets/mapas/dia-03.svg)
+
+**Un bloqueo CanNotDelete y una alerta de presupuesto al 80 %.** El bloqueo protege la VM frente a su eliminación en el plano de administración. El aviso por sí solo deja los recursos en ejecución.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart LR
@@ -101,7 +128,7 @@ flowchart LR
     E --> I["Presupuesto y alerta"]
 ```
 
-**Un bloqueo CanNotDelete y una alerta de presupuesto al 80 %.** El bloqueo protege la VM frente a su eliminación en el plano de administración. El aviso por sí solo deja los recursos en ejecución.
+</details>
 
 </details>
 

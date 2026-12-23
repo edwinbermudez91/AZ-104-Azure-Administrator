@@ -1,6 +1,6 @@
 # Cómputo en mapas
 
-[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Volver al módulo](README.md)
+[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Mapa del módulo 03](../assets/mapas/modulo-03.svg) · [Volver al módulo](README.md)
 
 **¿Qué voy a ejecutar, cómo se despliega y qué ocurre si cambia la demanda?**
 
@@ -19,7 +19,16 @@ Coloca la máquina virtual en el centro. Dibuja una rama para la capacidad, otra
 La VM debe pasar a otro grupo de recursos en la misma región. ¿Es la misma operación que trasladarla a otra región?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Componentes y traslado de una VM](../assets/mapas/dia-15.svg)
+
+[Abrir el mapa del día 15 a tamaño completo](../assets/mapas/dia-15.svg)
+
+**Son operaciones distintas.** Cambiar de grupo o suscripción conserva la región. Para un traslado regional puedes usar Azure Resource Mover si el escenario es compatible. En ambos casos revisa las dependencias de la VM.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -31,7 +40,7 @@ flowchart TD
     U --> R["Otra región · Azure Resource Mover"]
 ```
 
-**Son operaciones distintas.** Cambiar de grupo o suscripción conserva la región. Para un traslado regional puedes usar Azure Resource Mover si el escenario es compatible. En ambos casos revisa las dependencias de la VM.
+</details>
 
 </details>
 
@@ -54,7 +63,16 @@ Separa dos preguntas. ¿Qué fallo debe tolerar la aplicación? ¿Cuántas insta
 Necesitas variar el número de VM según la demanda y distribuirlas entre zonas. ¿Qué dos decisiones combinarías?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Disponibilidad y conjuntos de escalado](../assets/mapas/dia-16.svg)
+
+[Abrir el mapa del día 16 a tamaño completo](../assets/mapas/dia-16.svg)
+
+**Un conjunto de escalado de máquinas virtuales (VMSS) distribuido entre zonas** con reglas de escalado. Comprueba que la región y los tamaños elegidos admitan las zonas necesarias.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -65,7 +83,7 @@ flowchart TD
     C --> V["VM Scale Sets · número de instancias"]
 ```
 
-**Un conjunto de escalado de máquinas virtuales (VMSS) distribuido entre zonas** con reglas de escalado. Comprueba que la región y los tamaños elegidos admitan las zonas necesarias.
+</details>
 
 </details>
 
@@ -88,7 +106,16 @@ Dibuja dos entradas que describan los mismos recursos. Marca cómo se llega a Az
 Recibes una plantilla JSON de ARM y quieres mantenerla en Bicep. ¿En qué sentido haces la conversión y qué revisas?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Plantillas ARM y Bicep](../assets/mapas/dia-17.svg)
+
+[Abrir el mapa del día 17 a tamaño completo](../assets/mapas/dia-17.svg)
+
+**Descompila JSON de ARM a Bicep.** Revisa parámetros, recursos, dependencias y salidas antes de implementar. La conversión puede requerir correcciones manuales.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -98,7 +125,7 @@ flowchart TD
     J -.->|Descompilar y revisar| B
 ```
 
-**Descompila JSON de ARM a Bicep.** Revisa parámetros, recursos, dependencias y salidas antes de implementar. La conversión puede requerir correcciones manuales.
+</details>
 
 </details>
 
@@ -121,7 +148,16 @@ Dibuja dos aplicaciones alojadas en un plan de App Service. Anota qué comparten
 Necesitas más memoria por instancia. ¿Qué diferencia hay entre elegir un tamaño mayor y añadir más instancias del mismo tamaño?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Plan de App Service y escalado](../assets/mapas/dia-18.svg)
+
+[Abrir el mapa del día 18 a tamaño completo](../assets/mapas/dia-18.svg)
+
+**El escalado vertical permite elegir una instancia con más memoria.** El horizontal aumenta el número de instancias. En un plan dedicado compartido por varias aplicaciones, revisa cómo afecta un cambio de plan a todas ellas.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -131,7 +167,7 @@ flowchart TD
     P --> B["Aplicación B"]
 ```
 
-**El escalado vertical permite elegir una instancia con más memoria.** El horizontal aumenta el número de instancias. En un plan dedicado compartido por varias aplicaciones, revisa cómo afecta un cambio de plan a todas ellas.
+</details>
 
 </details>
 
@@ -154,7 +190,16 @@ Dibuja dos columnas, ensayo y producción. Escribe qué versión sirve cada ranu
 La versión 1 está en producción y la versión 2 ya pasó las pruebas en ensayo. ¿Dónde queda la versión 1 después del intercambio?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Ranuras de implementación](../assets/mapas/dia-19.svg)
+
+[Abrir el mapa del día 19 a tamaño completo](../assets/mapas/dia-19.svg)
+
+**La versión 1 queda en ensayo.** Un segundo intercambio permite volver a servir esa versión si se conserva allí. Revisa los valores vinculados a cada ranura porque algunos ajustes permanecen en ella.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart LR
@@ -162,7 +207,7 @@ flowchart LR
     C["Antes · producción con v1"] -->|Intercambio| D["Después · ensayo con v1"]
 ```
 
-**La versión 1 queda en ensayo.** Un segundo intercambio permite volver a servir esa versión si se conserva allí. Revisa los valores vinculados a cada ranura porque algunos ajustes permanecen en ella.
+</details>
 
 </details>
 
@@ -185,7 +230,16 @@ Separa el lugar donde se guarda la imagen de los servicios donde se ejecuta. Añ
 Una aplicación debe aumentar o reducir sus réplicas según los mensajes de una cola. ¿Qué servicio de los dos dibujados ofrece ese escalado integrado y dónde puedes guardar la imagen?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Registro y ejecución de contenedores](../assets/mapas/dia-20.svg)
+
+[Abrir el mapa del día 20 a tamaño completo](../assets/mapas/dia-20.svg)
+
+**Azure Container Apps para las réplicas y Azure Container Registry (ACR) para la imagen.** Azure Container Instances (ACI) permite ejecutar un grupo de contenedores sin administrar máquinas virtuales.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -195,7 +249,7 @@ flowchart TD
     C --> E["Escalar réplicas por eventos"]
 ```
 
-**Azure Container Apps para las réplicas y Azure Container Registry (ACR) para la imagen.** Azure Container Instances (ACI) permite ejecutar un grupo de contenedores sin administrar máquinas virtuales.
+</details>
 
 </details>
 

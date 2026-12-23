@@ -76,42 +76,21 @@ Si cae una **región entera**, **Azure Backup** restaura datos pero puede tardar
 
 ---
 
-## 🧠 Mapa Mental del Módulo 05
+## 🧠 Mapa mental del módulo 05
 
-```mermaid
-mindmap
-  root((05 · Monitorización y Respaldo))
-    Azure Monitor
-      Métricas · Valores numéricos en tiempo real
-      Activity Log · 90 días plano de control
-      Diagnostic Settings · Envío a Log Analytics
-      Log Analytics · Consultas KQL con pipes
-    Alertas y Respuesta
-      Alert Rule · Condición y Severidad
-      Action Group · Email · SMS · Webhook · Automatización
-    Azure Backup
-      Recovery Services Vault
-      Políticas de retención y Soft Delete
-      Restauración de archivos o VMs completas
-    Continuidad DR
-      Azure Site Recovery ASR
-      Replicación continua entre regiones
-      Test Failover sin afectar producción
-```
+![Mapa mental de Monitorización y respaldo](../assets/mapas/modulo-05.svg)
 
----
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-05.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
-## 🎧 Estudio Interactivo con NotebookLM (`notellm`)
+**¿Qué usarías para recuperar un archivo borrado? ¿Y para reanudar el servicio en otra región?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
-1. Abre [**NotebookLM**](https://notebooklm.google.com/) y carga `05-monitoring-and-backup/README.md`, `05-monitoring-and-backup/mapas.md` y [`08-cheat-sheets/kql.md`](../08-cheat-sheets/kql.md).
-2. Genera el **Mapa mental** y el **Resumen de audio** para repasar antes de tus simulacros.
-3. Usa este prompt interactivo en NotebookLM:
-
-```text
-Actúa como instructor de AZ-104. Con base en mis fuentes del Módulo 05 (Monitorización y Respaldo):
-1. Explícame la diferencia práctica entre Metrics, Activity Log y Log Analytics (KQL), y entre Azure Backup vs Azure Site Recovery (RPO/RTO).
-2. Hazme 4 preguntas tipo examen donde deba elegir la consulta KQL correcta, configurar un Action Group o decidir entre Backup y Site Recovery.
-```
+| Día | Mapa mental | Práctica |
+| --- | --- | --- |
+| 22 | [Métricas, actividad y registros](../assets/mapas/dia-22.svg) | [Resolver el caso](mapas.md#día-22) |
+| 23 | [Consultas KQL en Log Analytics](../assets/mapas/dia-23.svg) | [Resolver el caso](mapas.md#día-23) |
+| 24 | [Alertas y grupos de acciones](../assets/mapas/dia-24.svg) | [Resolver el caso](mapas.md#día-24) |
+| 25 | [Azure Backup y restauración](../assets/mapas/dia-25.svg) | [Resolver el caso](mapas.md#día-25) |
+| 26 | [Azure Site Recovery y continuidad](../assets/mapas/dia-26.svg) | [Resolver el caso](mapas.md#día-26) |
 
 ---
 

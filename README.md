@@ -7,7 +7,7 @@
   <a href="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator/actions/workflows/check-links.yml"><img src="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator/actions/workflows/check-links.yml/badge.svg" alt="Validar Enlaces" /></a>
   <a href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104"><img src="./assets/botones/badge-az104.svg" height="24" alt="Certificación Azure AZ-104" /></a>
   <a href="./00-getting-started/study-plan.md"><img src="./assets/botones/badge-plan.svg" height="24" alt="Plan 28 Días y 24 Mapas" /></a>
-  <a href="https://notebooklm.google.com/"><img src="./assets/botones/badge-notebooklm.svg" height="24" alt="Interactivo NotebookLM" /></a>
+  <a href="#mapas-mentales"><img src="./assets/botones/badge-mapas.svg" height="24" alt="Abrir los mapas mentales" /></a>
   <a href="./LICENSE"><img src="./assets/botones/badge-mit.svg" height="24" alt="Licencia MIT" /></a>
 </p>
 
@@ -23,7 +23,7 @@
 
 <p align="center">
   <b>Aprende Azure desde cero hasta nivel certificación <a href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104">Microsoft Azure Administrator (AZ-104)</a>.</b><br>
-  Explicaciones paso a paso, laboratorios reales con Azure CLI, autoevaluaciones, mapas mentales y prompts para estudiar con <b>NotebookLM</b>.<br>
+  Explicaciones paso a paso, laboratorios reales con Azure CLI, autoevaluaciones y <b>mapas mentales</b> para repasar cada tema sin conexión.<br>
   <sub>🔗 Parte del ecosistema práctico Cloud Native &amp; DevOps de <a href="https://github.com/edwinbermudez91"><b>@edwinbermudez91</b></a>.</sub>
 </p>
 
@@ -54,7 +54,7 @@
 1. **Prepara tu entorno:** Instala Azure CLI, Git y Bicep siguiendo [**00 · Preparación del entorno**](./00-getting-started/environment-setup.md).
 2. **Organiza tu calendario:** Revisa el [**Plan de estudio de 28 días**](./00-getting-started/study-plan.md) y el [**Plan de 24 mapas mentales**](./00-getting-started/mapas-mentales.md).
 3. **Estudia módulo por módulo:** Lee la explicación paso a paso de cada módulo (`01` → `05`), haz su laboratorio y valida con su quiz.
-4. **Refuerza con NotebookLM:** Al final de cada módulo encontrarás su **Mapa Mental** y un **prompt listo para NotebookLM** para repasar con audio, tarjetas y preguntas interactivas.
+4. **Repasa con los [mapas mentales](#mapas-mentales)**. Elige una rama, intenta explicarla sin mirar y comprueba tu respuesta con el caso del día.
 
 ---
 
@@ -109,13 +109,23 @@ flowchart LR
 
 ---
 
-## 🧠 Estudio interactivo con NotebookLM
+<a id="mapas-mentales"></a>
 
-Al final de **cada módulo (`01`–`05`)** incluimos un **Mapa Mental en Mermaid** y una guía para usar [**NotebookLM**](https://notebooklm.google.com/) de Google como tutor interactivo:
+## 🧠 Mapas mentales del AZ-104
 
-1. Entra a [notebooklm.google.com](https://notebooklm.google.com/) y crea un nuevo cuaderno llamado `AZ-104 Azure Administrator`.
-2. Agrega como fuentes los archivos `README.md` y `mapas.md` del módulo que estás estudiando (o la URL de Microsoft Learn).
-3. Haz clic en **Mapa mental (Mind Map)** en el panel derecho de NotebookLM para explorar cada concepto haciendo clic en sus ramas, o usa **Resumen de audio (Audio Overview)** y los **prompts interactivos** incluidos al final de cada módulo.
+Abre uno de los **5 resúmenes** o elige el número del día para ver uno de los **24 mapas por tema**. Los archivos SVG se pueden ampliar y consultar sin conexión con una copia local del repositorio.
+
+| Mapa del módulo | Mapas por día | Casos y fuentes de Microsoft Learn |
+| --- | --- | --- |
+| [01 · Identidad y gobernanza](./assets/mapas/modulo-01.svg) | [1](./assets/mapas/dia-01.svg) · [2](./assets/mapas/dia-02.svg) · [3](./assets/mapas/dia-03.svg) | [Practicar](./01-identity-and-governance/mapas.md) |
+| [02 · Almacenamiento](./assets/mapas/modulo-02.svg) | [4](./assets/mapas/dia-04.svg) · [5](./assets/mapas/dia-05.svg) · [6](./assets/mapas/dia-06.svg) | [Practicar](./02-storage/mapas.md) |
+| [03 · Cómputo](./assets/mapas/modulo-03.svg) | [15](./assets/mapas/dia-15.svg) · [16](./assets/mapas/dia-16.svg) · [17](./assets/mapas/dia-17.svg) · [18](./assets/mapas/dia-18.svg) · [19](./assets/mapas/dia-19.svg) · [20](./assets/mapas/dia-20.svg) | [Practicar](./03-compute/mapas.md) |
+| [04 · Redes virtuales](./assets/mapas/modulo-04.svg) | [8](./assets/mapas/dia-08.svg) · [9](./assets/mapas/dia-09.svg) · [10](./assets/mapas/dia-10.svg) · [11](./assets/mapas/dia-11.svg) · [12](./assets/mapas/dia-12.svg) · [13](./assets/mapas/dia-13.svg) · [14](./assets/mapas/dia-14.svg) | [Practicar](./04-virtual-networking/mapas.md) |
+| [05 · Monitorización y respaldo](./assets/mapas/modulo-05.svg) | [22](./assets/mapas/dia-22.svg) · [23](./assets/mapas/dia-23.svg) · [24](./assets/mapas/dia-24.svg) · [25](./assets/mapas/dia-25.svg) · [26](./assets/mapas/dia-26.svg) | [Practicar](./05-monitoring-and-backup/mapas.md) |
+
+[Ver los temas en el calendario de 28 días](./00-getting-started/mapas-mentales.md#calendario)
+
+![Mapa mental de identidad y gobernanza con ramas de Entra ID, RBAC, gobernanza y costos](./assets/mapas/modulo-01.svg)
 
 ---
 

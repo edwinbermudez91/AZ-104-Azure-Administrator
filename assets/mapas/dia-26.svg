@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="titulo resumen">
+<title id="titulo">AZ-104 · DÍA 26 · Recuperación</title>
+<desc id="resumen">Datos — Recuperar un estado anterior · Restaurar con Azure Backup. Continuidad — Reanudar el servicio · Usar Azure Site Recovery. Preparación — Replicar las VM · Preparar la región secundaria. Conmutación — Elegir el punto de recuperación · Validar el servicio en destino</desc>
+<rect width="1320" height="620" rx="24" fill="#fbfcff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<g>
+<path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
+<path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="114" r="4" fill="#205abb"/>
+<text x="154" y="75" font-size="23" font-weight="500" fill="#162e4b">Recuperar un</text>
+<text x="154" y="101" font-size="23" font-weight="500" fill="#162e4b">estado anterior</text>
+<path d="M 327 166 C 292 166, 324 286, 252 286 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="286" r="4" fill="#205abb"/>
+<text x="154" y="247" font-size="23" font-weight="500" fill="#162e4b">Restaurar con</text>
+<text x="154" y="273" font-size="23" font-weight="500" fill="#162e4b">Azure Backup</text>
+<rect x="240" y="133" width="234" height="66" rx="33" fill="#e5efff" stroke="#205abb" stroke-width="2"/>
+<text x="357" y="173" font-size="22" font-weight="700" fill="#205abb">Datos</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 166, 963 166" fill="none" stroke="#00776c" stroke-width="9"/>
+<path d="M 993 166 C 1028 166, 996 114, 1068 114 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="114" r="4" fill="#00776c"/>
+<text x="1166" y="88" font-size="23" font-weight="500" fill="#162e4b">Reanudar el servicio</text>
+<path d="M 993 166 C 1028 166, 996 286, 1068 286 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="286" r="4" fill="#00776c"/>
+<text x="1166" y="247" font-size="23" font-weight="500" fill="#162e4b">Usar Azure</text>
+<text x="1166" y="273" font-size="23" font-weight="500" fill="#162e4b">Site Recovery</text>
+<rect x="846" y="133" width="234" height="66" rx="33" fill="#d9f6ef" stroke="#00776c" stroke-width="2"/>
+<text x="963" y="173" font-size="22" font-weight="700" fill="#00776c">Continuidad</text>
+</g>
+<g>
+<path d="M 660 310 C 505 310, 516 454, 357 454" fill="none" stroke="#7040b5" stroke-width="9"/>
+<path d="M 327 454 C 292 454, 324 402, 252 402 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="402" r="4" fill="#7040b5"/>
+<text x="154" y="376" font-size="23" font-weight="500" fill="#162e4b">Replicar las VM</text>
+<path d="M 327 454 C 292 454, 324 574, 252 574 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="574" r="4" fill="#7040b5"/>
+<text x="154" y="535" font-size="23" font-weight="500" fill="#162e4b">Preparar la</text>
+<text x="154" y="561" font-size="23" font-weight="500" fill="#162e4b">región secundaria</text>
+<rect x="240" y="421" width="234" height="66" rx="33" fill="#f0e8ff" stroke="#7040b5" stroke-width="2"/>
+<text x="357" y="461" font-size="22" font-weight="700" fill="#7040b5">Preparación</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 454, 963 454" fill="none" stroke="#aa440d" stroke-width="9"/>
+<path d="M 993 454 C 1028 454, 996 402, 1068 402 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="402" r="4" fill="#aa440d"/>
+<text x="1166" y="363" font-size="23" font-weight="500" fill="#162e4b">Elegir el punto</text>
+<text x="1166" y="389" font-size="23" font-weight="500" fill="#162e4b">de recuperación</text>
+<path d="M 993 454 C 1028 454, 996 574, 1068 574 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="574" r="4" fill="#aa440d"/>
+<text x="1166" y="535" font-size="23" font-weight="500" fill="#162e4b">Validar el servicio</text>
+<text x="1166" y="561" font-size="23" font-weight="500" fill="#162e4b">en destino</text>
+<rect x="846" y="421" width="234" height="66" rx="33" fill="#ffeddb" stroke="#aa440d" stroke-width="2"/>
+<text x="963" y="461" font-size="22" font-weight="700" fill="#aa440d">Conmutación</text>
+</g>
+<circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
+<text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
+<path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
+<text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Recuperación</text>
+<text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">DÍA 26</text>
+</g>
+</svg>

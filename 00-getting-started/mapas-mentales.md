@@ -2,7 +2,7 @@
 
 [Plan de estudio](study-plan.md) · [Empezar con el día 1](../01-identity-and-governance/mapas.md#día-1) · [Calendario](#calendario) · [Plantilla](#plantilla-para-otro-tema)
 
-Dedica los **36 minutos de teoría** de cada día a resolver una pregunta con un dibujo. En cuatro semanas tendrás 24 mapas propios y cuatro sesiones de repaso. Basta con papel y lápiz. Cada tema incluye un modelo desplegable en Mermaid, un caso resuelto, una variante y sus lecturas de Microsoft Learn.
+Dedica los **36 minutos de teoría** de cada día a resolver una pregunta con un dibujo. El [índice de mapas](../README.md#mapas-mentales) reúne cinco resúmenes y 24 mapas por tema en formato SVG. El calendario incluye cuatro días de repaso. Elige **Ver mapa** para estudiar directamente o abre el título del tema para resolver el caso antes de ver la respuesta.
 
 La [guía oficial del AZ-104](https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104) define las aptitudes medidas desde el 17 de abril de 2026. El calendario, los dibujos y los casos son propuestas de estudio de este repositorio. Las explicaciones técnicas se basan únicamente en documentación oficial de Microsoft.
 
@@ -25,7 +25,7 @@ Los días siguen el orden del [plan de 28 días](study-plan.md). Los porcentajes
 | 0–4 | El primer día escribe las cinco preguntas centrales. Después, reconstruye de memoria una relación de ayer. Desde la segunda semana añade otra de hace siete días. | Una duda concreta que quieras resolver. |
 | 4–12 | Abre el tema del día, lee el caso y consulta la sección pertinente de Microsoft Learn al pie de la ficha. | Una frase que explique la decisión. |
 | 12–22 | Cierra la lectura y dibuja el caso. Usa una pregunta central y etiquetas cortas. | Un dibujo que puedas explicar en voz alta. |
-| 22–30 | Abre «Ver el dibujo y comprobar mi respuesta». Compara relaciones y corrige el primer error. | Una flecha corregida o una razón para mantenerla. |
+| 22–30 | Abre «Ver el mapa mental y comprobar mi respuesta». Compara relaciones y corrige el primer error. | Una flecha corregida o una razón para mantenerla. |
 | 30–36 | Oculta el modelo, resuelve la variante y anota qué cambió. | Una respuesta que puedas justificar sin mirar. |
 
 **Cómo elegir el dibujo.** Usa ramas para agrupar conceptos, una jerarquía para herencia, flechas para recorridos y una línea de tiempo para cambios. Si dudas entre servicios, dibuja dos caminos y escribe la condición que decide entre ellos. Si una rama exige otra explicación, pásala a una segunda hoja.
@@ -36,51 +36,51 @@ Los días siguen el orden del [plan de 28 días](study-plan.md). Los porcentajes
 
 ### Semana 1 · Identidad, gobernanza y almacenamiento
 
-| Día | Tema | Pregunta para empezar el dibujo |
-| --- | --- | --- |
-| 1 | [Usuarios y grupos de Microsoft Entra](../01-identity-and-governance/mapas.md#día-1) | ¿Quién es y cómo recupera el acceso? |
-| 2 | [Roles y ámbitos de Azure RBAC](../01-identity-and-governance/mapas.md#día-2) | ¿Quién puede hacer qué y dónde? |
-| 3 | [Gobernanza y costos](../01-identity-and-governance/mapas.md#día-3) | ¿Qué control se aplica a cada necesidad? |
-| 4 | [Acceso a Azure Storage](../02-storage/mapas.md#día-4) | ¿Puedo llegar al servicio? ¿Tengo permiso de lectura? |
-| 5 | [Cuenta y redundancia](../02-storage/mapas.md#día-5) | ¿Una o varias zonas? ¿Una o dos regiones? |
-| 6 | [Azure Files y Blob Storage](../02-storage/mapas.md#día-6) | ¿Se sobrescribió un objeto o se borró un recurso compartido? |
-| 7 | [Repaso de identidad y almacenamiento](#repaso-del-día-7) | Una persona quiere leer un blob. ¿Qué debe cumplirse? |
+| Día | Tema | Pregunta para empezar el dibujo | Mapa mental |
+| --- | --- | --- | --- |
+| 1 | [Usuarios y grupos de Microsoft Entra](../01-identity-and-governance/mapas.md#día-1) | ¿Quién es y cómo recupera el acceso? | [Ver mapa](../assets/mapas/dia-01.svg) |
+| 2 | [Roles y ámbitos de Azure RBAC](../01-identity-and-governance/mapas.md#día-2) | ¿Quién puede hacer qué y dónde? | [Ver mapa](../assets/mapas/dia-02.svg) |
+| 3 | [Gobernanza y costos](../01-identity-and-governance/mapas.md#día-3) | ¿Qué control se aplica a cada necesidad? | [Ver mapa](../assets/mapas/dia-03.svg) |
+| 4 | [Acceso a Azure Storage](../02-storage/mapas.md#día-4) | ¿Puedo llegar al servicio? ¿Tengo permiso de lectura? | [Ver mapa](../assets/mapas/dia-04.svg) |
+| 5 | [Cuenta y redundancia](../02-storage/mapas.md#día-5) | ¿Una o varias zonas? ¿Una o dos regiones? | [Ver mapa](../assets/mapas/dia-05.svg) |
+| 6 | [Azure Files y Blob Storage](../02-storage/mapas.md#día-6) | ¿Se sobrescribió un objeto o se borró un recurso compartido? | [Ver mapa](../assets/mapas/dia-06.svg) |
+| 7 | [Repaso de identidad y almacenamiento](#repaso-del-día-7) | Una persona quiere leer un blob. ¿Qué debe cumplirse? | Repaso |
 
 ### Semana 2 · Redes virtuales
 
-| Día | Tema | Pregunta para empezar el dibujo |
-| --- | --- | --- |
-| 8 | [Red virtual, subredes e IP](../04-virtual-networking/mapas.md#día-8) | ¿A qué subred pertenece cada IP? |
-| 9 | [Reglas efectivas de NSG y ASG](../04-virtual-networking/mapas.md#día-9) | ¿Qué regla deja pasar la conexión? |
-| 10 | [Emparejamiento de redes](../04-virtual-networking/mapas.md#día-10) | ¿Qué redes están unidas directamente? |
-| 11 | [Rutas definidas por el usuario](../04-virtual-networking/mapas.md#día-11) | ¿Qué prefijo coincide mejor? |
-| 12 | [DNS privado y acceso a servicios](../04-virtual-networking/mapas.md#día-12) | ¿Qué IP debe devolver el nombre? |
-| 13 | [Balanceo de carga](../04-virtual-networking/mapas.md#día-13) | ¿Qué servidor recibe conexiones nuevas? |
-| 14 | [Bastion y diagnóstico de red](../04-virtual-networking/mapas.md#día-14) | ¿Quiero administrar una VM o diagnosticar el camino? |
+| Día | Tema | Pregunta para empezar el dibujo | Mapa mental |
+| --- | --- | --- | --- |
+| 8 | [Red virtual, subredes e IP](../04-virtual-networking/mapas.md#día-8) | ¿A qué subred pertenece cada IP? | [Ver mapa](../assets/mapas/dia-08.svg) |
+| 9 | [Reglas efectivas de NSG y ASG](../04-virtual-networking/mapas.md#día-9) | ¿Qué regla deja pasar la conexión? | [Ver mapa](../assets/mapas/dia-09.svg) |
+| 10 | [Emparejamiento de redes](../04-virtual-networking/mapas.md#día-10) | ¿Qué redes están unidas directamente? | [Ver mapa](../assets/mapas/dia-10.svg) |
+| 11 | [Rutas definidas por el usuario](../04-virtual-networking/mapas.md#día-11) | ¿Qué prefijo coincide mejor? | [Ver mapa](../assets/mapas/dia-11.svg) |
+| 12 | [DNS privado y acceso a servicios](../04-virtual-networking/mapas.md#día-12) | ¿Qué IP debe devolver el nombre? | [Ver mapa](../assets/mapas/dia-12.svg) |
+| 13 | [Balanceo de carga](../04-virtual-networking/mapas.md#día-13) | ¿Qué servidor recibe conexiones nuevas? | [Ver mapa](../assets/mapas/dia-13.svg) |
+| 14 | [Bastion y diagnóstico de red](../04-virtual-networking/mapas.md#día-14) | ¿Quiero administrar una VM o diagnosticar el camino? | [Ver mapa](../assets/mapas/dia-14.svg) |
 
 ### Semana 3 · Cómputo
 
-| Día | Tema | Pregunta para empezar el dibujo |
-| --- | --- | --- |
-| 15 | [Componentes y traslado de una VM](../03-compute/mapas.md#día-15) | ¿Qué componentes se mueven con la VM? |
-| 16 | [Disponibilidad y conjuntos de escalado](../03-compute/mapas.md#día-16) | ¿Qué fallo quiero tolerar y cuántas instancias necesito? |
-| 17 | [Plantillas ARM y Bicep](../03-compute/mapas.md#día-17) | ¿Compilo, descompilo o implemento? |
-| 18 | [Plan de App Service y escalado](../03-compute/mapas.md#día-18) | ¿Más capacidad por instancia o más instancias? |
-| 19 | [Ranuras de implementación](../03-compute/mapas.md#día-19) | ¿Dónde queda la versión anterior? |
-| 20 | [Registro y ejecución de contenedores](../03-compute/mapas.md#día-20) | ¿Quién almacena la imagen y quién la ejecuta? |
-| 21 | [Repaso de cómputo y redes](#repaso-del-día-21) | ¿Qué cambia si una aplicación pasa de una VM a App Service? |
+| Día | Tema | Pregunta para empezar el dibujo | Mapa mental |
+| --- | --- | --- | --- |
+| 15 | [Componentes y traslado de una VM](../03-compute/mapas.md#día-15) | ¿Qué componentes se mueven con la VM? | [Ver mapa](../assets/mapas/dia-15.svg) |
+| 16 | [Disponibilidad y conjuntos de escalado](../03-compute/mapas.md#día-16) | ¿Qué fallo quiero tolerar y cuántas instancias necesito? | [Ver mapa](../assets/mapas/dia-16.svg) |
+| 17 | [Plantillas ARM y Bicep](../03-compute/mapas.md#día-17) | ¿Compilo, descompilo o implemento? | [Ver mapa](../assets/mapas/dia-17.svg) |
+| 18 | [Plan de App Service y escalado](../03-compute/mapas.md#día-18) | ¿Más capacidad por instancia o más instancias? | [Ver mapa](../assets/mapas/dia-18.svg) |
+| 19 | [Ranuras de implementación](../03-compute/mapas.md#día-19) | ¿Dónde queda la versión anterior? | [Ver mapa](../assets/mapas/dia-19.svg) |
+| 20 | [Registro y ejecución de contenedores](../03-compute/mapas.md#día-20) | ¿Quién almacena la imagen y quién la ejecuta? | [Ver mapa](../assets/mapas/dia-20.svg) |
+| 21 | [Repaso de cómputo y redes](#repaso-del-día-21) | ¿Qué cambia si una aplicación pasa de una VM a App Service? | Repaso |
 
 ### Semana 4 · Monitorización, respaldo y simulacros
 
-| Día | Tema | Pregunta para empezar el dibujo |
-| --- | --- | --- |
-| 22 | [Métricas, actividad y registros](../05-monitoring-and-backup/mapas.md#día-22) | ¿Busco una cifra, un cambio o un evento? |
-| 23 | [Consultas KQL en Log Analytics](../05-monitoring-and-backup/mapas.md#día-23) | ¿Qué filas entran y qué columnas quedan? |
-| 24 | [Alertas y grupos de acciones](../05-monitoring-and-backup/mapas.md#día-24) | ¿Qué detecta y qué avisa? |
-| 25 | [Azure Backup y restauración](../05-monitoring-and-backup/mapas.md#día-25) | ¿Qué punto conserva el estado que necesito? |
-| 26 | [Azure Site Recovery y continuidad](../05-monitoring-and-backup/mapas.md#día-26) | ¿Quiero restaurar datos o reanudar el servicio? |
-| 27 | [Primer simulacro](#repaso-del-día-27) | ¿Qué palabra del caso cambiaba la respuesta? |
-| 28 | [Segundo simulacro](#repaso-del-día-28) | ¿Puedo explicar una decisión por cada área? |
+| Día | Tema | Pregunta para empezar el dibujo | Mapa mental |
+| --- | --- | --- | --- |
+| 22 | [Métricas, actividad y registros](../05-monitoring-and-backup/mapas.md#día-22) | ¿Busco una cifra, un cambio o un evento? | [Ver mapa](../assets/mapas/dia-22.svg) |
+| 23 | [Consultas KQL en Log Analytics](../05-monitoring-and-backup/mapas.md#día-23) | ¿Qué filas entran y qué columnas quedan? | [Ver mapa](../assets/mapas/dia-23.svg) |
+| 24 | [Alertas y grupos de acciones](../05-monitoring-and-backup/mapas.md#día-24) | ¿Qué detecta y qué avisa? | [Ver mapa](../assets/mapas/dia-24.svg) |
+| 25 | [Azure Backup y restauración](../05-monitoring-and-backup/mapas.md#día-25) | ¿Qué punto conserva el estado que necesito? | [Ver mapa](../assets/mapas/dia-25.svg) |
+| 26 | [Azure Site Recovery y continuidad](../05-monitoring-and-backup/mapas.md#día-26) | ¿Quiero restaurar datos o reanudar el servicio? | [Ver mapa](../assets/mapas/dia-26.svg) |
+| 27 | [Primer simulacro](#repaso-del-día-27) | ¿Qué palabra del caso cambiaba la respuesta? | Repaso |
+| 28 | [Segundo simulacro](#repaso-del-día-28) | ¿Puedo explicar una decisión por cada área? | Repaso |
 
 ## Repasos
 

@@ -1,6 +1,6 @@
 # Monitorización y respaldo en mapas
 
-[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Volver al módulo](README.md)
+[Plan de 28 días](../00-getting-started/mapas-mentales.md) · [Mapa del módulo 05](../assets/mapas/modulo-05.svg) · [Volver al módulo](README.md)
 
 **¿Qué pasó, quién recibe el aviso y cómo recupero el servicio?**
 
@@ -19,7 +19,16 @@ Parte de una VM que dejó de responder. Separa las preguntas sobre rendimiento, 
 Quieres saber quién eliminó una VM y cómo se comportaba su CPU antes de la eliminación. ¿Qué fuente consultarías para cada pregunta?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Métricas, actividad y registros](../assets/mapas/dia-22.svg)
+
+[Abrir el mapa del día 22 a tamaño completo](../assets/mapas/dia-22.svg)
+
+**Consulta el registro de actividad para la eliminación y la métrica de CPU para el rendimiento**, si la serie histórica está disponible. Para analizar registros de recursos, revisa qué categorías se enviaron y a qué destino.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart LR
@@ -31,7 +40,7 @@ flowchart LR
     D --> G["Registros de recursos"]
 ```
 
-**Consulta el registro de actividad para la eliminación y la métrica de CPU para el rendimiento**, si la serie histórica está disponible. Para analizar registros de recursos, revisa qué categorías se enviaron y a qué destino.
+</details>
 
 </details>
 
@@ -54,14 +63,11 @@ Imagina una tabla en la que cada fila es un evento. Dibuja qué filas entran, cu
 El registro de actividad ya se envía al área de trabajo. Quieres contar los eventos por operación durante las últimas 24 horas. ¿En qué orden van el filtro y el recuento?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
 
-```mermaid
-flowchart LR
-    T["AzureActivity"] --> F["where · últimas 24 h"]
-    F --> S["summarize · contar por operación"]
-    S --> O["order by · de mayor a menor"]
-```
+![Mapa mental de Consultas KQL en Log Analytics](../assets/mapas/dia-23.svg)
+
+[Abrir el mapa del día 23 a tamaño completo](../assets/mapas/dia-23.svg)
 
 **Primero limita el intervalo y después agrupa.** En el lenguaje de consultas Kusto (KQL), cada operador recibe la tabla que produjo el anterior. El resultado cuenta eventos registrados, que pueden incluir varios registros de una operación.
 
@@ -71,6 +77,18 @@ AzureActivity
 | summarize Total = count() by OperationNameValue
 | order by Total desc
 ```
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
+
+```mermaid
+flowchart LR
+    T["AzureActivity"] --> F["where · últimas 24 h"]
+    F --> S["summarize · contar por operación"]
+    S --> O["order by · de mayor a menor"]
+```
+
+</details>
 
 </details>
 
@@ -93,7 +111,16 @@ Dibuja por separado la condición que detecta un problema y la acción que avisa
 Durante un mantenimiento quieres conservar las alertas generadas y suprimir los avisos. ¿Dónde aplicarías el horario?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Alertas y grupos de acciones](../assets/mapas/dia-24.svg)
+
+[Abrir el mapa del día 24 a tamaño completo](../assets/mapas/dia-24.svg)
+
+**Programa una regla de procesamiento de alertas** que suprima los grupos de acciones durante esa ventana. La regla de alerta puede seguir generando alertas.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -104,7 +131,7 @@ flowchart TD
     D -->|No| F["Grupo de acciones · notificación"]
 ```
 
-**Programa una regla de procesamiento de alertas** que suprima los grupos de acciones durante esa ventana. La regla de alerta puede seguir generando alertas.
+</details>
 
 </details>
 
@@ -127,7 +154,16 @@ Sitúa una copia correcta, un cambio accidental y una restauración en una líne
 Una VM se dañó a las 15:00. Hay puntos de recuperación válidos de las 12:00 y las 16:00. ¿Cuál usarías para volver al estado más reciente anterior al daño?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Azure Backup y restauración](../assets/mapas/dia-25.svg)
+
+[Abrir el mapa del día 25 a tamaño completo](../assets/mapas/dia-25.svg)
+
+**El de las 12:00.** Comprueba los cambios que tendrías que recuperar entre las 12:00 y las 15:00. La retención determina qué puntos siguen disponibles.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -138,7 +174,7 @@ flowchart TD
     C -->|Punto elegido| F["Restaurar y validar"]
 ```
 
-**El de las 12:00.** Comprueba los cambios que tendrías que recuperar entre las 12:00 y las 15:00. La retención determina qué puntos siguen disponibles.
+</details>
 
 </details>
 
@@ -161,7 +197,16 @@ Dibuja dos incidentes. En uno hay que recuperar datos anteriores. En el otro hay
 Se pierde la región principal y tienes VM replicadas con Site Recovery. ¿Qué operación permite iniciarlas en la región secundaria?
 
 <details>
-<summary>Ver el dibujo y comprobar mi respuesta</summary>
+<summary>Ver el mapa mental y comprobar mi respuesta</summary>
+
+![Mapa mental de Azure Site Recovery y continuidad](../assets/mapas/dia-26.svg)
+
+[Abrir el mapa del día 26 a tamaño completo](../assets/mapas/dia-26.svg)
+
+**La conmutación por error de Azure Site Recovery (ASR).** Elige un punto de recuperación disponible y comprueba que las máquinas y sus dependencias funcionan en el destino.
+
+<details>
+<summary>Ver también el diagrama del caso</summary>
 
 ```mermaid
 flowchart TD
@@ -173,7 +218,7 @@ flowchart TD
     F --> G["Validar servicio en la región secundaria"]
 ```
 
-**La conmutación por error de Azure Site Recovery (ASR).** Elige un punto de recuperación disponible y comprueba que las máquinas y sus dependencias funcionan en el destino.
+</details>
 
 </details>
 

@@ -76,43 +76,23 @@ Un **NSG** filtra tráfico mediante reglas con **prioridad** (`100` a `4096`): *
 
 ---
 
-## 🧠 Mapa Mental del Módulo 04
+## 🧠 Mapa mental del módulo 04
 
-```mermaid
-mindmap
-  root((04 · Redes Virtuales))
-    Base IP y Subredes
-      CIDR sin solapamiento
-      5 IPs reservadas por subred
-    Seguridad y Rutas
-      NSG · Prioridad menor gana
-      Subred + NIC ambos filtran
-      ASG · Agrupación lógica
-      UDR · Prefijo más largo gana
-    Conectividad Privada
-      VNet Peering · No transitivo
-      Private DNS Zone
-      Service Endpoint vs Private Endpoint
-    Tráfico y Diagnóstico
-      Load Balancer L4 TCP/UDP
-      Application Gateway L7 HTTP + WAF
-      Azure Bastion · AzureBastionSubnet
-      Network Watcher · IP Flow y Next Hop
-```
+![Mapa mental de Redes virtuales](../assets/mapas/modulo-04.svg)
 
----
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-04.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
-## 🎧 Estudio Interactivo con NotebookLM (`notellm`)
+**Si una aplicación falla por nombre, ¿cómo comprobarías la IP, la ruta y las reglas de seguridad?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
-1. Abre [**NotebookLM**](https://notebooklm.google.com/) y carga `04-virtual-networking/README.md` y `04-virtual-networking/mapas.md`.
-2. Activa el **Mapa mental** para visualizar la diferencia entre Peering, UDR, Service Endpoint y Private Endpoint.
-3. Usa este prompt interactivo en el chat de NotebookLM:
-
-```text
-Actúa como instructor de redes AZ-104. Usando mis fuentes del Módulo 04 (Redes Virtuales):
-1. Explícame con un ejemplo numérico cómo se calculan las 5 IPs reservadas y qué regla gana en un NSG o tabla de rutas (UDR).
-2. Hazme 4 preguntas de diagnóstico real (con Network Watcher, Azure Bastion, Private Endpoint y Load Balancer vs Application Gateway) y espera mi respuesta antes de corregirme.
-```
+| Día | Mapa mental | Práctica |
+| --- | --- | --- |
+| 8 | [Red virtual, subredes e IP](../assets/mapas/dia-08.svg) | [Resolver el caso](mapas.md#día-8) |
+| 9 | [Reglas efectivas de NSG y ASG](../assets/mapas/dia-09.svg) | [Resolver el caso](mapas.md#día-9) |
+| 10 | [Emparejamiento de redes](../assets/mapas/dia-10.svg) | [Resolver el caso](mapas.md#día-10) |
+| 11 | [Rutas definidas por el usuario](../assets/mapas/dia-11.svg) | [Resolver el caso](mapas.md#día-11) |
+| 12 | [DNS privado y acceso a servicios](../assets/mapas/dia-12.svg) | [Resolver el caso](mapas.md#día-12) |
+| 13 | [Balanceo de carga](../assets/mapas/dia-13.svg) | [Resolver el caso](mapas.md#día-13) |
+| 14 | [Bastion y diagnóstico de red](../assets/mapas/dia-14.svg) | [Resolver el caso](mapas.md#día-14) |
 
 ---
 
