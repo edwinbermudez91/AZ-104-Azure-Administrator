@@ -2,33 +2,69 @@
 
 # ☁️ AZ-104 · Microsoft Azure Administrator (Guía Práctica en Español)
 
-**Aprende Azure desde cero hasta nivel certificación AZ-104.** Explicaciones claras paso a paso, analogías para principiantes, laboratorios reales con Azure CLI, autoevaluaciones, mapas mentales y prompts listos para estudiar de forma interactiva con **NotebookLM**.
+<!-- Fila 1: Badges Principales -->
+<p align="center">
+  <a href="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator/actions/workflows/check-links.yml"><img src="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator/actions/workflows/check-links.yml/badge.svg" alt="Validar Enlaces" /></a>
+  <a href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104"><img src="./assets/botones/badge-az104.svg" height="24" alt="Certificación Azure AZ-104" /></a>
+  <a href="./00-getting-started/study-plan.md"><img src="./assets/botones/badge-plan.svg" height="24" alt="Plan 28 Días y 24 Mapas" /></a>
+  <a href="https://notebooklm.google.com/"><img src="./assets/botones/badge-notebooklm.svg" height="24" alt="Interactivo NotebookLM" /></a>
+  <a href="./LICENSE"><img src="./assets/botones/badge-mit.svg" height="24" alt="Licencia MIT" /></a>
+</p>
 
-![AZ-104](https://img.shields.io/badge/Certificaci%C3%B3n-AZ--104-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-2563eb?style=flat-square)
-![Plan](https://img.shields.io/badge/Plan-28_D%C3%ADas_•_24_Mapas-059669?style=flat-square)
-![NotebookLM](https://img.shields.io/badge/Interactivo-NotebookLM-7c3aed?style=flat-square)
+<!-- Fila 2: Redes Sociales y Portafolio de Edwin Bermúdez -->
+<p align="center">
+  <a href="https://edwinbermudez91.github.io/"><img src="./assets/botones/soc-web.svg" height="26" alt="Portafolio Web" /></a>
+  <a href="https://www.linkedin.com/in/edwin-bermudez-cuervo"><img src="./assets/botones/soc-linkedin.svg" height="26" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@edwinbermudez91"><img src="./assets/botones/soc-youtube.svg" height="26" alt="YouTube @edwinbermudez91" /></a>
+  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="./assets/botones/soc-instagram.svg" height="26" alt="Instagram @ing.edwinbermudez" /></a>
+  <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="./assets/botones/soc-credly.svg" height="26" alt="Credly" /></a>
+  <a href="https://github.com/edwinbermudez91"><img src="./assets/botones/soc-github.svg" height="26" alt="GitHub @edwinbermudez91" /></a>
+</p>
 
-[⚡ Empieza aquí](#-cómo-empezar-desde-cero) · [🧭 Ruta de aprendizaje](#-ruta-de-aprendizaje-az-104) · [📚 Módulos 01–05](#-módulos-del-curso) · [🧠 Mapas + NotebookLM](#-estudio-interactivo-con-notebooklm) · [🛠️ Cheat Sheets](#-recursos-y-práctica-extra)
+<p align="center">
+  <b>Aprende Azure desde cero hasta nivel certificación <a href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104">Microsoft Azure Administrator (AZ-104)</a>.</b><br>
+  Explicaciones paso a paso, laboratorios reales con Azure CLI, autoevaluaciones, mapas mentales y prompts para estudiar con <b>NotebookLM</b>.<br>
+  <sub>🔗 Parte del ecosistema práctico Cloud Native &amp; DevOps de <a href="https://github.com/edwinbermudez91"><b>@edwinbermudez91</b></a>.</sub>
+</p>
+
+<!-- Barra Limpia de Módulos del Curso -->
+<p align="center">
+  <a href="./00-getting-started/environment-setup.md"><img src="./assets/botones/mod-00.svg" height="24" alt="00 Entorno" /></a>
+  <a href="./01-identity-and-governance/README.md"><img src="./assets/botones/mod-01.svg" height="24" alt="01 Identidad" /></a>
+  <a href="./02-storage/README.md"><img src="./assets/botones/mod-02.svg" height="24" alt="02 Storage" /></a>
+  <a href="./03-compute/README.md"><img src="./assets/botones/mod-03.svg" height="24" alt="03 Cómputo" /></a>
+  <a href="./04-virtual-networking/README.md"><img src="./assets/botones/mod-04.svg" height="24" alt="04 Redes" /></a>
+  <a href="./05-monitoring-and-backup/README.md"><img src="./assets/botones/mod-05.svg" height="24" alt="05 Monitoreo" /></a>
+  <a href="./06-capstone-project/README.md"><img src="./assets/botones/mod-06-08.svg" height="24" alt="06–08 Proyecto y Exámenes" /></a>
+</p>
 
 </div>
 
-> ⚠️ **Importante antes de practicar:** Usa siempre una **suscripción de pruebas** (Azure Free Account / crédito educativo), configura alertas de presupuesto y ejecuta la limpieza (`az group delete`) al terminar cada laboratorio. Este repositorio es una guía independiente en español y no está afiliado a Microsoft.
+> [!WARNING]
+> **Importante antes de practicar:** Usa siempre una **suscripción de pruebas** (Azure Free Account / crédito educativo), configura alertas de presupuesto y ejecuta la limpieza (`az group delete`) al terminar cada laboratorio. Este repositorio es una guía independiente en español y no está afiliado a Microsoft.
 
 ---
+
+<a id="empieza-aqui"></a>
 
 ## ⚡ Cómo empezar desde cero
 
 ¿Es tu primera vez con Azure? Sigue estos **4 pasos en orden** (diseñados para dedicar **2 horas al día durante 4 semanas**: 36 min de teoría, 60 min de práctica y 24 min de validación):
 
-1. **Prepara tu entorno:** Instala Azure CLI, Git y Bicep siguiendo [**00 · Preparación del entorno**](00-getting-started/environment-setup.md).
-2. **Organiza tu calendario:** Revisa el [**Plan de estudio de 28 días**](00-getting-started/study-plan.md) y el [**Plan de 24 mapas mentales**](00-getting-started/mapas-mentales.md).
+1. **Prepara tu entorno:** Instala Azure CLI, Git y Bicep siguiendo [**00 · Preparación del entorno**](./00-getting-started/environment-setup.md).
+2. **Organiza tu calendario:** Revisa el [**Plan de estudio de 28 días**](./00-getting-started/study-plan.md) y el [**Plan de 24 mapas mentales**](./00-getting-started/mapas-mentales.md).
 3. **Estudia módulo por módulo:** Lee la explicación paso a paso de cada módulo (`01` → `05`), haz su laboratorio y valida con su quiz.
 4. **Refuerza con NotebookLM:** Al final de cada módulo encontrarás su **Mapa Mental** y un **prompt listo para NotebookLM** para repasar con audio, tarjetas y preguntas interactivas.
 
 ---
 
+<a id="ruta-de-aprendizaje"></a>
+
 ## 🧭 Ruta de aprendizaje AZ-104
+
+<details open>
+<summary><img src="./assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>🗺️ Diagrama visual de la ruta (Módulos 00–07)</b></summary>
+<br>
 
 ```mermaid
 flowchart LR
@@ -41,17 +77,35 @@ flowchart LR
     M5 --> P7["07 · Simulacros Examen"]
 ```
 
+</details>
+
 ---
+
+<a id="modulos"></a>
 
 ## 📚 Módulos del curso
 
 | Módulo | Peso Examen | Qué aprenderás desde cero | Teoría y Paso a Paso | Laboratorio | Quiz | Mapas (28 días) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: |
-| **01** | **20–25 %** | Microsoft Entra ID, RBAC, Policy y Resource Locks | [Abrir Módulo 01](01-identity-and-governance/README.md) | [Lab 01](01-identity-and-governance/labs/lab-01/README.md) · [02](01-identity-and-governance/labs/lab-02/README.md) · [03](01-identity-and-governance/labs/lab-03/README.md) | [Quiz 01](01-identity-and-governance/quizzes/quiz-01.md) | [Días 1–3](01-identity-and-governance/mapas.md) |
-| **02** | **15–20 %** | Storage Accounts, LRS/ZRS/GRS, Blob, Files y SAS | [Abrir Módulo 02](02-storage/README.md) | [Lab 01](02-storage/labs/lab-01/README.md) · [02](02-storage/labs/lab-02/README.md) · [03](02-storage/labs/lab-03/README.md) | [Quiz 01](02-storage/quizzes/quiz-01.md) | [Días 4–6](02-storage/mapas.md) |
-| **03** | **20–25 %** | VMs, Availability Zones, VMSS, Bicep, App Service y Contenedores | [Abrir Módulo 03](03-compute/README.md) | [Lab 01](03-compute/labs/lab-01/README.md) · [02](03-compute/labs/lab-02/README.md) · [03](03-compute/labs/lab-03/README.md) | [Quiz 01](03-compute/quizzes/quiz-01.md) | [Días 15–20](03-compute/mapas.md) |
-| **04** | **15–20 %** | VNet, Subredes, NSG, Peering, UDR, DNS Privado y Load Balancer | [Abrir Módulo 04](04-virtual-networking/README.md) | [Lab 01](04-virtual-networking/labs/lab-01/README.md) · [02](04-virtual-networking/labs/lab-02/README.md) · [03](04-virtual-networking/labs/lab-03/README.md) | [Quiz 01](04-virtual-networking/quizzes/quiz-01.md) | [Días 8–14](04-virtual-networking/mapas.md) |
-| **05** | **10–15 %** | Azure Monitor, Log Analytics (KQL), Alertas, Backup y Site Recovery | [Abrir Módulo 05](05-monitoring-and-backup/README.md) | [Lab 01](05-monitoring-and-backup/labs/lab-01/README.md) · [02](05-monitoring-and-backup/labs/lab-02/README.md) · [03](05-monitoring-and-backup/labs/lab-03/README.md) | [Quiz 01](05-monitoring-and-backup/quizzes/quiz-01.md) | [Días 22–26](05-monitoring-and-backup/mapas.md) |
+| **01** | **20–25 %** | Microsoft Entra ID, RBAC, Policy y Resource Locks | [Abrir Módulo 01](./01-identity-and-governance/README.md) | [Lab 01](./01-identity-and-governance/labs/lab-01/README.md) · [02](./01-identity-and-governance/labs/lab-02/README.md) · [03](./01-identity-and-governance/labs/lab-03/README.md) | [Quiz 01](./01-identity-and-governance/quizzes/quiz-01.md) | [Días 1–3](./01-identity-and-governance/mapas.md) |
+| **02** | **15–20 %** | Storage Accounts, LRS/ZRS/GRS, Blob, Files y SAS | [Abrir Módulo 02](./02-storage/README.md) | [Lab 01](./02-storage/labs/lab-01/README.md) · [02](./02-storage/labs/lab-02/README.md) · [03](./02-storage/labs/lab-03/README.md) | [Quiz 01](./02-storage/quizzes/quiz-01.md) | [Días 4–6](./02-storage/mapas.md) |
+| **03** | **20–25 %** | VMs, Availability Zones, VMSS, Bicep, App Service y Contenedores | [Abrir Módulo 03](./03-compute/README.md) | [Lab 01](./03-compute/labs/lab-01/README.md) · [02](./03-compute/labs/lab-02/README.md) · [03](./03-compute/labs/lab-03/README.md) | [Quiz 01](./03-compute/quizzes/quiz-01.md) | [Días 15–20](./03-compute/mapas.md) |
+| **04** | **15–20 %** | VNet, Subredes, NSG, Peering, UDR, DNS Privado y Load Balancer | [Abrir Módulo 04](./04-virtual-networking/README.md) | [Lab 01](./04-virtual-networking/labs/lab-01/README.md) · [02](./04-virtual-networking/labs/lab-02/README.md) · [03](./04-virtual-networking/labs/lab-03/README.md) | [Quiz 01](./04-virtual-networking/quizzes/quiz-01.md) | [Días 8–14](./04-virtual-networking/mapas.md) |
+| **05** | **10–15 %** | Azure Monitor, Log Analytics (KQL), Alertas, Backup y Site Recovery | [Abrir Módulo 05](./05-monitoring-and-backup/README.md) | [Lab 01](./05-monitoring-and-backup/labs/lab-01/README.md) · [02](./05-monitoring-and-backup/labs/lab-02/README.md) · [03](./05-monitoring-and-backup/labs/lab-03/README.md) | [Quiz 01](./05-monitoring-and-backup/quizzes/quiz-01.md) | [Días 22–26](./05-monitoring-and-backup/mapas.md) |
+
+<details>
+<summary><img src="./assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>✅ Checklist de Progreso del Estudiante (AZ-104)</b></summary>
+<br>
+
+- [ ] **00 · Entorno:** Azure CLI, Git y Bicep listos + plan de 28 días revisado.
+- [ ] **01 · Identidad y Gobernanza (20–25%):** Labs 01–03 + Quiz 01 + Mapas (días 1–3).
+- [ ] **02 · Almacenamiento (15–20%):** Labs 01–03 + Quiz 01 + Mapas (días 4–6).
+- [ ] **04 · Redes Virtuales (15–20%):** Labs 01–03 + Quiz 01 + Mapas (días 8–14).
+- [ ] **03 · Cómputo (20–25%):** Labs 01–03 + Quiz 01 + Mapas (días 15–20).
+- [ ] **05 · Monitorización y Respaldo (10–15%):** Labs 01–03 + Quiz 01 + Mapas (días 22–26).
+- [ ] **06 · Proyecto Integrador** y **07 · Simulacros de Examen**.
+
+</details>
 
 ---
 
@@ -69,15 +123,28 @@ Al final de **cada módulo (`01`–`05`)** incluimos un **Mapa Mental en Mermaid
 
 | Recurso | Para qué sirve | Enlace |
 | :--- | :--- | :--- |
-| **Proyecto Integrador** | Arquitectura completa combinando VNet, VMs, LB, Storage y Backup | [06 · Proyecto integrador](06-capstone-project/README.md) |
-| **Simulacros de Examen** | Guía para practicar con la evaluación oficial de Microsoft Learn | [07 · Simulacros](07-practice-exams/README.md) |
-| **Cheat Sheet Azure CLI** | Comandos esenciales listos para copiar durante tus labs | [08 · Azure CLI](08-cheat-sheets/azure-cli.md) |
-| **Cheat Sheet KQL** | Consultas Kusto para Log Analytics y diagnóstico en Azure Monitor | [08 · KQL](08-cheat-sheets/kql.md) |
-| **Roadmap del Repositorio** | Próximos laboratorios y mejoras planificadas | [Ver ROADMAP](ROADMAP.md) |
+| **Proyecto Integrador** | Arquitectura completa combinando VNet, VMs, LB, Storage y Backup | [06 · Proyecto integrador](./06-capstone-project/README.md) |
+| **Simulacros de Examen** | Guía para practicar con la evaluación oficial de Microsoft Learn | [07 · Simulacros](./07-practice-exams/README.md) |
+| **Cheat Sheet Azure CLI** | Comandos esenciales listos para copiar durante tus labs | [08 · Azure CLI](./08-cheat-sheets/azure-cli.md) |
+| **Cheat Sheet KQL** | Consultas Kusto para Log Analytics y diagnóstico en Azure Monitor | [08 · KQL](./08-cheat-sheets/kql.md) |
+| **Roadmap del Repositorio** | Próximos laboratorios y mejoras planificadas | [Ver ROADMAP](./ROADMAP.md) |
 | **Documentación Oficial** | Guía oficial de estudio y laboratorios de Microsoft Learning | [Study Guide AZ-104](https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104) · [Labs Oficiales](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator/) |
+
+<details>
+<summary><img src="./assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>🚀 Ecosistema de Repositorios Relacionados</b></summary>
+<br>
+
+| Repositorio | Enfoque |
+| :--- | :--- |
+| [**☸️ `Fundamentos-Kubernetes`**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) | Workshop de 7 semanas desde cero hasta Helm y Proyecto Final. |
+| [**🛡️ `blindando-kubernetes`**](https://github.com/edwinbermudez91/blindando-kubernetes) | Laboratorios prácticos de seguridad y *hardening* para **CKS**. |
+| [**📊 `labs-observabilidad`**](https://github.com/edwinbermudez91/labs-observabilidad) | Laboratorios de observabilidad con Prometheus, Grafana, Loki, Tempo y eBPF. |
+| [**🔄 `argocd`**](https://github.com/edwinbermudez91/argocd) | Guía de estudio y laboratorios paso a paso para la certificación **CNCF CAPA**. |
+
+</details>
 
 ---
 
 ## 📄 Licencia
 
-Distribuido bajo la [licencia MIT](LICENSE). Los comandos requieren validación en tu propia suscripción de pruebas en Azure.
+Distribuido bajo la [licencia MIT](./LICENSE). Los comandos requieren validación en tu propia suscripción de pruebas en Azure.
