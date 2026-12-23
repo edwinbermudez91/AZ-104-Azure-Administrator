@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1084" viewBox="0 0 1320 1084" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · MÓDULO 01 · Identidad y gobernanza</title>
 <desc id="resumen">Entra ID — Usuarios y grupos · Licencias y contraseñas. Azure RBAC — Quién recibe el rol · Qué puede hacer y dónde. Gobernanza — Policy evalúa propiedades · Los bloqueos protegen recursos. Costos — Etiquetas por proyecto · Presupuestos y alertas. Necesidad · Control · Decisión en un caso. Dar acceso a Soporte · Azure RBAC · Asignar un rol al grupo en el ámbito mínimo. Limitar regiones · Azure Policy con Deny · Rechazar un despliegue fuera de la lista. Evitar el borrado · Bloqueo CanNotDelete · Permitir cambios y proteger el recurso. Vigilar el gasto · Presupuesto con alerta · Avisar al alcanzar el umbral definido. Si un Owner puede crear otras VM pero falla solo en una región, revisa la directiva aplicada al ámbito antes de ampliar permisos.</desc>
-<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1084" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -86,6 +99,103 @@
 <text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Si un Owner puede crear otras VM pero falla solo en una región,</text>
 <text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">revisa la directiva aplicada al ámbito antes de ampliar permisos.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 01 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Despliegues fuera de región</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">El equipo puede crear máquinas virtuales en una suscripción. Debe conservar ese permiso,</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">pero cualquier alta fuera de las dos regiones autorizadas debe rechazarse antes de crear</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">el recurso. ¿Qué configuras?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Una directiva con efecto Audit</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Una directiva de regiones permitidas con efecto Deny</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">El rol Reader en la suscripción</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">El rol Contributor en cada grupo</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Evalúa la ubicación solicitada y bloquea la creación si la región queda fuera de la lista.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Registra el incumplimiento y deja continuar la solicitud.</text>
+<rect x="44" y="638" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Restringiría la creación en todas las regiones si fuera el único rol. Tampoco revoca permisos</text>
+<text x="117" y="694" font-size="21" fill="#19395e">heredados.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Permite gestionar recursos en esos ámbitos sin imponer una lista de regiones.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/role-based-access-control/overview" target="_blank" rel="noopener"><title>Asignaciones de Azure RBAC</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/governance/policy/overview" target="_blank" rel="noopener"><title>Azure Policy</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-deny" target="_blank" rel="noopener"><title>Efecto Deny</title><text x="531" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-audit" target="_blank" rel="noopener"><title>Efecto Audit</title><text x="671" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 01 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Protección de la cuenta</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Operaciones debe poder cambiar la configuración de una cuenta de almacenamiento. También</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">se exige impedir su eliminación accidental por un administrador mientras la protección</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">esté activa. ¿Qué aplicas a la cuenta?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Una etiqueta Protegida con valor Sí</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Un bloqueo ReadOnly</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Una alerta de presupuesto</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Un bloqueo CanNotDelete</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Impide eliminar la cuenta por el plano de administración y permite cambios autorizados. El</text>
+<text x="117" y="588" font-size="21" fill="#006455">bloqueo no protege individualmente los blobs.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">La etiqueta clasifica el recurso. Por sí sola no bloquea operaciones.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">También impediría los cambios administrativos que necesita Operaciones.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Avisa sobre el gasto y carece de control sobre la eliminación del recurso.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources" target="_blank" rel="noopener"><title>Bloqueos de recursos</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/tag-resources" target="_blank" rel="noopener"><title>Herencia de etiquetas</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets" target="_blank" rel="noopener"><title>Presupuestos</title><text x="531" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1041" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1006" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

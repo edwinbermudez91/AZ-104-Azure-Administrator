@@ -80,7 +80,7 @@ Un **NSG** filtra tráfico mediante reglas con **prioridad** (`100` a `4096`): *
 
 ![Mapa mental de Redes virtuales](../assets/mapas/modulo-04.svg)
 
-[Abrir el mapa a tamaño completo](../assets/mapas/modulo-04.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-04.svg) · [Resolver las dos preguntas del módulo](#preguntas-az-104-del-módulo-04) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
 <!-- repaso:m04 -->
 ### Cómo se relacionan los componentes
@@ -101,15 +101,71 @@ Microsoft Learn · [Diagnóstico](https://learn.microsoft.com/es-es/azure/networ
 
 **Si una aplicación falla por nombre, ¿cómo comprobarías la IP, la ruta y las reglas de seguridad?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
+### Preguntas AZ-104 del módulo 04
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Dos servicios en el mismo dominio**
+
+Una empresa publica /api y /fotos en el mismo dominio y puerto HTTPS. Cada ruta debe llegar a un grupo de servidores diferente. ¿Qué componente de Azure puede tomar esa decisión por solicitud?
+
+- **A.** Load Balancer público con dos reglas TCP
+- **B.** Dos registros A para tienda.example
+- **C.** Application Gateway con enrutamiento basado en rutas
+- **D.** Load Balancer interno con sondeos HTTP
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Puede examinar la ruta HTTP y enviar cada solicitud al grupo que corresponde.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Las dos solicitudes usan la misma IP y puerto. Una regla TCP no examina la ruta HTTP.
+- **B.** DNS devuelve direcciones para el nombre y desconoce la ruta de la solicitud.
+- **D.** Un sondeo HTTP determina el estado de los servidores. No dirige las solicitudes de los usuarios por URL.
+
+Microsoft Learn · [Equilibrio de carga](https://learn.microsoft.com/es-es/azure/architecture/guide/technology-choices/load-balancing-overview) · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview) · [DNS privado](https://learn.microsoft.com/es-es/azure/dns/private-dns-overview) · [Azure DNS](https://learn.microsoft.com/es-es/azure/dns/dns-overview)
+
+</details>
+
+**Caso 2 · Descargas por una red privada**
+
+Una VM con Storage Blob Data Reader descarga por IP pública. La organización quiere usar una IP privada para Blob y eliminar el acceso público de la cuenta. ¿Qué conjunto de cambios cumple ambos requisitos?
+
+- **A.** Crear el punto privado de Blob, validar DNS privado y deshabilitar el acceso público
+- **B.** Habilitar un punto de servicio y permitir la subred
+- **C.** Crear solo el punto privado de Blob
+- **D.** Deshabilitar el acceso público y ampliar el rol de datos
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+El cliente resolverá el nombre a una IP privada y la cuenta dejará de aceptar tráfico por el punto público.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** Limita el origen, pero el destino del servicio conserva su dirección pública.
+- **C.** El punto público podría seguir habilitado. También falta comprobar cómo resuelve el nombre el cliente.
+- **D.** Un rol más amplio no crea el camino privado necesario para llegar a Storage.
+
+Microsoft Learn · [Private Link para Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints) · [Roles de acceso a blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/assign-azure-role-data-access) · [Reglas de red de Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-network-security)
+
+</details>
+
 | Día | Mapa mental | Práctica |
 | --- | --- | --- |
-| 8 | [Red virtual, subredes e IP](../assets/mapas/dia-08.svg) | [Resolver el caso](mapas.md#día-8) |
-| 9 | [Reglas efectivas de NSG y ASG](../assets/mapas/dia-09.svg) | [Resolver el caso](mapas.md#día-9) |
-| 10 | [Emparejamiento de redes](../assets/mapas/dia-10.svg) | [Resolver el caso](mapas.md#día-10) |
-| 11 | [Rutas definidas por el usuario](../assets/mapas/dia-11.svg) | [Resolver el caso](mapas.md#día-11) |
-| 12 | [DNS privado y acceso a servicios](../assets/mapas/dia-12.svg) | [Resolver el caso](mapas.md#día-12) |
-| 13 | [Balanceo de carga](../assets/mapas/dia-13.svg) | [Resolver el caso](mapas.md#día-13) |
-| 14 | [Bastion y diagnóstico de red](../assets/mapas/dia-14.svg) | [Resolver el caso](mapas.md#día-14) |
+| 8 | [Red virtual, subredes e IP](../assets/mapas/dia-08.svg) | [Caso guiado](mapas.md#día-8) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-8) |
+| 9 | [Reglas efectivas de NSG y ASG](../assets/mapas/dia-09.svg) | [Caso guiado](mapas.md#día-9) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-9) |
+| 10 | [Emparejamiento de redes](../assets/mapas/dia-10.svg) | [Caso guiado](mapas.md#día-10) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-10) |
+| 11 | [Rutas definidas por el usuario](../assets/mapas/dia-11.svg) | [Caso guiado](mapas.md#día-11) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-11) |
+| 12 | [DNS privado y acceso a servicios](../assets/mapas/dia-12.svg) | [Caso guiado](mapas.md#día-12) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-12) |
+| 13 | [Balanceo de carga](../assets/mapas/dia-13.svg) | [Caso guiado](mapas.md#día-13) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-13) |
+| 14 | [Bastion y diagnóstico de red](../assets/mapas/dia-14.svg) | [Caso guiado](mapas.md#día-14) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-14) |
 
 ---
 

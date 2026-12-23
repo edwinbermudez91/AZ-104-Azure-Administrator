@@ -80,7 +80,7 @@ Azure Site Recovery replica las cargas protegidas y permite conmutar a la regió
 
 ![Mapa mental de Monitorización y respaldo](../assets/mapas/modulo-05.svg)
 
-[Abrir el mapa a tamaño completo](../assets/mapas/modulo-05.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-05.svg) · [Resolver las dos preguntas del módulo](#preguntas-az-104-del-módulo-05) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
 <!-- repaso:m05 -->
 ### Cómo se relacionan los componentes
@@ -101,13 +101,69 @@ Microsoft Learn · [Objetivos de recuperación](https://learn.microsoft.com/es-e
 
 **¿Qué usarías para recuperar un archivo borrado? ¿Y para reanudar el servicio en otra región?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
+### Preguntas AZ-104 del módulo 05
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Objetivos de recuperación**
+
+Una aplicación admite perder como máximo los últimos 20 minutos de cambios. El servicio debe volver a estar disponible antes de que transcurran 90 minutos desde la interrupción. ¿Cómo registras los objetivos?
+
+- **A.** RPO de 90 minutos y RTO de 20 minutos
+- **B.** RPO de 20 minutos y RTO de 110 minutos
+- **C.** RPO de 70 minutos y RTO de 90 minutos
+- **D.** RPO de 20 minutos y RTO de 90 minutos
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+El RPO limita la pérdida de datos expresada en tiempo y el RTO limita la duración de la interrupción.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Invierte el tiempo de pérdida de datos con el de recuperación del servicio.
+- **B.** Suma los dos intervalos. El límite de interrupción se mide desde el incidente.
+- **C.** Restar la pérdida admisible al tiempo de recuperación no define la antigüedad aceptable de los datos.
+
+Microsoft Learn · [Objetivos de recuperación](https://learn.microsoft.com/es-es/azure/reliability/disaster-recovery-overview) · [Azure Site Recovery](https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview)
+
+</details>
+
+**Caso 2 · Cambio administrativo y recuperación**
+
+Una VM protegida con Azure Backup sufrió un cambio de tamaño ayer. Hoy un usuario borró un archivo dentro del sistema operativo. Necesitas identificar al autor del cambio de tamaño y recuperar el archivo desde una copia válida. ¿Qué combinación eliges?
+
+- **A.** Métrica de CPU y conmutación regional
+- **B.** Registro de actividad y restauración de archivos de Azure Backup
+- **C.** Registro de actividad y reinicio de la VM
+- **D.** Informe de copias y restauración de archivos
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+El cambio de tamaño es una operación de administración. El punto de recuperación anterior permite recuperar el archivo compatible.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** La métrica no identifica al autor de la operación y la conmutación no selecciona un archivo de una copia.
+- **C.** La investigación del cambio es correcta, pero reiniciar no recupera el archivo borrado.
+- **D.** El informe muestra el estado de protección. No es el registro de quién modificó el tamaño de la VM.
+
+Microsoft Learn · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-overview) · [Azure Site Recovery](https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview) · [Registro de actividad](https://learn.microsoft.com/es-es/azure/azure-monitor/platform/activity-log) · [Copias de máquinas virtuales](https://learn.microsoft.com/es-es/azure/backup/backup-azure-vms-introduction) · [Recuperación de archivos](https://learn.microsoft.com/es-es/azure/backup/backup-azure-restore-files-from-vm)
+
+</details>
+
 | Día | Mapa mental | Práctica |
 | --- | --- | --- |
-| 22 | [Métricas, actividad y registros](../assets/mapas/dia-22.svg) | [Resolver el caso](mapas.md#día-22) |
-| 23 | [Consultas KQL en Log Analytics](../assets/mapas/dia-23.svg) | [Resolver el caso](mapas.md#día-23) |
-| 24 | [Alertas y grupos de acciones](../assets/mapas/dia-24.svg) | [Resolver el caso](mapas.md#día-24) |
-| 25 | [Azure Backup y restauración](../assets/mapas/dia-25.svg) | [Resolver el caso](mapas.md#día-25) |
-| 26 | [Azure Site Recovery y continuidad](../assets/mapas/dia-26.svg) | [Resolver el caso](mapas.md#día-26) |
+| 22 | [Métricas, actividad y registros](../assets/mapas/dia-22.svg) | [Caso guiado](mapas.md#día-22) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-22) |
+| 23 | [Consultas KQL en Log Analytics](../assets/mapas/dia-23.svg) | [Caso guiado](mapas.md#día-23) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-23) |
+| 24 | [Alertas y grupos de acciones](../assets/mapas/dia-24.svg) | [Caso guiado](mapas.md#día-24) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-24) |
+| 25 | [Azure Backup y restauración](../assets/mapas/dia-25.svg) | [Caso guiado](mapas.md#día-25) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-25) |
+| 26 | [Azure Site Recovery y continuidad](../assets/mapas/dia-26.svg) | [Caso guiado](mapas.md#día-26) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-26) |
 
 ---
 

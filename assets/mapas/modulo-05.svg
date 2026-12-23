@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · MÓDULO 05 · Monitorización y respaldo</title>
 <desc id="resumen">Azure Monitor — Métricas y registros · Consultas con KQL. Alertas — Una regla detecta la condición · Un grupo ejecuta acciones. Azure Backup — Frecuencia y retención · Restaurar un punto anterior. Site Recovery — Replicar máquinas virtuales · Conmutar a otra región. Objetivo · Componente · Pregunta decisiva. Investigar · Azure Monitor y Log Analytics · ¿Qué ocurrió y en qué momento?. Avisar · Alerta y grupo de acciones · ¿Qué condición exige actuar?. Recuperar datos · Azure Backup · ¿A qué estado hay que volver?. Continuar el servicio · Azure Site Recovery · ¿Dónde se ejecutará la aplicación?. Si se toleran 15 minutos de pérdida de datos y dos horas de interrupción, el RPO es de 15 minutos y el RTO de dos horas.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -85,6 +98,106 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si se toleran 15 minutos de pérdida de datos y dos horas de</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">interrupción, el RPO es de 15 minutos y el RTO de dos horas.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 05 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Objetivos de recuperación</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una aplicación admite perder como máximo los últimos 20 minutos de cambios. El servicio</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">debe volver a estar disponible antes de que transcurran 90 minutos desde la</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">interrupción. ¿Cómo registras los objetivos?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">RPO de 90 minutos y RTO de 20 minutos</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">RPO de 20 minutos y RTO de 110 minutos</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">RPO de 70 minutos y RTO de 90 minutos</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">RPO de 20 minutos y RTO de 90 minutos</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="561" font-size="21" fill="#006455">El RPO limita la pérdida de datos expresada en tiempo y el RTO limita la duración de la</text>
+<text x="117" y="588" font-size="21" fill="#006455">interrupción.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Invierte el tiempo de pérdida de datos con el de recuperación del servicio.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Suma los dos intervalos. El límite de interrupción se mide desde el incidente.</text>
+<rect x="44" y="718" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Restar la pérdida admisible al tiempo de recuperación no define la antigüedad aceptable de los</text>
+<text x="117" y="774" font-size="21" fill="#19395e">datos.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/reliability/disaster-recovery-overview" target="_blank" rel="noopener"><title>Objetivos de recuperación</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview" target="_blank" rel="noopener"><title>Azure Site Recovery</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 05 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Cambio administrativo y recuperación</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una VM protegida con Azure Backup sufrió un cambio de tamaño ayer. Hoy un usuario borró</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">un archivo dentro del sistema operativo. Necesitas identificar al autor del cambio de</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">tamaño y recuperar el archivo desde una copia válida. ¿Qué combinación eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Métrica de CPU y conmutación regional</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Registro de actividad y restauración de archivos de Azure Backup</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Registro de actividad y reinicio de la VM</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Informe de copias y restauración de archivos</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">El cambio de tamaño es una operación de administración. El punto de recuperación anterior</text>
+<text x="117" y="588" font-size="21" fill="#006455">permite recuperar el archivo compatible.</text>
+<rect x="44" y="612" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">La métrica no identifica al autor de la operación y la conmutación no selecciona un archivo de</text>
+<text x="117" y="668" font-size="21" fill="#19395e">una copia.</text>
+<rect x="44" y="692" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="723" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="721" font-size="21" fill="#19395e">La investigación del cambio es correcta, pero reiniciar no recupera el archivo borrado.</text>
+<rect x="44" y="745" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="776" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="774" font-size="21" fill="#19395e">El informe muestra el estado de protección. No es el registro de quién modificó el tamaño de la</text>
+<text x="117" y="801" font-size="21" fill="#19395e">VM.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/backup/backup-overview" target="_blank" rel="noopener"><title>Azure Backup</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview" target="_blank" rel="noopener"><title>Azure Site Recovery</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/platform/activity-log" target="_blank" rel="noopener"><title>Registro de actividad</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/backup/backup-azure-vms-introduction" target="_blank" rel="noopener"><title>Copias de máquinas virtuales</title><text x="671" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/backup/backup-azure-restore-files-from-vm" target="_blank" rel="noopener"><title>Recuperación de archivos</title><text x="811" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 5</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="942" viewBox="0 0 1320 942" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 20 · Contenedores</title>
 <desc id="resumen">Registro — ACR almacena imágenes · Extraer una versión para usarla. ACI — Ejecutar un grupo de contenedores · Elegir CPU y memoria. Container Apps — Escalar según eventos · Ajustar réplicas según la cola. Elección — ¿Es una tarea aislada? · ¿Debe adaptarse a la demanda?. Servicio · Función · Ejemplo de elección. ACR · Almacenar y distribuir imágenes · Conservar varias versiones privadas. ACI · Ejecutar un grupo de contenedores · Procesar un archivo y terminar. Container Apps · Ejecutar y escalar por eventos · Consumir mensajes de una cola. Si la imagen ya está en ACR y la tarea debe ejecutarse una vez, elige un entorno de ejecución. Comprueba que tenga permiso para extraer la imagen.</desc>
-<rect width="1320" height="942" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -79,6 +92,103 @@
 <text x="66" y="868" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="856" font-size="22" font-weight="500" fill="#0c4746">Si la imagen ya está en ACR y la tarea debe ejecutarse una vez, elige un</text>
 <text x="270" y="881" font-size="22" font-weight="500" fill="#0c4746">entorno de ejecución. Comprueba que tenga permiso para extraer la imagen.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 20 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Procesamiento puntual de un archivo</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una imagen privada ya está en Azure Container Registry. Debes ejecutar un único grupo de</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">contenedores con CPU y memoria definidas, sin clúster, sin plan web y sin servicio</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">permanente. ¿Qué recurso creas para ejecutar el trabajo?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Otro repositorio en Azure Container Registry</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Un plan de App Service sin aplicación</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Un grupo en Azure Container Instances</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Una nueva etiqueta para la imagen en el registro</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Ejecuta directamente los contenedores con recursos asignados. Debes permitir que extraiga la</text>
+<text x="117" y="588" font-size="21" fill="#006455">imagen privada.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Sirve para conservar imágenes. El trabajo necesita un entorno de ejecución.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Aporta capacidad para aplicaciones web y por sí solo no inicia el grupo de contenedores.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Identifica una versión sin iniciar el proceso que consume el archivo.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro" target="_blank" rel="noopener"><title>Azure Container Registry</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-instances/container-instances-overview" target="_blank" rel="noopener"><title>Azure Container Instances</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-apps/compare-options" target="_blank" rel="noopener"><title>Servicios de contenedores</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 20 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Cola de trabajo intermitente</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una aplicación de Container Apps consume una cola. Debe llegar a cero réplicas cuando no</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">haya trabajo y volver a ejecutarse al llegar mensajes, incluso sin tráfico HTTP. ¿Qué</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">configuras?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Mínimo de cero réplicas y una regla basada en la cola con autenticación válida</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Mínimo de una réplica y una regla basada en la cola</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Mínimo de cero y solo una regla de solicitudes HTTP</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Una tarea que reconstruya la imagen en ACR al cambiar el código</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">El escalador puede observar los mensajes pendientes y activar réplicas aunque no haya ninguna</text>
+<text x="117" y="588" font-size="21" fill="#006455">ejecutándose.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Detectaría el trabajo, pero mantendría al menos una réplica activa.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Los mensajes de la cola no son solicitudes HTTP de entrada para esa aplicación.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">La construcción de imágenes responde a cambios de código y no al número de mensajes pendientes.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/container-apps/scale-app" target="_blank" rel="noopener"><title>Escalado de Container Apps</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-apps/revisions" target="_blank" rel="noopener"><title>Revisiones de Container Apps</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-apps/compare-options" target="_blank" rel="noopener"><title>Servicios de contenedores</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro" target="_blank" rel="noopener"><title>Azure Container Registry</title><text x="671" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

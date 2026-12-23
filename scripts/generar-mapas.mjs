@@ -3,6 +3,7 @@
 // Las tablas y los consejos se editan en README.md y mapas.md junto a cada
 // marcador «repaso». Así se mantiene una sola versión del contenido de examen.
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { controles, dibujarCaso, leerPreguntas, navegacion } from './preguntas-mapas.mjs';
 
 const destino = new URL('../assets/mapas/', import.meta.url);
 mkdirSync(destino, { recursive: true });
@@ -244,7 +245,7 @@ function leerRepasos() {
         const filas = tabla.trim().split('\n').filter((_, i) => i !== 1)
           .map(f => f.slice(1, -1).split('|').map(c => c.trim()));
         if (filas.length < 3 || filas.some(f => f.length !== 3)) throw Error('Tabla inválida en ' + id);
-        fichas.set(id, { filas, consejo });
+        fichas.set(id, { filas, consejo, casos: leerPreguntas(parte, id) });
       }
     }
   }
@@ -287,13 +288,17 @@ for (const bloque of mapas.trim().split(/\n\n/)) {
   const titulo = general ? 'MÓDULO ' + numero : 'DÍA ' + numero;
   const archivo = (general ? 'modulo-' : 'dia-') + numero + '.svg';
   if (!repasos.has(id)) throw Error('Falta la ficha ' + id);
-  const repaso = dibujarRepaso(repasos.get(id));
+  const ficha = repasos.get(id);
+  const repaso = dibujarRepaso(ficha);
+  const alto = Math.max(repaso.alto + 74, 1080);
   const resumen = ideas.map(([nombre, a, b]) => nombre + ' — ' + a + ' · ' + b).join('. ');
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="${repaso.alto}" viewBox="0 0 1320 ${repaso.alto}" role="img" aria-labelledby="titulo resumen">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="${alto}" viewBox="0 0 1320 ${alto}" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · ${titulo} · ${escapar(tema)}</title>
 <desc id="resumen">${escapar(resumen + '. ' + repaso.descripcion)}</desc>
-<rect width="1320" height="${repaso.alto}" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="${alto}" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+${controles}
+<g id="mapa">
 ${ideas.map((idea, i) => dibujarRama(idea, ramas[i])).join('\n')}
 <circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
 <text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
@@ -301,6 +306,9 @@ ${ideas.map((idea, i) => dibujarRama(idea, ramas[i])).join('\n')}
 ${rotulo(tema, 660, 311, '#ffffff', tema.length > 13 ? 25 : 29, 13, 700)}
 <text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">${titulo}</text>
 ${repaso.svg}
+</g>
+${ficha.casos.map(caso => dibujarCaso(caso, alto, titulo)).join('\n')}
+${navegacion(alto)}
 </g>
 </svg>\n`;
   writeFileSync(new URL(archivo, destino), svg);

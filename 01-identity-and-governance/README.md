@@ -94,7 +94,7 @@ az lock create --name "no-borrar-prod" --lock-type CanNotDelete --resource-group
 
 ![Mapa mental de Identidad y gobernanza](../assets/mapas/modulo-01.svg)
 
-[Abrir el mapa a tamaño completo](../assets/mapas/modulo-01.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-01.svg) · [Resolver las dos preguntas del módulo](#preguntas-az-104-del-módulo-01) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
 <!-- repaso:m01 -->
 ### Cómo se relacionan los componentes
@@ -115,11 +115,67 @@ Microsoft Learn · [Azure RBAC](https://learn.microsoft.com/es-es/azure/role-bas
 
 **¿Qué cambia al asignar un rol a la suscripción en lugar de asignarlo a un solo recurso?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
+### Preguntas AZ-104 del módulo 01
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Despliegues fuera de región**
+
+El equipo puede crear máquinas virtuales en una suscripción. Debe conservar ese permiso, pero cualquier alta fuera de las dos regiones autorizadas debe rechazarse antes de crear el recurso. ¿Qué configuras?
+
+- **A.** Una directiva con efecto Audit
+- **B.** Una directiva de regiones permitidas con efecto Deny
+- **C.** El rol Reader en la suscripción
+- **D.** El rol Contributor en cada grupo
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Evalúa la ubicación solicitada y bloquea la creación si la región queda fuera de la lista.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Registra el incumplimiento y deja continuar la solicitud.
+- **C.** Restringiría la creación en todas las regiones si fuera el único rol. Tampoco revoca permisos heredados.
+- **D.** Permite gestionar recursos en esos ámbitos sin imponer una lista de regiones.
+
+Microsoft Learn · [Asignaciones de Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Azure Policy](https://learn.microsoft.com/es-es/azure/governance/policy/overview) · [Efecto Deny](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-deny) · [Efecto Audit](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-audit)
+
+</details>
+
+**Caso 2 · Protección de la cuenta**
+
+Operaciones debe poder cambiar la configuración de una cuenta de almacenamiento. También se exige impedir su eliminación accidental por un administrador mientras la protección esté activa. ¿Qué aplicas a la cuenta?
+
+- **A.** Una etiqueta Protegida con valor Sí
+- **B.** Un bloqueo ReadOnly
+- **C.** Una alerta de presupuesto
+- **D.** Un bloqueo CanNotDelete
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+Impide eliminar la cuenta por el plano de administración y permite cambios autorizados. El bloqueo no protege individualmente los blobs.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** La etiqueta clasifica el recurso. Por sí sola no bloquea operaciones.
+- **B.** También impediría los cambios administrativos que necesita Operaciones.
+- **C.** Avisa sobre el gasto y carece de control sobre la eliminación del recurso.
+
+Microsoft Learn · [Bloqueos de recursos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources) · [Herencia de etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/tag-resources) · [Presupuestos](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets)
+
+</details>
+
 | Día | Mapa mental | Práctica |
 | --- | --- | --- |
-| 1 | [Usuarios y grupos de Microsoft Entra](../assets/mapas/dia-01.svg) | [Resolver el caso](mapas.md#día-1) |
-| 2 | [Roles y ámbitos de Azure RBAC](../assets/mapas/dia-02.svg) | [Resolver el caso](mapas.md#día-2) |
-| 3 | [Gobernanza y costos](../assets/mapas/dia-03.svg) | [Resolver el caso](mapas.md#día-3) |
+| 1 | [Usuarios y grupos de Microsoft Entra](../assets/mapas/dia-01.svg) | [Caso guiado](mapas.md#día-1) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-1) |
+| 2 | [Roles y ámbitos de Azure RBAC](../assets/mapas/dia-02.svg) | [Caso guiado](mapas.md#día-2) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-2) |
+| 3 | [Gobernanza y costos](../assets/mapas/dia-03.svg) | [Caso guiado](mapas.md#día-3) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-3) |
 
 ---
 

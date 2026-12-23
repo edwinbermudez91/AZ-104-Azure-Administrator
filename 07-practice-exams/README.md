@@ -15,6 +15,24 @@ Usa esta guía para medir tu nivel real antes de agendar el examen **AZ-104: Mic
 
 ---
 
+## Preguntas por mapa
+
+Hay **58 preguntas originales de práctica**, dos por cada uno de los 29 mapas. Se basan en la [guía oficial del AZ-104](https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104) y en las referencias de Microsoft Learn enlazadas en cada solución. Los casos se crearon para esta guía y no proceden del examen real.
+
+Elige el módulo para resolver las dos preguntas de síntesis o un día para practicar un tema. Anota una letra por caso antes de abrir el desplegable. Al corregir, identifica el requisito que descarta cada alternativa. Si registras aciertos, usa el resultado para elegir qué repasar, sin convertirlo en una puntuación oficial.
+
+| Preguntas de síntesis | Preguntas por día | Total |
+| --- | --- | --- |
+| [01 · Identidad y gobernanza](../01-identity-and-governance/README.md#preguntas-az-104-del-módulo-01) | [1](../01-identity-and-governance/mapas.md#preguntas-az-104-del-día-1) · [2](../01-identity-and-governance/mapas.md#preguntas-az-104-del-día-2) · [3](../01-identity-and-governance/mapas.md#preguntas-az-104-del-día-3) | 8 |
+| [02 · Almacenamiento](../02-storage/README.md#preguntas-az-104-del-módulo-02) | [4](../02-storage/mapas.md#preguntas-az-104-del-día-4) · [5](../02-storage/mapas.md#preguntas-az-104-del-día-5) · [6](../02-storage/mapas.md#preguntas-az-104-del-día-6) | 8 |
+| [03 · Cómputo](../03-compute/README.md#preguntas-az-104-del-módulo-03) | [15](../03-compute/mapas.md#preguntas-az-104-del-día-15) · [16](../03-compute/mapas.md#preguntas-az-104-del-día-16) · [17](../03-compute/mapas.md#preguntas-az-104-del-día-17) · [18](../03-compute/mapas.md#preguntas-az-104-del-día-18) · [19](../03-compute/mapas.md#preguntas-az-104-del-día-19) · [20](../03-compute/mapas.md#preguntas-az-104-del-día-20) | 14 |
+| [04 · Redes virtuales](../04-virtual-networking/README.md#preguntas-az-104-del-módulo-04) | [8](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-8) · [9](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-9) · [10](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-10) · [11](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-11) · [12](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-12) · [13](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-13) · [14](../04-virtual-networking/mapas.md#preguntas-az-104-del-día-14) | 16 |
+| [05 · Monitorización y respaldo](../05-monitoring-and-backup/README.md#preguntas-az-104-del-módulo-05) | [22](../05-monitoring-and-backup/mapas.md#preguntas-az-104-del-día-22) · [23](../05-monitoring-and-backup/mapas.md#preguntas-az-104-del-día-23) · [24](../05-monitoring-and-backup/mapas.md#preguntas-az-104-del-día-24) · [25](../05-monitoring-and-backup/mapas.md#preguntas-az-104-del-día-25) · [26](../05-monitoring-and-backup/mapas.md#preguntas-az-104-del-día-26) | 12 |
+
+[Volver al índice de mapas](../README.md#mapas-mentales) · [Consultar el temario de cada día](../00-getting-started/mapas-mentales.md#calendario)
+
+---
+
 ## 📝 Registro de intentos
 
 Lleva control de tus puntajes para enfocarte únicamente en los dominios por debajo del **75%**:

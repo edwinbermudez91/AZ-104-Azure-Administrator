@@ -115,15 +115,17 @@ flowchart LR
 
 Abre uno de los **5 resúmenes** o elige el día para ver uno de los **24 mapas por tema**. Cada SVG incluye una tabla comparativa y un consejo para el examen. Puedes ampliar los mapas y consultarlos sin conexión con una copia local del repositorio.
 
-En **Practicar**, intenta resolver el caso y despliega la respuesta para leer cómo se relacionan los componentes. Después cambia un requisito y usa la tabla para explicar si mantendrías tu elección. Por ejemplo, en el [día 5](./02-storage/mapas.md#día-5) compara qué cambia si necesitas leer la réplica secundaria antes de conmutar.
+Cada mapa tiene **dos preguntas de opción múltiple**. Abre el [índice de los 58 casos](./07-practice-exams/README.md#preguntas-por-mapa) para ir directamente a cualquier tema. Elige una respuesta y despliega la solución para ver por qué cada alternativa encaja o falla. Son ejercicios originales basados en Microsoft Learn.
+
+Si abres el archivo SVG directamente en el navegador, usa **Caso 1** y **Caso 2** al pie del mapa. Para practicar en GitHub o en un visor de imágenes estáticas, usa los enlaces de la última columna.
 
 | Mapa del módulo | Mapas por día | Casos y fuentes de Microsoft Learn |
 | --- | --- | --- |
-| [01 · Identidad y gobernanza](./assets/mapas/modulo-01.svg) | [1](./assets/mapas/dia-01.svg) · [2](./assets/mapas/dia-02.svg) · [3](./assets/mapas/dia-03.svg) | [Practicar](./01-identity-and-governance/mapas.md) |
-| [02 · Almacenamiento](./assets/mapas/modulo-02.svg) | [4](./assets/mapas/dia-04.svg) · [5](./assets/mapas/dia-05.svg) · [6](./assets/mapas/dia-06.svg) | [Practicar](./02-storage/mapas.md) |
-| [03 · Cómputo](./assets/mapas/modulo-03.svg) | [15](./assets/mapas/dia-15.svg) · [16](./assets/mapas/dia-16.svg) · [17](./assets/mapas/dia-17.svg) · [18](./assets/mapas/dia-18.svg) · [19](./assets/mapas/dia-19.svg) · [20](./assets/mapas/dia-20.svg) | [Practicar](./03-compute/mapas.md) |
-| [04 · Redes virtuales](./assets/mapas/modulo-04.svg) | [8](./assets/mapas/dia-08.svg) · [9](./assets/mapas/dia-09.svg) · [10](./assets/mapas/dia-10.svg) · [11](./assets/mapas/dia-11.svg) · [12](./assets/mapas/dia-12.svg) · [13](./assets/mapas/dia-13.svg) · [14](./assets/mapas/dia-14.svg) | [Practicar](./04-virtual-networking/mapas.md) |
-| [05 · Monitorización y respaldo](./assets/mapas/modulo-05.svg) | [22](./assets/mapas/dia-22.svg) · [23](./assets/mapas/dia-23.svg) · [24](./assets/mapas/dia-24.svg) · [25](./assets/mapas/dia-25.svg) · [26](./assets/mapas/dia-26.svg) | [Practicar](./05-monitoring-and-backup/mapas.md) |
+| [01 · Identidad y gobernanza](./assets/mapas/modulo-01.svg) | [1](./assets/mapas/dia-01.svg) · [2](./assets/mapas/dia-02.svg) · [3](./assets/mapas/dia-03.svg) | [Resumen](./01-identity-and-governance/README.md#preguntas-az-104-del-módulo-01) · [Por tema](./01-identity-and-governance/mapas.md) |
+| [02 · Almacenamiento](./assets/mapas/modulo-02.svg) | [4](./assets/mapas/dia-04.svg) · [5](./assets/mapas/dia-05.svg) · [6](./assets/mapas/dia-06.svg) | [Resumen](./02-storage/README.md#preguntas-az-104-del-módulo-02) · [Por tema](./02-storage/mapas.md) |
+| [03 · Cómputo](./assets/mapas/modulo-03.svg) | [15](./assets/mapas/dia-15.svg) · [16](./assets/mapas/dia-16.svg) · [17](./assets/mapas/dia-17.svg) · [18](./assets/mapas/dia-18.svg) · [19](./assets/mapas/dia-19.svg) · [20](./assets/mapas/dia-20.svg) | [Resumen](./03-compute/README.md#preguntas-az-104-del-módulo-03) · [Por tema](./03-compute/mapas.md) |
+| [04 · Redes virtuales](./assets/mapas/modulo-04.svg) | [8](./assets/mapas/dia-08.svg) · [9](./assets/mapas/dia-09.svg) · [10](./assets/mapas/dia-10.svg) · [11](./assets/mapas/dia-11.svg) · [12](./assets/mapas/dia-12.svg) · [13](./assets/mapas/dia-13.svg) · [14](./assets/mapas/dia-14.svg) | [Resumen](./04-virtual-networking/README.md#preguntas-az-104-del-módulo-04) · [Por tema](./04-virtual-networking/mapas.md) |
+| [05 · Monitorización y respaldo](./assets/mapas/modulo-05.svg) | [22](./assets/mapas/dia-22.svg) · [23](./assets/mapas/dia-23.svg) · [24](./assets/mapas/dia-24.svg) · [25](./assets/mapas/dia-25.svg) · [26](./assets/mapas/dia-26.svg) | [Resumen](./05-monitoring-and-backup/README.md#preguntas-az-104-del-módulo-05) · [Por tema](./05-monitoring-and-backup/mapas.md) |
 
 [Ver los temas en el calendario de 28 días](./00-getting-started/mapas-mentales.md#calendario)
 

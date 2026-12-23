@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 18 · App Service</title>
 <desc id="resumen">Plan — Capacidad de cómputo · Aplicaciones que la comparten. Escala vertical — Cambiar de tamaño · Más CPU o memoria por instancia. Escala horizontal — Variar el número de instancias · Repartir la carga. Aplicación — Dominio y certificado TLS · Red y copia de seguridad. Requisito · Característica · Qué cambia. Más RAM por proceso · Escalado vertical · Tamaño de cada instancia. Más solicitudes · Escalado horizontal · Número de instancias del plan. Entrada privada · Private Endpoint · El cliente entra por una IP privada. Salida a una VNet · Integración con VNet · La aplicación llega a recursos privados. Si la aplicación debe consultar una base de datos privada, empieza por la salida mediante integración con VNet. Revisa después DNS y permisos.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -83,6 +96,102 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si la aplicación debe consultar una base de datos privada, empieza por</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">la salida mediante integración con VNet. Revisa después DNS y permisos.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 18 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Salida de una aplicación web</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una aplicación de App Service debe conservar su entrada pública y conectarse a una base</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">de datos que solo tiene IP privada en una VNet. El plan admite las funciones necesarias.</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">¿Qué configuras en la aplicación para proporcionar la ruta de salida?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Un punto de conexión privado de la aplicación web</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Integración de App Service con la VNet</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Una restricción de entrada que permita la subred de datos</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Una ranura de implementación en el mismo plan</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Permite alcanzar recursos de la red desde la aplicación. También habrá que comprobar DNS y</text>
+<text x="117" y="588" font-size="21" fill="#006455">permisos de la base.</text>
+<rect x="44" y="612" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Permite que clientes privados entren en la aplicación. La salida de la aplicación usa otra</text>
+<text x="117" y="668" font-size="21" fill="#19395e">función.</text>
+<rect x="44" y="692" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="723" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="721" font-size="21" fill="#19395e">Controla quién puede iniciar una conexión hacia la aplicación.</text>
+<rect x="44" y="745" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="776" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="774" font-size="21" fill="#19395e">Crea otro entorno de publicación sin establecer por sí sola la ruta de salida.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/overview-vnet-integration" target="_blank" rel="noopener"><title>Integración con VNet</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/overview-private-endpoint" target="_blank" rel="noopener"><title>Puntos privados de App Service</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/networking-features" target="_blank" rel="noopener"><title>Red de App Service</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 18 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Memoria por proceso</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Dos aplicaciones comparten un plan dedicado. Un proceso indivisible de una de ellas</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">necesita más RAM de la disponible en cada instancia actual. Se acepta cambiar la</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">capacidad del plan para ambas. ¿Qué acción aborda el límite?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Duplicar el número de instancias del mismo tamaño</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Crear otra ranura en el plan</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Escalar verticalmente a un tamaño con más memoria</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Repartir el tráfico entre tres instancias del tamaño actual</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Aumenta la RAM por instancia para las aplicaciones que comparten el plan.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Aumenta la capacidad agregada, pero cada proceso conserva el límite de memoria de su instancia.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">La ranura también consume capacidad del mismo plan.</text>
+<rect x="44" y="691" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Puede distribuir solicitudes independientes, pero no suma la memoria de tres equipos para un</text>
+<text x="117" y="747" font-size="21" fill="#19395e">proceso indivisible.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans" target="_blank" rel="noopener"><title>Planes de App Service</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/manage-scale-up" target="_blank" rel="noopener"><title>Escalado de App Service</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

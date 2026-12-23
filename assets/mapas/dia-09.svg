@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 09 · Seguridad de red</title>
 <desc id="resumen">Entrada — Primero el NSG de la subred · Después el de la interfaz. Salida — Primero el NSG de la interfaz · Después el de la subred. Reglas de NSG — Menor número, mayor prioridad · Primera regla que coincide. Grupos ASG — Agrupar interfaces por función · Usar el grupo en las reglas. Escenario · Orden de evaluación · Resultado. Entrada a una VM · Subred y después interfaz · Una denegación detiene el flujo. Salida de una VM · Interfaz y después subred · Ambos NSG deben permitir la salida. Mismo NSG · Permitir 100 y denegar 200 · Si ambas coinciden, gana permitir. Dos NSG distintos · Subred permite e interfaz deniega · Se bloquea aunque la subred permita. Un NSG mantiene el estado de los flujos. Para comprobar una regla modificada, abre una conexión nueva. Una sesión previa puede seguir activa.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -87,6 +100,98 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Un NSG mantiene el estado de los flujos. Para comprobar una regla</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">modificada, abre una conexión nueva. Una sesión previa puede seguir activa.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 09 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">La regla que decide el flujo</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Para una conexión TCP nueva al puerto 443, el NSG de subred tiene dos reglas</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">coincidentes. La prioridad 110 permite y la 250 deniega. El NSG de la interfaz tiene una</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">única regla coincidente que permite con prioridad 400. ¿Qué resultado dan estos NSG?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Permiten la conexión</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Deniegan porque una regla de denegación siempre prevalece</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Deniegan porque 250 se evalúa antes que 400</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Deniegan porque gana la última regla de la subred</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">En la subred se aplica primero la 110 y termina la evaluación. La interfaz también permite.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">La decisión depende de la primera coincidencia por prioridad dentro de cada NSG.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Esos valores pertenecen a NSG distintos y no se ordenan en una lista conjunta.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">La evaluación de la subred termina al encontrar la primera coincidencia.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/network-security-groups-overview" target="_blank" rel="noopener"><title>Prioridades y estado de los NSG</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/network-security-group-how-it-works" target="_blank" rel="noopener"><title>Orden de evaluación de los NSG</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 09 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Sesión que sigue abierta</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Retiras la única regla que permitía conexiones SSH entrantes desde una oficina. La</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">denegación predeterminada se aplica a las conexiones nuevas. Una sesión establecida</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">sigue respondiendo. ¿Cómo validas el cambio sin alterar las reglas?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Esperar a que el NSG cierre inmediatamente la sesión</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Eliminar la regla predeterminada de salida</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Abrir una sesión SSH nueva desde la misma oficina</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Cambiar simultáneamente el puerto y la dirección de origen</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Los NSG mantienen el estado. Una conexión nueva permite comprobar la política actual.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Un cambio de regla no obliga a cortar los flujos ya establecidos.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">La prueba es de entrada y las reglas predeterminadas no se eliminan de esa forma.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Alteraría dos condiciones y ya no estarías validando el mismo acceso.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/network-security-groups-overview" target="_blank" rel="noopener"><title>Prioridades y estado de los NSG</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/network-security-group-how-it-works" target="_blank" rel="noopener"><title>Orden de evaluación de los NSG</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

@@ -4,11 +4,15 @@
 
 **¿Quién puede actuar, sobre qué recurso y bajo qué condiciones?**
 
-Intenta resolver el caso con un dibujo antes de abrir el modelo. Después, corrige una relación y prueba la variante.
+Cada día incluye un caso guiado y dos preguntas originales de práctica. Intenta responder antes de abrir las soluciones. También puedes practicar con las [preguntas de síntesis del módulo](README.md#preguntas-az-104-del-módulo-01).
+
+**Ir a las preguntas** · [Día 1](#preguntas-az-104-del-día-1) · [Día 2](#preguntas-az-104-del-día-2) · [Día 3](#preguntas-az-104-del-día-3)
 
 ## Día 1
 
 ### Usuarios y grupos de Microsoft Entra
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-1)
 
 **Mapa mental**
 
@@ -65,9 +69,67 @@ Cambia de invitada a miembro interno. Rodea los datos que comprobarías antes de
 
 Microsoft Learn · [Grupos](https://learn.microsoft.com/es-es/entra/fundamentals/concept-learn-about-groups) · [Restablecimiento de contraseña](https://learn.microsoft.com/es-es/entra/identity/authentication/concept-sspr-howitworks) · [Identidades externas](https://learn.microsoft.com/es-es/entra/external-id/user-properties) · [Licencias de grupo](https://learn.microsoft.com/es-es/entra/fundamentals/concept-group-based-licensing) · [Pertenencia dinámica](https://learn.microsoft.com/es-es/entra/identity/users/groups-dynamic-membership)
 
+#### Preguntas AZ-104 del día 1
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Altas y bajas en Ventas**
+
+Cada noche se sincroniza el atributo department de los empleados. Debes mantener un grupo de seguridad con quienes tengan el valor Ventas y retirar automáticamente a quienes cambien de área. Hay licencias para pertenencia dinámica. ¿Qué eliges?
+
+- **A.** Un grupo con miembros asignados y un propietario de Ventas
+- **B.** Un grupo dinámico de dispositivos
+- **C.** Un grupo dinámico de usuarios con una regla sobre department
+- **D.** Un grupo asignado con una licencia de producto
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Entra ID vuelve a evaluar la regla al cambiar las propiedades y ajusta la pertenencia.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** El propietario podría actualizar la lista, pero la asignación manual no sigue los cambios del atributo.
+- **B.** Evalúa dispositivos. El caso requiere evaluar propiedades de las personas.
+- **D.** La licencia se distribuye a miembros existentes. No decide quién entra o sale del grupo.
+
+Microsoft Learn · [Grupos dinámicos](https://learn.microsoft.com/es-es/entra/identity/users/groups-dynamic-membership) · [Grupos de Entra ID](https://learn.microsoft.com/es-es/entra/fundamentals/concept-learn-about-groups)
+
+</details>
+
+**Caso 2 · Recuperación de una cuenta**
+
+Una empleada sin rol administrativo tiene una cuenta nativa de Entra ID incluida en el autoservicio de contraseña. La directiva exige dos métodos. Solo tiene uno registrado. Ya recuperó el acceso con ayuda del administrador. ¿Cómo la preparas para el próximo incidente sin debilitar la directiva?
+
+- **A.** Registrar un segundo método distinto admitido por la directiva
+- **B.** Volver a incluir la cuenta en el grupo habilitado
+- **C.** Reducir a uno los métodos exigidos
+- **D.** Cambiar el tipo de usuario a Guest
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+Así tendrá los dos métodos de verificación que exige el autoservicio.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** La cuenta ya está cubierta. El problema es el número de métodos registrados.
+- **C.** Permitiría usar el método actual a costa de cambiar el requisito de seguridad.
+- **D.** Cambiar la relación con el directorio no registra un método adicional.
+
+Microsoft Learn · [Restablecimiento de contraseña](https://learn.microsoft.com/es-es/entra/identity/authentication/concept-sspr-howitworks) · [Identidad de invitados](https://learn.microsoft.com/es-es/entra/external-id/user-properties)
+
+</details>
+
 ## Día 2
 
 ### Roles y ámbitos de Azure RBAC
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-2)
 
 **Asignación de rol**
 
@@ -122,9 +184,67 @@ Mueve la asignación a la suscripción que contiene ambos grupos. Redibuja las d
 
 Microsoft Learn · [Asignaciones y ámbito](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Roles integrados](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles) · [Grupos de administración](https://learn.microsoft.com/es-es/azure/governance/management-groups/overview) · [Permisos de los roles generales](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles/general)
 
+#### Preguntas AZ-104 del día 2
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Acceso de auditoría**
+
+Una auditora debe consultar la configuración de todos los recursos actuales y futuros de rg-pagos. No debe modificarlos ni poder ver otros grupos. No tiene asignaciones previas. ¿Qué asignación única satisface el mínimo privilegio?
+
+- **A.** Reader en la suscripción
+- **B.** Contributor en rg-pagos
+- **C.** Reader en cada recurso actual
+- **D.** Reader en rg-pagos
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+La lectura se hereda a los recursos actuales y futuros dentro de ese grupo.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** También podría consultar los recursos de los demás grupos.
+- **B.** Concede escritura y eliminación además de lectura.
+- **C.** No cubre los recursos que se creen mañana y requiere varias asignaciones.
+
+Microsoft Learn · [Ámbitos de Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/scope-overview) · [Roles integrados](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles)
+
+</details>
+
+**Caso 2 · Permisos que persisten**
+
+Luis recibe Contributor en la suscripción mediante el grupo Operadores. También tiene Reader directamente en rg-web. Esas son sus únicas asignaciones. Debe conservar la lectura de rg-web y perder toda capacidad de escritura en la suscripción. Los demás operadores conservarán su acceso. ¿Qué haces?
+
+- **A.** Quitar la asignación Reader de Luis
+- **B.** Retirar a Luis de Operadores y mantener Reader
+- **C.** Cambiar el rol de Operadores a Reader
+- **D.** Asignar Reader a Luis también en la suscripción
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Elimina el origen de la escritura heredada sin cambiar los permisos de los demás.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Deja vigente Contributor por pertenencia al grupo.
+- **C.** Reduce el acceso de todo el equipo.
+- **D.** Los permisos se acumulan. Otra asignación de lectura no elimina Contributor.
+
+Microsoft Learn · [Asignaciones de Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Permisos de roles integrados](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles/general) · [Ámbitos de Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/scope-overview)
+
+</details>
+
 ## Día 3
 
 ### Gobernanza y costos
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-3)
 
 **Árbol de decisión**
 
@@ -183,3 +303,59 @@ flowchart LR
 Escribe «grupo de administración → suscripción → grupo de recursos → recurso». Marca qué recursos heredan un bloqueo del grupo y añade una recomendación de ahorro de Azure Advisor como tema de consulta.
 
 Microsoft Learn · [Azure Policy](https://learn.microsoft.com/es-es/azure/governance/policy/overview) · [Bloqueos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/lock-resources) · [Presupuestos](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets) · [Organización y etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/overview) · [Azure Advisor](https://learn.microsoft.com/es-es/azure/advisor/advisor-cost-recommendations) · [Herencia de etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/tag-resources) · [Efecto Modify](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-modify) · [Efecto Audit](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-audit)
+
+#### Preguntas AZ-104 del día 3
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Etiquetas en recursos existentes**
+
+Cada grupo de recursos tiene la etiqueta CentroCosto. Cientos de recursos compatibles carecen de ella. Debes copiar el valor del grupo en los recursos existentes y en las nuevas altas. ¿Qué solución de Azure Policy eliges?
+
+- **A.** Modify con identidad autorizada y una tarea de corrección
+- **B.** Audit y una evaluación de cumplimiento
+- **C.** Etiquetar de nuevo el grupo de recursos
+- **D.** Modify y esperar únicamente la evaluación periódica
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+Modify puede incorporar la etiqueta en solicitudes nuevas. La tarea corrige los recursos existentes usando los permisos de la identidad.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** Identifica los recursos afectados sin escribir la etiqueta.
+- **C.** Los recursos no reciben automáticamente los valores del grupo.
+- **D.** La evaluación detecta recursos existentes no conformes. Para actualizarlos en bloque falta la corrección.
+
+Microsoft Learn · [Herencia de etiquetas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/tag-resources) · [Efecto Modify](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-modify) · [Efecto Audit](https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-audit)
+
+</details>
+
+**Caso 2 · Alerta anticipada de costos**
+
+El presupuesto mensual es de 2 000 USD. Hoy se han consumido 1 300 USD y la previsión de cierre es de 2 200 USD. ¿Qué condición ya se cumple y detecta específicamente que se prevé superar el presupuesto completo?
+
+- **A.** Costo real al 80 %
+- **B.** Costo real al 100 %
+- **C.** Costo previsto al 100 %
+- **D.** Costo previsto al 120 %
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+La previsión supera los 2 000 USD. La alerta avisa al equipo sin detener el consumo por sí sola.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** El umbral es 1 600 USD y solo se han consumido 1 300.
+- **B.** El gasto acumulado aún no alcanza los 2 000 USD.
+- **D.** Se necesitaría una previsión de 2 400 USD, superior a la actual.
+
+Microsoft Learn · [Presupuestos](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets)
+
+</details>

@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · MÓDULO 04 · Redes virtuales</title>
 <desc id="resumen">Direcciones — VNet y subredes · DNS resuelve nombres. Conectividad — Peering entre redes · Las rutas eligen el salto. Acceso — Los NSG filtran tráfico · Private Link usa una IP privada. Operación — Load Balancer reparte conexiones · Network Watcher diagnostica. Síntoma · Qué revisar · Comprobación. Nombre con IP errónea · DNS privado · Registro y vínculo con la VNet. Destino inalcanzable · Ruta efectiva · Siguiente salto desde el origen. Puerto bloqueado · Reglas de seguridad · NSG de la subred y de la interfaz. Servidor excluido · Sondeo de Load Balancer · Puerto y respuesta de la aplicación. Si la IP funciona y el nombre falla, empieza por DNS. Si el nombre resuelve bien, sigue la ruta y evalúa la conexión con su puerto real.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -84,6 +97,104 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si la IP funciona y el nombre falla, empieza por DNS. Si el nombre</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">resuelve bien, sigue la ruta y evalúa la conexión con su puerto real.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 04 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Dos servicios en el mismo dominio</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una empresa publica /api y /fotos en el mismo dominio y puerto HTTPS. Cada ruta debe</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">llegar a un grupo de servidores diferente. ¿Qué componente de Azure puede tomar esa</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">decisión por solicitud?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Load Balancer público con dos reglas TCP</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Dos registros A para tienda.example</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Application Gateway con enrutamiento basado en rutas</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Load Balancer interno con sondeos HTTP</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Puede examinar la ruta HTTP y enviar cada solicitud al grupo que corresponde.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Las dos solicitudes usan la misma IP y puerto. Una regla TCP no examina la ruta HTTP.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">DNS devuelve direcciones para el nombre y desconoce la ruta de la solicitud.</text>
+<rect x="44" y="691" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Un sondeo HTTP determina el estado de los servidores. No dirige las solicitudes de los usuarios</text>
+<text x="117" y="747" font-size="21" fill="#19395e">por URL.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/architecture/guide/technology-choices/load-balancing-overview" target="_blank" rel="noopener"><title>Equilibrio de carga</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview" target="_blank" rel="noopener"><title>Azure Load Balancer</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/dns/private-dns-overview" target="_blank" rel="noopener"><title>DNS privado</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/dns/dns-overview" target="_blank" rel="noopener"><title>Azure DNS</title><text x="671" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 04 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Descargas por una red privada</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una VM con Storage Blob Data Reader descarga por IP pública. La organización quiere usar</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">una IP privada para Blob y eliminar el acceso público de la cuenta. ¿Qué conjunto de</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">cambios cumple ambos requisitos?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Crear el punto privado de Blob, validar DNS privado y deshabilitar el acceso público</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Habilitar un punto de servicio y permitir la subred</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Crear solo el punto privado de Blob</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Deshabilitar el acceso público y ampliar el rol de datos</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">El cliente resolverá el nombre a una IP privada y la cuenta dejará de aceptar tráfico por el</text>
+<text x="117" y="588" font-size="21" fill="#006455">punto público.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Limita el origen, pero el destino del servicio conserva su dirección pública.</text>
+<rect x="44" y="665" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">El punto público podría seguir habilitado. También falta comprobar cómo resuelve el nombre el</text>
+<text x="117" y="721" font-size="21" fill="#19395e">cliente.</text>
+<rect x="44" y="745" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="776" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="774" font-size="21" fill="#19395e">Un rol más amplio no crea el camino privado necesario para llegar a Storage.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints" target="_blank" rel="noopener"><title>Private Link para Storage</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/blobs/assign-azure-role-data-access" target="_blank" rel="noopener"><title>Roles de acceso a blobs</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-network-security" target="_blank" rel="noopener"><title>Reglas de red de Storage</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

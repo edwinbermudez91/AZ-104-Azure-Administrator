@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1030" viewBox="0 0 1320 1030" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1104" viewBox="0 0 1320 1104" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 16 · Disponibilidad</title>
 <desc id="resumen">Conjunto — Dominios de error · Dominios de actualización. Zonas — Ubicaciones físicas separadas · Distribuir las instancias. Escalado — VMSS administra varias VM · Variar el número de instancias. Diseño — ¿Qué fallo debo tolerar? · ¿Cuánta demanda espero?. Mecanismo · Qué distribuye o ajusta · Requisito que resuelve. Dominio de error · VM entre grupos de hardware · Reducir fallos físicos compartidos. Dominio de actualización · Reinicios de mantenimiento · Evitar reinicios simultáneos del conjunto. Zonas de disponibilidad · Instancias en ubicaciones separadas · Resistir la pérdida de una zona. VMSS · Número de instancias · Ajustar capacidad según demanda. Una sola VM en una zona sigue siendo una sola instancia. Para tolerar la pérdida de una zona, distribuye réplicas y revisa también los datos.</desc>
-<rect width="1320" height="1030" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1104" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -88,6 +101,100 @@
 <text x="66" y="956" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="944" font-size="22" font-weight="500" fill="#0c4746">Una sola VM en una zona sigue siendo una sola instancia. Para tolerar</text>
 <text x="270" y="969" font-size="22" font-weight="500" fill="#0c4746">la pérdida de una zona, distribuye réplicas y revisa también los datos.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 16 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Mantenimiento planificado</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Dos VM pertenecen a un conjunto de disponibilidad. El equipo quiere identificar qué</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">propiedad indica cuáles podrían reiniciarse juntas durante un mantenimiento planificado</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">de la plataforma. ¿Qué debe consultar?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">El dominio de error</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">El tamaño de la VM</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">El dominio de actualización</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">La región</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Identifica el conjunto de máquinas que puede recibir mantenimiento y reiniciarse al mismo</text>
+<text x="117" y="588" font-size="21" fill="#006455">tiempo.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Agrupa máquinas que pueden compartir infraestructura física, como energía o red.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Describe capacidad y límites de hardware, no el grupo de reinicio.</text>
+<rect x="44" y="718" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Una región contiene muchos grupos de mantenimiento. No determina qué instancias se actualizan</text>
+<text x="117" y="774" font-size="21" fill="#19395e">juntas.</text>
+<text x="53" y="987" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machines/availability-set-overview" target="_blank" rel="noopener"><title>Dominios de error y actualización</title><text x="251" y="987" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machines/availability" target="_blank" rel="noopener"><title>Disponibilidad de VM</title><text x="391" y="987" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 16 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Continuidad dentro de la región</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Un sitio debe seguir atendiendo solicitudes si una zona deja de estar disponible. El</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">almacenamiento y el balanceador ya toleran ese fallo. Se mantienen dos VM activas y la</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">región admite varias zonas. ¿Cómo las distribuyes?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Dos VM en la misma zona y en subredes diferentes</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Una VM en cada una de dos zonas distintas</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Dos VM en un conjunto de disponibilidad sin seleccionar zonas</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Un conjunto de escalado de dos instancias limitado a una zona</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">El fallo de una zona deja una instancia disponible en la otra para recibir tráfico.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Las subredes separan tráfico y no aíslan el fallo físico de esa zona.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Se separan dominios de error y actualización sin garantizar la distribución zonal exigida.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Aumenta el número de instancias dentro del mismo límite de fallo.</text>
+<text x="53" y="987" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machines/availability" target="_blank" rel="noopener"><title>Disponibilidad de VM</title><text x="251" y="987" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/overview" target="_blank" rel="noopener"><title>Conjuntos de escalado</title><text x="391" y="987" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1061" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1026" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1061" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1026" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1061" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1026" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1061" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

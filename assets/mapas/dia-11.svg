@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="942" viewBox="0 0 1320 942" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 11 · Rutas de usuario</title>
 <desc id="resumen">Origen — Tabla asociada a la subred · Consultar rutas efectivas. Destino — IP de ejemplo · 10.2.1.8 · Buscar prefijos que coincidan. Elección — 10.2.0.0/16 es más específica · 0.0.0.0/0 cubre todo destino. Siguiente salto — ¿Adónde va el tráfico? · Verificar en Network Watcher. Destino 10.2.1.8 · Prefijos que coinciden · Decisión en cada escenario. Caso original · 10.2.0.0/16 y 0.0.0.0/0 · Gana /16 por ser más específica. Se añade otra UDR · También coincide 10.2.1.0/24 · Ahora gana /24 por su mayor longitud. Solo queda la ruta /0 · Únicamente 0.0.0.0/0 · Se usa la ruta predeterminada. Compara primero la longitud del prefijo. Una ruta de usuario /0 no sustituye automáticamente una ruta más específica.</desc>
-<rect width="1320" height="942" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -83,6 +96,97 @@
 <text x="66" y="868" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="856" font-size="22" font-weight="500" fill="#0c4746">Compara primero la longitud del prefijo. Una ruta de usuario</text>
 <text x="270" y="881" font-size="22" font-weight="500" fill="#0c4746">/0 no sustituye automáticamente una ruta más específica.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 11 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Ruta de una sucursal</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una interfaz tiene tres rutas de usuario activas. 0.0.0.0/0 apunta al dispositivo A,</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">172.20.0.0/16 al B y 172.20.32.0/20 al C. ¿Qué salto se selecciona para 172.20.45.8?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">Dispositivo A</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">Dispositivo B</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">Dispositivo C</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Ningún salto porque el tercer octeto debe ser 32</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-1"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="530" font-size="21" fill="#006455">El /20 incluye los terceros octetos del 32 al 47. El 45 está en ese rango y gana el prefijo más</text>
+<text x="117" y="557" font-size="21" fill="#006455">largo.</text>
+<rect x="44" y="581" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="612" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="610" font-size="21" fill="#19395e">La ruta predeterminada coincide, pero su prefijo es el menos específico.</text>
+<rect x="44" y="634" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="665" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="663" font-size="21" fill="#19395e">El prefijo /16 abarca el destino, aunque existe una coincidencia más larga.</text>
+<rect x="44" y="687" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="718" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="716" font-size="21" fill="#19395e">Un /20 cubre varios valores en el tercer octeto. El 32 indica el comienzo del bloque.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview" target="_blank" rel="noopener"><title>Selección de rutas</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 11 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Empate de prefijos</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Para una red local 172.30.0.0/16 se aprende una ruta por BGP y se configura una UDR con</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">el mismo prefijo hacia un firewall. No hay rutas más específicas ni rutas especiales de</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">Azure. ¿Qué sucede con el tráfico a 172.30.5.9?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Se usa la UDR hacia el firewall</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Se usa BGP por ser una ruta dinámica</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Se reparte el tráfico entre las dos rutas</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Se descartan los paquetes por duplicidad</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Al empatar la longitud de estos prefijos ordinarios, se prefiere la ruta definida por el</text>
+<text x="117" y="588" font-size="21" fill="#006455">usuario.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">BGP queda detrás de una UDR con el mismo prefijo en este escenario.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Los orígenes tienen distinta preferencia, por lo que el empate se resuelve antes.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Azure puede elegir entre esos orígenes sin descartar el tráfico por compartir prefijo.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview" target="_blank" rel="noopener"><title>Selección de rutas</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

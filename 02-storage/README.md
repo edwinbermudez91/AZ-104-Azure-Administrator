@@ -88,7 +88,7 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
 
 ![Mapa mental de Almacenamiento](../assets/mapas/modulo-02.svg)
 
-[Abrir el mapa a tamaño completo](../assets/mapas/modulo-02.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-02.svg) · [Resolver las dos preguntas del módulo](#preguntas-az-104-del-módulo-02) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
 <!-- repaso:m02 -->
 ### Cómo se relacionan los componentes
@@ -110,11 +110,67 @@ Microsoft Learn · [Redundancia](https://learn.microsoft.com/es-es/azure/storage
 
 **¿Qué opción protege los datos si se pierde una zona y cuál permite recuperarlos si se borran?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
+### Preguntas AZ-104 del módulo 02
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Informes de un cliente**
+
+Una aplicación con identidad administrada utiliza Entra ID y la API de Blob. Necesita listar y descargar los informes de un único contenedor. La red está autorizada. ¿Qué rol y ámbito minimizan el acceso?
+
+- **A.** Storage Blob Data Reader en el contenedor
+- **B.** Reader en la cuenta
+- **C.** Storage Blob Data Contributor en el contenedor
+- **D.** Storage Blob Data Reader en la cuenta
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+Proporciona lectura de los blobs y limita el alcance al contenedor indicado.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** Permite consultar la configuración de la cuenta, pero no leer los blobs mediante Entra ID.
+- **C.** También permite escribir y eliminar datos.
+- **D.** Abarca otros contenedores de la cuenta.
+
+Microsoft Learn · [Roles de acceso a blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/assign-azure-role-data-access) · [Roles de almacenamiento](https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles/storage) · [Ámbitos de Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/scope-overview)
+
+</details>
+
+**Caso 2 · Sobrescritura de contratos**
+
+Un proceso sustituye por error un contrato cada viernes. Debes recuperar el contenido anterior de un blob sin depender de una acción manual antes de cada escritura. La cuenta admite todas las opciones. ¿Qué habilitas de antemano?
+
+- **A.** ZRS
+- **B.** Replicación de objetos a otra cuenta como única protección
+- **C.** Control de versiones de blobs
+- **D.** Eliminación temporal de contenedores
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Conserva versiones previas que puedes identificar y copiar sobre la versión actual.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Mantiene copias entre zonas del estado actual, incluida la actualización accidental.
+- **B.** Copia cambios a otro destino. La replicación por sí sola no define qué estado anterior restaurar.
+- **D.** Se aplica al borrado del contenedor. En este caso sigue existiendo.
+
+Microsoft Learn · [Redundancia de Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-redundancy) · [Protección de blobs](https://learn.microsoft.com/es-es/azure/storage/blobs/data-protection-overview) · [Replicación de objetos](https://learn.microsoft.com/es-es/azure/storage/blobs/object-replication-overview)
+
+</details>
+
 | Día | Mapa mental | Práctica |
 | --- | --- | --- |
-| 4 | [Acceso a Azure Storage](../assets/mapas/dia-04.svg) | [Resolver el caso](mapas.md#día-4) |
-| 5 | [Cuenta y redundancia](../assets/mapas/dia-05.svg) | [Resolver el caso](mapas.md#día-5) |
-| 6 | [Azure Files y Blob Storage](../assets/mapas/dia-06.svg) | [Resolver el caso](mapas.md#día-6) |
+| 4 | [Acceso a Azure Storage](../assets/mapas/dia-04.svg) | [Caso guiado](mapas.md#día-4) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-4) |
+| 5 | [Cuenta y redundancia](../assets/mapas/dia-05.svg) | [Caso guiado](mapas.md#día-5) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-5) |
+| 6 | [Azure Files y Blob Storage](../assets/mapas/dia-06.svg) | [Caso guiado](mapas.md#día-6) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-6) |
 
 ---
 

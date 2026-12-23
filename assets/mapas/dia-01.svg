@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 01 · Microsoft Entra ID</title>
 <desc id="resumen">Usuarios — Miembros e invitados · Propiedades de la cuenta. Grupos — Pertenencia al grupo · Licencias asignadas al grupo. Origen — ¿Quién gestiona la cuenta? · ¿Dónde cambia su contraseña?. Autoservicio — ¿La directiva incluye al usuario? · ¿Registró los métodos exigidos?. Componente · Qué determina · Qué revisar. Usuario · Identidad y propiedades · Tipo de usuario y origen de la cuenta. Grupo asignado · Miembros elegidos expresamente · Quién agregó o quitó a la persona. Grupo dinámico · Miembros según una regla · Atributos que cumplen la condición. SSPR · Recuperación de la contraseña · Cobertura y métodos de verificación. Si la pertenencia debe cambiar al cambiar de departamento, busca una regla dinámica y comprueba que el atributo esté actualizado.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -85,6 +98,100 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si la pertenencia debe cambiar al cambiar de departamento, busca</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">una regla dinámica y comprueba que el atributo esté actualizado.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 01 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Altas y bajas en Ventas</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Cada noche se sincroniza el atributo department de los empleados. Debes mantener un</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">grupo de seguridad con quienes tengan el valor Ventas y retirar automáticamente a</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">quienes cambien de área. Hay licencias para pertenencia dinámica. ¿Qué eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Un grupo con miembros asignados y un propietario de Ventas</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Un grupo dinámico de dispositivos</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Un grupo dinámico de usuarios con una regla sobre department</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Un grupo asignado con una licencia de producto</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Entra ID vuelve a evaluar la regla al cambiar las propiedades y ajusta la pertenencia.</text>
+<rect x="44" y="585" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">El propietario podría actualizar la lista, pero la asignación manual no sigue los cambios del</text>
+<text x="117" y="641" font-size="21" fill="#19395e">atributo.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Evalúa dispositivos. El caso requiere evaluar propiedades de las personas.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">La licencia se distribuye a miembros existentes. No decide quién entra o sale del grupo.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/entra/identity/users/groups-dynamic-membership" target="_blank" rel="noopener"><title>Grupos dinámicos</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/entra/fundamentals/concept-learn-about-groups" target="_blank" rel="noopener"><title>Grupos de Entra ID</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 01 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Recuperación de una cuenta</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una empleada sin rol administrativo tiene una cuenta nativa de Entra ID incluida en el</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">autoservicio de contraseña. La directiva exige dos métodos. Solo tiene uno registrado.</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">Ya recuperó el acceso con ayuda del administrador. ¿Cómo la preparas para el próximo</text>
+<text x="52" y="237" font-size="25" fill="#162e4b">incidente sin debilitar la directiva?</text>
+<rect x="44" y="263" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="294" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="294" font-size="23" fill="#19395e">Registrar un segundo método distinto admitido por la directiva</text>
+<rect x="44" y="318" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="349" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="349" font-size="23" fill="#19395e">Volver a incluir la cuenta en el grupo habilitado</text>
+<rect x="44" y="373" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="404" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="404" font-size="23" fill="#19395e">Reducir a uno los métodos exigidos</text>
+<rect x="44" y="428" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="459" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="459" font-size="23" fill="#19395e">Cambiar el tipo de usuario a Guest</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="492" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="527" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="492" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="563" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="594" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="592" font-size="21" fill="#006455">Así tendrá los dos métodos de verificación que exige el autoservicio.</text>
+<rect x="44" y="616" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="647" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="645" font-size="21" fill="#19395e">La cuenta ya está cubierta. El problema es el número de métodos registrados.</text>
+<rect x="44" y="669" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="700" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="698" font-size="21" fill="#19395e">Permitiría usar el método actual a costa de cambiar el requisito de seguridad.</text>
+<rect x="44" y="722" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="753" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="751" font-size="21" fill="#19395e">Cambiar la relación con el directorio no registra un método adicional.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/entra/identity/authentication/concept-sspr-howitworks" target="_blank" rel="noopener"><title>Restablecimiento de contraseña</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/entra/external-id/user-properties" target="_blank" rel="noopener"><title>Identidad de invitados</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

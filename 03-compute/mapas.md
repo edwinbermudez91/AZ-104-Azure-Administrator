@@ -4,11 +4,15 @@
 
 **¿Qué voy a ejecutar, cómo se despliega y qué ocurre si cambia la demanda?**
 
-Intenta resolver el caso con un dibujo antes de abrir el modelo. Después, corrige una relación y prueba la variante.
+Cada día incluye un caso guiado y dos preguntas originales de práctica. Intenta responder antes de abrir las soluciones. También puedes practicar con las [preguntas de síntesis del módulo](README.md#preguntas-az-104-del-módulo-03).
+
+**Ir a las preguntas** · [Día 15](#preguntas-az-104-del-día-15) · [Día 16](#preguntas-az-104-del-día-16) · [Día 17](#preguntas-az-104-del-día-17) · [Día 18](#preguntas-az-104-del-día-18) · [Día 19](#preguntas-az-104-del-día-19) · [Día 20](#preguntas-az-104-del-día-20)
 
 ## Día 15
 
 ### Componentes y traslado de una VM
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-15)
 
 **Mapa de componentes**
 
@@ -64,9 +68,67 @@ Marca los discos y la interfaz que habría que revisar. Dibuja el host alrededor
 
 Microsoft Learn · [Máquinas virtuales](https://learn.microsoft.com/es-es/azure/virtual-machines/overview) · [Discos](https://learn.microsoft.com/es-es/azure/virtual-machines/disks-types) · [Cifrado en el host](https://learn.microsoft.com/es-es/azure/virtual-machines/disks-enable-host-based-encryption-portal) · [Grupo o suscripción](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/move-resource-group-and-subscription) · [Otra región](https://learn.microsoft.com/es-es/azure/resource-mover/tutorial-move-region-virtual-machines) · [Estados y facturación](https://learn.microsoft.com/es-es/azure/virtual-machines/states-billing) · [Discos temporales y administrados](https://learn.microsoft.com/es-es/azure/virtual-machines/managed-disks-overview)
 
+#### Preguntas AZ-104 del día 15
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Costos nocturnos**
+
+Una VM de laboratorio se apaga desde Linux por la noche. El portal indica Stopped y sigue habiendo cargos de cómputo. Debes conservar la máquina y sus discos administrados para mañana. ¿Qué haces?
+
+- **A.** Desasignar la VM y comprobar el estado Deallocated
+- **B.** Repetir el apagado dentro de Linux
+- **C.** Desconectar el disco de datos
+- **D.** Cambiar a una VM de menor tamaño sin desasignarla por la noche
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+Libera la capacidad de proceso. Los discos administrados se conservan y pueden seguir generando cargos.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** La VM puede permanecer asignada al host aunque el sistema operativo esté apagado.
+- **C.** Cambia el almacenamiento conectado sin liberar la capacidad de proceso.
+- **D.** Reducir el tamaño puede abaratar el cómputo, pero una instancia asignada sigue facturándose.
+
+Microsoft Learn · [Facturación por estado de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/states-billing) · [Discos administrados](https://learn.microsoft.com/es-es/azure/virtual-machines/managed-disks-overview)
+
+</details>
+
+**Caso 2 · Traslado de una aplicación**
+
+Una VM y sus dependencias deben pasar a otra región compatible. Se requiere evaluar las dependencias y preparar el traslado regional desde Azure. ¿Qué herramienta cumple ese propósito?
+
+- **A.** Mover los recursos a otro grupo de la misma suscripción
+- **B.** Transferir la VM a otra suscripción con la operación de traslado de ARM
+- **C.** Crear una instantánea del disco de datos
+- **D.** Usar Azure Resource Mover para preparar el traslado
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+Permite seleccionar la región de destino, revisar dependencias y preparar los recursos compatibles antes de completar el traslado.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Cambia el grupo administrativo y conserva la región de los recursos.
+- **B.** Cambia el ámbito de administración, pero no la ubicación física.
+- **C.** Conserva el estado de un disco y deja sin coordinar el resto de los recursos.
+
+Microsoft Learn · [Discos administrados](https://learn.microsoft.com/es-es/azure/virtual-machines/managed-disks-overview) · [Traslado de recursos](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/move-resource-group-and-subscription) · [Traslado entre regiones](https://learn.microsoft.com/es-es/azure/resource-mover/tutorial-move-region-virtual-machines)
+
+</details>
+
 ## Día 16
 
 ### Disponibilidad y conjuntos de escalado
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-16)
 
 **Mapa de decisiones**
 
@@ -122,9 +184,67 @@ Dibuja dos VM en un conjunto de disponibilidad y dos VM en zonas diferentes. Se�
 
 Microsoft Learn · [Opciones de disponibilidad](https://learn.microsoft.com/es-es/azure/virtual-machines/availability) · [Dominios de error y actualización](https://learn.microsoft.com/es-es/azure/virtual-machines/availability-set-overview) · [Conjuntos de escalado](https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/overview)
 
+#### Preguntas AZ-104 del día 16
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Mantenimiento planificado**
+
+Dos VM pertenecen a un conjunto de disponibilidad. El equipo quiere identificar qué propiedad indica cuáles podrían reiniciarse juntas durante un mantenimiento planificado de la plataforma. ¿Qué debe consultar?
+
+- **A.** El dominio de error
+- **B.** El tamaño de la VM
+- **C.** El dominio de actualización
+- **D.** La región
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Identifica el conjunto de máquinas que puede recibir mantenimiento y reiniciarse al mismo tiempo.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Agrupa máquinas que pueden compartir infraestructura física, como energía o red.
+- **B.** Describe capacidad y límites de hardware, no el grupo de reinicio.
+- **D.** Una región contiene muchos grupos de mantenimiento. No determina qué instancias se actualizan juntas.
+
+Microsoft Learn · [Dominios de error y actualización](https://learn.microsoft.com/es-es/azure/virtual-machines/availability-set-overview) · [Disponibilidad de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/availability)
+
+</details>
+
+**Caso 2 · Continuidad dentro de la región**
+
+Un sitio debe seguir atendiendo solicitudes si una zona deja de estar disponible. El almacenamiento y el balanceador ya toleran ese fallo. Se mantienen dos VM activas y la región admite varias zonas. ¿Cómo las distribuyes?
+
+- **A.** Dos VM en la misma zona y en subredes diferentes
+- **B.** Una VM en cada una de dos zonas distintas
+- **C.** Dos VM en un conjunto de disponibilidad sin seleccionar zonas
+- **D.** Un conjunto de escalado de dos instancias limitado a una zona
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+El fallo de una zona deja una instancia disponible en la otra para recibir tráfico.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Las subredes separan tráfico y no aíslan el fallo físico de esa zona.
+- **C.** Se separan dominios de error y actualización sin garantizar la distribución zonal exigida.
+- **D.** Aumenta el número de instancias dentro del mismo límite de fallo.
+
+Microsoft Learn · [Disponibilidad de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/availability) · [Conjuntos de escalado](https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/overview)
+
+</details>
+
 ## Día 17
 
 ### Plantillas ARM y Bicep
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-17)
 
 **Flujo de implementación**
 
@@ -179,9 +299,67 @@ Parte de una implementación existente y añade la exportación de la plantilla.
 
 Microsoft Learn · [Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/overview) · [Estructura](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/file) · [Descompilación](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/decompile) · [Exportación](https://learn.microsoft.com/es-es/azure/azure-resource-manager/templates/export-template-portal) · [Vista previa con what-if](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/deploy-what-if)
 
+#### Preguntas AZ-104 del día 17
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Revisión antes del despliegue**
+
+Tu archivo main.bicep modifica una red existente en rg-app. El responsable quiere ver qué recursos se crearían o modificarían en ese grupo sin aplicar el cambio. ¿Qué operación ejecutas?
+
+- **A.** az bicep build
+- **B.** az bicep decompile
+- **C.** az deployment group create
+- **D.** az deployment group what-if
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+Compara el estado previsto con el ámbito de destino y muestra los cambios esperados sin aplicarlos.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Compila Bicep a JSON sin compararlo con el estado del grupo.
+- **B.** Convierte una plantilla JSON de ARM a Bicep. La entrada ya es Bicep.
+- **C.** Ejecuta una implementación real que puede modificar recursos.
+
+Microsoft Learn · [Vista previa con what-if](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/deploy-what-if) · [Estructura de Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/file) · [Comandos de Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/bicep-cli)
+
+</details>
+
+**Caso 2 · Migración de plantillas**
+
+El equipo solo conserva el historial de una implementación correcta. Quiere recuperar la plantilla que se usó y mantenerla como código Bicep editable. ¿Qué secuencia sigues?
+
+- **A.** Exportar la plantilla de la implementación, descompilar el JSON y revisar Bicep
+- **B.** Exportar el estado actual del grupo y asumir que coincide con la implementación original
+- **C.** Ejecutar build sobre el JSON recuperado
+- **D.** Usar what-if para generar un archivo Bicep a partir del historial
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+El historial ofrece la plantilla de esa ejecución. La descompilación produce una base que puede requerir ajustes.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** El grupo puede haber cambiado después de la ejecución o contener recursos de otras implementaciones.
+- **C.** build toma Bicep como entrada y produce JSON. Aquí se requiere la conversión inversa.
+- **D.** La vista previa calcula cambios de una plantilla proporcionada y no reconstruye su código.
+
+Microsoft Learn · [Descompilar a Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/decompile) · [Exportación de plantillas](https://learn.microsoft.com/es-es/azure/azure-resource-manager/templates/export-template-portal) · [Comandos de Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/bicep-cli)
+
+</details>
+
 ## Día 18
 
 ### Plan de App Service y escalado
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-18)
 
 **Mapa comparativo**
 
@@ -236,9 +414,67 @@ Escoge una aplicación y añade su dominio DNS personalizado y su certificado TL
 
 Microsoft Learn · [Dominio personalizado](https://learn.microsoft.com/es-es/azure/app-service/app-service-web-tutorial-custom-domain) · [Planes](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans) · [Escalado](https://learn.microsoft.com/es-es/azure/app-service/manage-scale-up) · [TLS](https://learn.microsoft.com/es-es/azure/app-service/overview-tls) · [Redes](https://learn.microsoft.com/es-es/azure/app-service/networking-features) · [Copias de seguridad](https://learn.microsoft.com/es-es/azure/app-service/manage-backup) · [Integración de salida](https://learn.microsoft.com/es-es/azure/app-service/overview-vnet-integration) · [Acceso privado de entrada](https://learn.microsoft.com/es-es/azure/app-service/overview-private-endpoint)
 
+#### Preguntas AZ-104 del día 18
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Salida de una aplicación web**
+
+Una aplicación de App Service debe conservar su entrada pública y conectarse a una base de datos que solo tiene IP privada en una VNet. El plan admite las funciones necesarias. ¿Qué configuras en la aplicación para proporcionar la ruta de salida?
+
+- **A.** Un punto de conexión privado de la aplicación web
+- **B.** Integración de App Service con la VNet
+- **C.** Una restricción de entrada que permita la subred de datos
+- **D.** Una ranura de implementación en el mismo plan
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Permite alcanzar recursos de la red desde la aplicación. También habrá que comprobar DNS y permisos de la base.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Permite que clientes privados entren en la aplicación. La salida de la aplicación usa otra función.
+- **C.** Controla quién puede iniciar una conexión hacia la aplicación.
+- **D.** Crea otro entorno de publicación sin establecer por sí sola la ruta de salida.
+
+Microsoft Learn · [Integración con VNet](https://learn.microsoft.com/es-es/azure/app-service/overview-vnet-integration) · [Puntos privados de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-private-endpoint) · [Red de App Service](https://learn.microsoft.com/es-es/azure/app-service/networking-features)
+
+</details>
+
+**Caso 2 · Memoria por proceso**
+
+Dos aplicaciones comparten un plan dedicado. Un proceso indivisible de una de ellas necesita más RAM de la disponible en cada instancia actual. Se acepta cambiar la capacidad del plan para ambas. ¿Qué acción aborda el límite?
+
+- **A.** Duplicar el número de instancias del mismo tamaño
+- **B.** Crear otra ranura en el plan
+- **C.** Escalar verticalmente a un tamaño con más memoria
+- **D.** Repartir el tráfico entre tres instancias del tamaño actual
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Aumenta la RAM por instancia para las aplicaciones que comparten el plan.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Aumenta la capacidad agregada, pero cada proceso conserva el límite de memoria de su instancia.
+- **B.** La ranura también consume capacidad del mismo plan.
+- **D.** Puede distribuir solicitudes independientes, pero no suma la memoria de tres equipos para un proceso indivisible.
+
+Microsoft Learn · [Planes de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans) · [Escalado de App Service](https://learn.microsoft.com/es-es/azure/app-service/manage-scale-up)
+
+</details>
+
 ## Día 19
 
 ### Ranuras de implementación
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-19)
 
 **Antes y después**
 
@@ -291,9 +527,67 @@ Añade una configuración que deba quedarse en ensayo. Dibuja el intercambio inv
 
 Microsoft Learn · [Ranuras e intercambio](https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots) · [Compatibilidad del plan](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans)
 
+#### Preguntas AZ-104 del día 19
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Cadenas de conexión durante un intercambio**
+
+Las ranuras ensayo y producción usan bases diferentes. Tras intercambiar el código, la versión nueva debe usar la base de producción y la versión anterior debe usar la de ensayo. ¿Cómo configuras las cadenas antes del intercambio?
+
+- **A.** Usar la misma cadena de producción en ambas ranuras
+- **B.** Mantener dos cadenas ordinarias que viajen con el contenido
+- **C.** Fijar solo una variable con el número de versión
+- **D.** Configurar el valor de cada entorno y marcar la cadena como ajuste de ranura
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+Los valores permanecen vinculados a sus entornos aunque el contenido intercambie posiciones.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Daría acceso al entorno real también desde ensayo.
+- **B.** Al intercambiarlas, la versión de ensayo llevaría su conexión al entorno de producción.
+- **C.** La marca de otra variable no determina cómo se intercambian las cadenas de conexión.
+
+Microsoft Learn · [Intercambio de ranuras](https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots)
+
+</details>
+
+**Caso 2 · Reversión de la versión publicada**
+
+Tras un intercambio manual, producción sirve v3 y ensayo conserva v2. La v3 tiene un error. No se modificaron datos externos ni se ha vuelto a desplegar código en ensayo. ¿Cómo vuelves a v2 sin recompilar ni cambiar DNS?
+
+- **A.** Reiniciar producción
+- **B.** Intercambiar otra vez ensayo y producción
+- **C.** Eliminar la ranura de ensayo
+- **D.** Aumentar el número de instancias
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+La v2 sigue disponible en ensayo. Un intercambio inverso vuelve a publicarla bajo la URL de producción.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Vuelve a iniciar el contenido actual, que sigue siendo v3.
+- **C.** Eliminaría precisamente el contenido que se quiere recuperar.
+- **D.** Crea más capacidad para ejecutar la versión actual y no cambia su código.
+
+Microsoft Learn · [Intercambio de ranuras](https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots) · [Planes de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans)
+
+</details>
+
 ## Día 20
 
 ### Registro y ejecución de contenedores
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-20)
 
 **Mapa de funciones**
 
@@ -346,3 +640,59 @@ flowchart TD
 Cambia el caso por una tarea aislada de corta duración. Señala dónde decidirías CPU y memoria por contenedor y dónde indicarías el número de réplicas para una aplicación que escala.
 
 Microsoft Learn · [ACR](https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro) · [ACI](https://learn.microsoft.com/es-es/azure/container-instances/container-instances-overview) · [Comparación de servicios](https://learn.microsoft.com/es-es/azure/container-apps/compare-options) · [Escalado de réplicas](https://learn.microsoft.com/es-es/azure/container-apps/scale-app) · [Revisiones de Container Apps](https://learn.microsoft.com/es-es/azure/container-apps/revisions)
+
+#### Preguntas AZ-104 del día 20
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Procesamiento puntual de un archivo**
+
+Una imagen privada ya está en Azure Container Registry. Debes ejecutar un único grupo de contenedores con CPU y memoria definidas, sin clúster, sin plan web y sin servicio permanente. ¿Qué recurso creas para ejecutar el trabajo?
+
+- **A.** Otro repositorio en Azure Container Registry
+- **B.** Un plan de App Service sin aplicación
+- **C.** Un grupo en Azure Container Instances
+- **D.** Una nueva etiqueta para la imagen en el registro
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Ejecuta directamente los contenedores con recursos asignados. Debes permitir que extraiga la imagen privada.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Sirve para conservar imágenes. El trabajo necesita un entorno de ejecución.
+- **B.** Aporta capacidad para aplicaciones web y por sí solo no inicia el grupo de contenedores.
+- **D.** Identifica una versión sin iniciar el proceso que consume el archivo.
+
+Microsoft Learn · [Azure Container Registry](https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro) · [Azure Container Instances](https://learn.microsoft.com/es-es/azure/container-instances/container-instances-overview) · [Servicios de contenedores](https://learn.microsoft.com/es-es/azure/container-apps/compare-options)
+
+</details>
+
+**Caso 2 · Cola de trabajo intermitente**
+
+Una aplicación de Container Apps consume una cola. Debe llegar a cero réplicas cuando no haya trabajo y volver a ejecutarse al llegar mensajes, incluso sin tráfico HTTP. ¿Qué configuras?
+
+- **A.** Mínimo de cero réplicas y una regla basada en la cola con autenticación válida
+- **B.** Mínimo de una réplica y una regla basada en la cola
+- **C.** Mínimo de cero y solo una regla de solicitudes HTTP
+- **D.** Una tarea que reconstruya la imagen en ACR al cambiar el código
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+El escalador puede observar los mensajes pendientes y activar réplicas aunque no haya ninguna ejecutándose.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** Detectaría el trabajo, pero mantendría al menos una réplica activa.
+- **C.** Los mensajes de la cola no son solicitudes HTTP de entrada para esa aplicación.
+- **D.** La construcción de imágenes responde a cambios de código y no al número de mensajes pendientes.
+
+Microsoft Learn · [Escalado de Container Apps](https://learn.microsoft.com/es-es/azure/container-apps/scale-app) · [Revisiones de Container Apps](https://learn.microsoft.com/es-es/azure/container-apps/revisions) · [Servicios de contenedores](https://learn.microsoft.com/es-es/azure/container-apps/compare-options) · [Azure Container Registry](https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro)
+
+</details>

@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1084" viewBox="0 0 1320 1084" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 04 · Acceso a Storage</title>
 <desc id="resumen">Red — ¿Desde dónde llega la solicitud? · Reglas del firewall. Autorización — Rol de acceso a datos · Clave de cuenta o SAS. Firma SAS — Recursos y permisos · Inicio y vencimiento. Azure Files — Permisos del recurso compartido · Permisos del archivo. Método · Cómo se autoriza · Cuándo distinguirlo. Entra ID y RBAC · Identidad con un rol de datos · Acceso habitual con permisos por ámbito. SAS de delegación · Clave de delegación con Entra ID · Acceso temporal sin dar la clave de cuenta. SAS de servicio · Clave de cuenta para un servicio · Admite directiva de acceso almacenada. SAS de cuenta · Firma con clave de cuenta · Puede abarcar varios servicios. Si necesitas cambiar la vigencia de varias SAS mediante una directiva almacenada, elige SAS de servicio y vincúlalas a esa directiva.</desc>
-<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1084" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -82,6 +95,99 @@
 <text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Si necesitas cambiar la vigencia de varias SAS mediante una directiva</text>
 <text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">almacenada, elige SAS de servicio y vincúlalas a esa directiva.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 04 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Enlaces para proveedores</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Cuatro proveedores recibirán enlaces SAS para leer blobs del mismo contenedor. El</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">administrador debe poder acortar la vigencia de los cuatro desde una sola directiva</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">almacenada, sin rotar claves. ¿Qué debe emitir el administrador?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Cuatro SAS de cuenta</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Cuatro SAS de servicio vinculadas a la misma directiva</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Cuatro SAS de delegación de usuario</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Cuatro SAS de servicio independientes</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Los enlaces comparten las restricciones de la directiva. Modificar su vencimiento afecta a las</text>
+<text x="117" y="588" font-size="21" fill="#006455">SAS asociadas.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Las SAS de cuenta no se pueden vincular a una directiva de acceso almacenada.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Su firma se basa en una clave de delegación y no admiten esa directiva almacenada.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Los límites quedan en cada token y falta la referencia común solicitada.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-sas-overview" target="_blank" rel="noopener"><title>Tipos de SAS</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 04 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Cambio de red de una aplicación</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una aplicación accede al punto público de Blob con una SAS válida. Funciona desde la</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">oficina, pero falla desde otra sede con IP pública de salida fija. La cuenta admite</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">redes seleccionadas y solo la oficina está autorizada. ¿Qué cambio mínimo permite el</text>
+<text x="52" y="237" font-size="25" fill="#162e4b">acceso desde la sede?</text>
+<rect x="44" y="263" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="294" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="294" font-size="23" fill="#19395e">Ampliar la vigencia de la SAS</text>
+<rect x="44" y="318" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="349" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="349" font-size="23" fill="#19395e">Agregar permiso de escritura a la SAS</text>
+<rect x="44" y="373" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="404" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="404" font-size="23" fill="#19395e">Habilitar todas las redes públicas</text>
+<rect x="44" y="428" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="459" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="459" font-size="23" fill="#19395e">Autorizar la IP pública de salida de la nueva sede</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="492" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="527" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-2"><rect x="1016" y="492" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="563" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="594" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="592" font-size="21" fill="#006455">Añade el origen que falta en el firewall sin ampliar los permisos de la SAS.</text>
+<rect x="44" y="616" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="647" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="645" font-size="21" fill="#19395e">El token funciona desde la oficina y sigue vigente. El plazo no explica la diferencia.</text>
+<rect x="44" y="669" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="700" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="698" font-size="21" fill="#19395e">La solicitud es de lectura. Dar más permisos no autoriza el origen de red.</text>
+<rect x="44" y="722" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="753" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="751" font-size="21" fill="#19395e">Abriría el punto a más orígenes de los necesarios.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-network-security" target="_blank" rel="noopener"><title>Reglas de red de Storage</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-sas-overview" target="_blank" rel="noopener"><title>Tipos de SAS</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1041" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1006" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1084" viewBox="0 0 1320 1084" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 12 · DNS y acceso</title>
 <desc id="resumen">Service Endpoint — Dirección pública del servicio · Tráfico por la red de Azure. Private Endpoint — IP privada en la subred · Private Link hacia Blob. DNS privado — Zona vinculada a la VNet · Registro que apunta a la IP. Comprobación — Consultar desde la red cliente · Verificar la dirección obtenida. Propiedad · Service Endpoint · Private Endpoint. Destino · IP pública del servicio · IP privada de la VNet. Control · Subred y regla de red del servicio · Conexión aprobada al subrecurso. DNS · Conserva la resolución pública · Debe devolver la IP privada al cliente. Ejemplo · Permitir una subred en Storage · Acceder a Blob por Private Link. Crear un punto privado deja intacto el acceso público de Storage. Si el caso exige acceso exclusivamente privado, restringe también el punto público.</desc>
-<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1084" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -87,6 +100,102 @@
 <text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Crear un punto privado deja intacto el acceso público de Storage. Si el caso</text>
 <text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">exige acceso exclusivamente privado, restringe también el punto público.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 12 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Resolución desde una segunda red</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una cuenta de Blob tiene un punto privado aprobado y acceso público deshabilitado. Desde</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">VNet-A el nombre devuelve la IP privada. Desde VNet-B devuelve la pública, aunque la IP</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">privada es alcanzable. Ambas redes usan DNS de Azure y la zona privada solo está</text>
+<text x="52" y="237" font-size="25" fill="#162e4b">vinculada a A. ¿Qué cambio mínimo haces?</text>
+<rect x="44" y="263" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="294" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="294" font-size="23" fill="#19395e">Crear otra asignación de Storage Blob Data Reader</text>
+<rect x="44" y="318" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="349" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="349" font-size="23" fill="#19395e">Vincular también VNet-B a la zona DNS privada existente</text>
+<rect x="44" y="373" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="404" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="404" font-size="23" fill="#19395e">Crear otra ruta hacia la IP privada</text>
+<rect x="44" y="428" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="459" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="459" font-size="23" fill="#19395e">Habilitar el acceso público para B</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="492" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="527" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="492" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="563" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="594" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="592" font-size="21" fill="#006455">Permite que los clientes de B consulten el registro privado que ya funciona en A.</text>
+<rect x="44" y="616" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="647" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="645" font-size="21" fill="#19395e">Un permiso de lectura no cambia la dirección que devuelve DNS.</text>
+<rect x="44" y="669" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="700" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="698" font-size="21" fill="#19395e">La ruta ya funciona y no influye en el valor resuelto para el nombre.</text>
+<rect x="44" y="722" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="753" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="751" font-size="21" fill="#19395e">Evitaría la restricción solicitada y mantendría la resolución pública.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints" target="_blank" rel="noopener"><title>Private Link para Storage</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/dns/private-dns-overview" target="_blank" rel="noopener"><title>DNS privado</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview" target="_blank" rel="noopener"><title>Puntos privados</title><text x="531" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 12 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Acceso desde una subred autorizada</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Debes permitir el acceso a Storage por su punto público solo desde una subred concreta.</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">Quieres identificar la subred en la regla de red y evitar asignar una IP privada</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">adicional al servicio. ¿Qué eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Un punto privado para Blob</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Una zona DNS privada sin cambios en Storage</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Una SAS de lectura para todos los clientes</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Un punto de servicio de Storage y una regla de red para esa subred</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La cuenta puede aceptar la identidad de la subred por el punto público al limitar el acceso a</text>
+<text x="117" y="588" font-size="21" fill="#006455">redes seleccionadas.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Asigna una IP privada en la red y cambia el camino de acceso.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Cambia la resolución de nombres, pero no autoriza una subred en la cuenta.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Restringe las operaciones delegadas, pero no configura el origen de red permitido.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-service-endpoints-overview" target="_blank" rel="noopener"><title>Puntos de servicio</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview" target="_blank" rel="noopener"><title>Puntos privados</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints" target="_blank" rel="noopener"><title>Private Link para Storage</title><text x="531" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1041" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1006" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

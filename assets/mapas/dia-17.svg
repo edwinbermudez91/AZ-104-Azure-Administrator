@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 17 · ARM y Bicep</title>
 <desc id="resumen">Definición — Parámetros de entrada · Recursos y dependencias. Compilación — Partir de un archivo Bicep · Obtener una plantilla ARM JSON. Implementación — ARM procesa la plantilla · Crea o actualiza los recursos. Descompilación — Pasar de JSON a Bicep · Revisar la conversión. Operación · Entrada · Resultado. build · Archivo Bicep · Genera una plantilla ARM en JSON. decompile · Plantilla ARM en JSON · Genera Bicep que debes revisar. what-if · Plantilla, parámetros y ámbito · Anticipa cambios sin aplicarlos. create · Plantilla, parámetros y ámbito · Ejecuta la implementación. Si te piden anticipar qué recursos cambiarán, usa what-if en el ámbito de destino. Compilar solo transforma el archivo.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -83,6 +96,102 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si te piden anticipar qué recursos cambiarán, usa what-if en</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">el ámbito de destino. Compilar solo transforma el archivo.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 17 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Revisión antes del despliegue</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Tu archivo main.bicep modifica una red existente en rg-app. El responsable quiere ver</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">qué recursos se crearían o modificarían en ese grupo sin aplicar el cambio. ¿Qué</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">operación ejecutas?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">az bicep build</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">az bicep decompile</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">az deployment group create</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">az deployment group what-if</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Compara el estado previsto con el ámbito de destino y muestra los cambios esperados sin</text>
+<text x="117" y="588" font-size="21" fill="#006455">aplicarlos.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Compila Bicep a JSON sin compararlo con el estado del grupo.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Convierte una plantilla JSON de ARM a Bicep. La entrada ya es Bicep.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Ejecuta una implementación real que puede modificar recursos.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/deploy-what-if" target="_blank" rel="noopener"><title>Vista previa con what-if</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/file" target="_blank" rel="noopener"><title>Estructura de Bicep</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/bicep-cli" target="_blank" rel="noopener"><title>Comandos de Bicep</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 17 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Migración de plantillas</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">El equipo solo conserva el historial de una implementación correcta. Quiere recuperar la</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">plantilla que se usó y mantenerla como código Bicep editable. ¿Qué secuencia sigues?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">Exportar la plantilla de la implementación, descompilar el JSON y revisar Bicep</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">Exportar el estado actual del grupo y asumir que coincide con la implementación original</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">Ejecutar build sobre el JSON recuperado</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Usar what-if para generar un archivo Bicep a partir del historial</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="530" font-size="21" fill="#006455">El historial ofrece la plantilla de esa ejecución. La descompilación produce una base que puede</text>
+<text x="117" y="557" font-size="21" fill="#006455">requerir ajustes.</text>
+<rect x="44" y="581" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="612" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="610" font-size="21" fill="#19395e">El grupo puede haber cambiado después de la ejecución o contener recursos de otras</text>
+<text x="117" y="637" font-size="21" fill="#19395e">implementaciones.</text>
+<rect x="44" y="661" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="692" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="690" font-size="21" fill="#19395e">build toma Bicep como entrada y produce JSON. Aquí se requiere la conversión inversa.</text>
+<rect x="44" y="714" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="745" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="743" font-size="21" fill="#19395e">La vista previa calcula cambios de una plantilla proporcionada y no reconstruye su código.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/decompile" target="_blank" rel="noopener"><title>Descompilar a Bicep</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/templates/export-template-portal" target="_blank" rel="noopener"><title>Exportación de plantillas</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/bicep-cli" target="_blank" rel="noopener"><title>Comandos de Bicep</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

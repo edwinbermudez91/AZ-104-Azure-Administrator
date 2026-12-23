@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1038" viewBox="0 0 1320 1038" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1112" viewBox="0 0 1320 1112" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 03 · Gobernanza y costos</title>
 <desc id="resumen">Azure Policy — Evaluar la región elegida · Deny rechaza una región excluida. Bloqueos — CanNotDelete impide eliminar · ReadOnly restringe cambios. Etiquetas — Agrupar por proyecto · Identificar al responsable. Presupuestos — Definir un umbral de gasto · Avisar sin detener los recursos. Control · Efecto · Consecuencia. Audit · Registra incumplimientos · El despliegue puede continuar. Deny · Rechaza una solicitud no conforme · Evita crear recursos fuera de la regla. Modify · Ajusta propiedades compatibles · Puede copiar una etiqueta del grupo. CanNotDelete · Impide la eliminación · Admite modificaciones autorizadas. ReadOnly · Restringe cambios y borrado · También puede impedir acciones POST. Las etiquetas del grupo no se heredan automáticamente. Para corregir recursos existentes con Modify, revisa la tarea de corrección y su identidad.</desc>
-<rect width="1320" height="1038" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1112" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -90,6 +103,100 @@
 <text x="66" y="964" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="952" font-size="22" font-weight="500" fill="#0c4746">Las etiquetas del grupo no se heredan automáticamente. Para corregir recursos</text>
 <text x="270" y="977" font-size="22" font-weight="500" fill="#0c4746">existentes con Modify, revisa la tarea de corrección y su identidad.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 03 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Etiquetas en recursos existentes</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Cada grupo de recursos tiene la etiqueta CentroCosto. Cientos de recursos compatibles</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">carecen de ella. Debes copiar el valor del grupo en los recursos existentes y en las</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">nuevas altas. ¿Qué solución de Azure Policy eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Modify con identidad autorizada y una tarea de corrección</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Audit y una evaluación de cumplimiento</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Etiquetar de nuevo el grupo de recursos</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Modify y esperar únicamente la evaluación periódica</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Modify puede incorporar la etiqueta en solicitudes nuevas. La tarea corrige los recursos</text>
+<text x="117" y="588" font-size="21" fill="#006455">existentes usando los permisos de la identidad.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Identifica los recursos afectados sin escribir la etiqueta.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Los recursos no reciben automáticamente los valores del grupo.</text>
+<rect x="44" y="718" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">La evaluación detecta recursos existentes no conformes. Para actualizarlos en bloque falta la</text>
+<text x="117" y="774" font-size="21" fill="#19395e">corrección.</text>
+<text x="53" y="995" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/tag-resources" target="_blank" rel="noopener"><title>Herencia de etiquetas</title><text x="251" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-modify" target="_blank" rel="noopener"><title>Efecto Modify</title><text x="391" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/governance/policy/concepts/effect-audit" target="_blank" rel="noopener"><title>Efecto Audit</title><text x="531" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 03 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Alerta anticipada de costos</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">El presupuesto mensual es de 2 000 USD. Hoy se han consumido 1 300 USD y la previsión de</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">cierre es de 2 200 USD. ¿Qué condición ya se cumple y detecta específicamente que se</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">prevé superar el presupuesto completo?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Costo real al 80 %</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Costo real al 100 %</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Costo previsto al 100 %</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Costo previsto al 120 %</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La previsión supera los 2 000 USD. La alerta avisa al equipo sin detener el consumo por sí sola.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">El umbral es 1 600 USD y solo se han consumido 1 300.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">El gasto acumulado aún no alcanza los 2 000 USD.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Se necesitaría una previsión de 2 400 USD, superior a la actual.</text>
+<text x="53" y="995" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/tutorial-acm-create-budgets" target="_blank" rel="noopener"><title>Presupuestos</title><text x="251" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1069" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1034" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1069" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1034" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1069" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1034" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1069" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

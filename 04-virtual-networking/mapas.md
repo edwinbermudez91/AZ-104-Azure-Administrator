@@ -4,11 +4,15 @@
 
 **¿A qué IP va la solicitud, por dónde pasa y qué regla la deja entrar?**
 
-Intenta resolver el caso con un dibujo antes de abrir el modelo. Después, corrige una relación y prueba la variante.
+Cada día incluye un caso guiado y dos preguntas originales de práctica. Intenta responder antes de abrir las soluciones. También puedes practicar con las [preguntas de síntesis del módulo](README.md#preguntas-az-104-del-módulo-04).
+
+**Ir a las preguntas** · [Día 8](#preguntas-az-104-del-día-8) · [Día 9](#preguntas-az-104-del-día-9) · [Día 10](#preguntas-az-104-del-día-10) · [Día 11](#preguntas-az-104-del-día-11) · [Día 12](#preguntas-az-104-del-día-12) · [Día 13](#preguntas-az-104-del-día-13) · [Día 14](#preguntas-az-104-del-día-14)
 
 ## Día 8
 
 ### Red virtual, subredes e IP
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-8)
 
 **Mapa de ubicación**
 
@@ -63,9 +67,67 @@ Añade un punto de entrada público para clientes de Internet sin asignar una IP
 
 Microsoft Learn · [Redes virtuales](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-overview) · [IP públicas](https://learn.microsoft.com/es-es/azure/virtual-network/ip-services/public-ip-addresses) · [Rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview) · [Direcciones reservadas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-faq)
 
+#### Preguntas AZ-104 del día 8
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Capacidad para una ampliación**
+
+Una subred IPv4 nueva debe alojar ahora 25 interfaces y otras cuatro el próximo mes, con una IP privada por interfaz. No habrá otros consumidores. ¿Cuál es la subred más pequeña que permite ese crecimiento?
+
+- **A.** /28
+- **B.** /27
+- **C.** /25
+- **D.** /26
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+De 64 direcciones quedan 59 utilizables. Es el bloque más pequeño de los propuestos que admite 29 interfaces.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Sus 16 direcciones dejan 11 utilizables al descontar las cinco reservadas.
+- **B.** Tiene 27 direcciones utilizables. Admite las 25 actuales, pero faltarán dos al crecer.
+- **C.** Ofrece 123 direcciones utilizables. Cumple la capacidad, aunque consume más espacio que el necesario.
+
+Microsoft Learn · [Direcciones reservadas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-faq) · [Subredes](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-subnet)
+
+</details>
+
+**Caso 2 · Dirección privada estática**
+
+Creas la subred 10.8.2.64/27. Quieres asignar a una interfaz la primera IP privada que Azure permite usar en ese bloque vacío. ¿Cuál seleccionas?
+
+- **A.** 10.8.2.65
+- **B.** 10.8.2.68
+- **C.** 10.8.2.67
+- **D.** 10.8.2.95
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Las cuatro primeras direcciones son .64, .65, .66 y .67. La primera asignable es .68.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Es la segunda dirección del bloque y está reservada para la puerta de enlace.
+- **C.** Es la cuarta dirección del bloque, todavía reservada.
+- **D.** Es la última dirección del bloque y Azure también la reserva.
+
+Microsoft Learn · [Direcciones reservadas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-faq) · [Subredes](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-subnet)
+
+</details>
+
 ## Día 9
 
 ### Reglas efectivas de NSG y ASG
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-9)
 
 **Recorrido de entrada**
 
@@ -121,9 +183,67 @@ Invierte el recorrido para una conexión saliente nueva. Usa un grupo de segurid
 
 Microsoft Learn · [Orden de evaluación](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-group-how-it-works) · [Prioridades y ASG](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-groups-overview)
 
+#### Preguntas AZ-104 del día 9
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · La regla que decide el flujo**
+
+Para una conexión TCP nueva al puerto 443, el NSG de subred tiene dos reglas coincidentes. La prioridad 110 permite y la 250 deniega. El NSG de la interfaz tiene una única regla coincidente que permite con prioridad 400. ¿Qué resultado dan estos NSG?
+
+- **A.** Permiten la conexión
+- **B.** Deniegan porque una regla de denegación siempre prevalece
+- **C.** Deniegan porque 250 se evalúa antes que 400
+- **D.** Deniegan porque gana la última regla de la subred
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+En la subred se aplica primero la 110 y termina la evaluación. La interfaz también permite.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** La decisión depende de la primera coincidencia por prioridad dentro de cada NSG.
+- **C.** Esos valores pertenecen a NSG distintos y no se ordenan en una lista conjunta.
+- **D.** La evaluación de la subred termina al encontrar la primera coincidencia.
+
+Microsoft Learn · [Prioridades y estado de los NSG](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-groups-overview) · [Orden de evaluación de los NSG](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-group-how-it-works)
+
+</details>
+
+**Caso 2 · Sesión que sigue abierta**
+
+Retiras la única regla que permitía conexiones SSH entrantes desde una oficina. La denegación predeterminada se aplica a las conexiones nuevas. Una sesión establecida sigue respondiendo. ¿Cómo validas el cambio sin alterar las reglas?
+
+- **A.** Esperar a que el NSG cierre inmediatamente la sesión
+- **B.** Eliminar la regla predeterminada de salida
+- **C.** Abrir una sesión SSH nueva desde la misma oficina
+- **D.** Cambiar simultáneamente el puerto y la dirección de origen
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Los NSG mantienen el estado. Una conexión nueva permite comprobar la política actual.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Un cambio de regla no obliga a cortar los flujos ya establecidos.
+- **B.** La prueba es de entrada y las reglas predeterminadas no se eliminan de esa forma.
+- **D.** Alteraría dos condiciones y ya no estarías validando el mismo acceso.
+
+Microsoft Learn · [Prioridades y estado de los NSG](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-groups-overview) · [Orden de evaluación de los NSG](https://learn.microsoft.com/es-es/azure/virtual-network/network-security-group-how-it-works)
+
+</details>
+
 ## Día 10
 
 ### Emparejamiento de redes
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-10)
 
 **Mapa de conexiones**
 
@@ -177,9 +297,67 @@ Borra el enlace B–C. Señala qué par conserva conectividad directa por empare
 
 Microsoft Learn · [Emparejamiento](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview) · [Requisitos y restricciones](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-peering)
 
+#### Preguntas AZ-104 del día 10
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Redes con direcciones repetidas**
+
+Las redes A y B tienen espacios 10.0.0.0/16 y 10.0.8.0/24. Se exige un emparejamiento directo de las redes completas. ¿Qué debes resolver antes?
+
+- **A.** Crear una zona DNS privada compartida
+- **B.** Permitir el tráfico de ambas redes en los NSG
+- **C.** Habilitar tráfico reenviado en ambos lados
+- **D.** Cambiar los rangos para que no se solapen
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+El bloque de B está dentro del de A. El emparejamiento completo exige espacios compatibles sin solapamiento.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Resolver nombres no elimina el conflicto entre las direcciones.
+- **B.** Las reglas de seguridad no cambian los espacios de direcciones.
+- **C.** Esa opción se ocupa del tráfico que llega mediante otro dispositivo.
+
+Microsoft Learn · [Configuración de peering](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-peering) · [Emparejamiento de redes](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview)
+
+</details>
+
+**Caso 2 · Inspección en la red central**
+
+Las redes Norte y Sur están emparejadas con Central. Todo flujo entre ellas debe pasar por un dispositivo virtual de inspección de Central que ya tiene reenvío IP. ¿Qué diseño cumple la condición en ambos sentidos?
+
+- **A.** Emparejar directamente Norte y Sur sin rutas personalizadas
+- **B.** Crear rutas de ida y vuelta por el dispositivo y permitir tráfico reenviado en los enlaces pertinentes
+- **C.** Permitir tráfico reenviado únicamente
+- **D.** Añadir solo una ruta en Norte hacia Sur
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Las rutas dirigen ambos sentidos al dispositivo y los emparejamientos admiten el tráfico que reenvía.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** El camino directo permite evitar el dispositivo de inspección.
+- **C.** Esa opción no crea las rutas entre las redes periféricas.
+- **D.** Falta dirigir el tráfico de retorno por el dispositivo de inspección.
+
+Microsoft Learn · [Configuración de peering](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-peering) · [Selección de rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview) · [Emparejamiento de redes](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview)
+
+</details>
+
 ## Día 11
 
 ### Rutas definidas por el usuario
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-11)
 
 **Selección de ruta**
 
@@ -233,9 +411,67 @@ Sustituye el destino por 10.3.1.8. Tacha la ruta que ya no coincide y señala a 
 
 Microsoft Learn · [Selección de rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview) · [Network Watcher](https://learn.microsoft.com/es-es/azure/network-watcher/network-watcher-overview)
 
+#### Preguntas AZ-104 del día 11
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Ruta de una sucursal**
+
+Una interfaz tiene tres rutas de usuario activas. 0.0.0.0/0 apunta al dispositivo A, 172.20.0.0/16 al B y 172.20.32.0/20 al C. ¿Qué salto se selecciona para 172.20.45.8?
+
+- **A.** Dispositivo A
+- **B.** Dispositivo B
+- **C.** Dispositivo C
+- **D.** Ningún salto porque el tercer octeto debe ser 32
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+El /20 incluye los terceros octetos del 32 al 47. El 45 está en ese rango y gana el prefijo más largo.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** La ruta predeterminada coincide, pero su prefijo es el menos específico.
+- **B.** El prefijo /16 abarca el destino, aunque existe una coincidencia más larga.
+- **D.** Un /20 cubre varios valores en el tercer octeto. El 32 indica el comienzo del bloque.
+
+Microsoft Learn · [Selección de rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview)
+
+</details>
+
+**Caso 2 · Empate de prefijos**
+
+Para una red local 172.30.0.0/16 se aprende una ruta por BGP y se configura una UDR con el mismo prefijo hacia un firewall. No hay rutas más específicas ni rutas especiales de Azure. ¿Qué sucede con el tráfico a 172.30.5.9?
+
+- **A.** Se usa la UDR hacia el firewall
+- **B.** Se usa BGP por ser una ruta dinámica
+- **C.** Se reparte el tráfico entre las dos rutas
+- **D.** Se descartan los paquetes por duplicidad
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+Al empatar la longitud de estos prefijos ordinarios, se prefiere la ruta definida por el usuario.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** BGP queda detrás de una UDR con el mismo prefijo en este escenario.
+- **C.** Los orígenes tienen distinta preferencia, por lo que el empate se resuelve antes.
+- **D.** Azure puede elegir entre esos orígenes sin descartar el tráfico por compartir prefijo.
+
+Microsoft Learn · [Selección de rutas](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview)
+
+</details>
+
 ## Día 12
 
 ### DNS privado y acceso a servicios
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-12)
 
 **Comparación de caminos**
 
@@ -291,9 +527,67 @@ Dibuja una zona DNS privada y su vínculo a la VNet. Señala qué respuesta espe
 
 Microsoft Learn · [Puntos de servicio](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-service-endpoints-overview) · [Puntos privados](https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview) · [DNS privado](https://learn.microsoft.com/es-es/azure/dns/private-dns-overview) · [Azure DNS](https://learn.microsoft.com/es-es/azure/dns/dns-overview) · [Acceso privado a Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints)
 
+#### Preguntas AZ-104 del día 12
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Resolución desde una segunda red**
+
+Una cuenta de Blob tiene un punto privado aprobado y acceso público deshabilitado. Desde VNet-A el nombre devuelve la IP privada. Desde VNet-B devuelve la pública, aunque la IP privada es alcanzable. Ambas redes usan DNS de Azure y la zona privada solo está vinculada a A. ¿Qué cambio mínimo haces?
+
+- **A.** Crear otra asignación de Storage Blob Data Reader
+- **B.** Vincular también VNet-B a la zona DNS privada existente
+- **C.** Crear otra ruta hacia la IP privada
+- **D.** Habilitar el acceso público para B
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Permite que los clientes de B consulten el registro privado que ya funciona en A.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Un permiso de lectura no cambia la dirección que devuelve DNS.
+- **C.** La ruta ya funciona y no influye en el valor resuelto para el nombre.
+- **D.** Evitaría la restricción solicitada y mantendría la resolución pública.
+
+Microsoft Learn · [Private Link para Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints) · [DNS privado](https://learn.microsoft.com/es-es/azure/dns/private-dns-overview) · [Puntos privados](https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview)
+
+</details>
+
+**Caso 2 · Acceso desde una subred autorizada**
+
+Debes permitir el acceso a Storage por su punto público solo desde una subred concreta. Quieres identificar la subred en la regla de red y evitar asignar una IP privada adicional al servicio. ¿Qué eliges?
+
+- **A.** Un punto privado para Blob
+- **B.** Una zona DNS privada sin cambios en Storage
+- **C.** Una SAS de lectura para todos los clientes
+- **D.** Un punto de servicio de Storage y una regla de red para esa subred
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+La cuenta puede aceptar la identidad de la subred por el punto público al limitar el acceso a redes seleccionadas.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Asigna una IP privada en la red y cambia el camino de acceso.
+- **B.** Cambia la resolución de nombres, pero no autoriza una subred en la cuenta.
+- **C.** Restringe las operaciones delegadas, pero no configura el origen de red permitido.
+
+Microsoft Learn · [Puntos de servicio](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-service-endpoints-overview) · [Puntos privados](https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview) · [Private Link para Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-private-endpoints)
+
+</details>
+
 ## Día 13
 
 ### Balanceo de carga
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-13)
 
 **Flujo con sondeo**
 
@@ -348,9 +642,67 @@ Cambia la IP frontal pública por una privada para dibujar un balanceador intern
 
 Microsoft Learn · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview) · [Sondeos de estado](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-custom-probe-overview) · [Opciones de equilibrio de carga](https://learn.microsoft.com/es-es/azure/architecture/guide/technology-choices/load-balancing-overview)
 
+#### Preguntas AZ-104 del día 13
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Una instancia sale del reparto**
+
+Un Load Balancer Standard distribuye tráfico entre dos VM. El sondeo HTTP a /salud devuelve 200 en la primera y 500 repetidamente en la segunda. Se ha superado el umbral de fallo. ¿A dónde van las conexiones nuevas de esa regla?
+
+- **A.** Solo a la primera VM
+- **B.** A ambas porque las dos aceptan TCP
+- **C.** Solo a la segunda para volver a probarla
+- **D.** A ninguna mientras alguna esté en mal estado
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · A**
+
+La segunda queda fuera del reparto de conexiones nuevas hasta recuperar el estado correcto.
+
+**Por qué se descartan las demás opciones**
+
+- **B.** El sondeo configurado verifica la respuesta HTTP. Aceptar TCP es insuficiente.
+- **C.** Los sondeos de recuperación son independientes de las conexiones de clientes.
+- **D.** La primera sigue disponible y puede recibir conexiones nuevas.
+
+Microsoft Learn · [Sondeos de estado](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-custom-probe-overview) · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview)
+
+</details>
+
+**Caso 2 · Servicio TCP interno**
+
+Un servicio TCP en el puerto 9000 se ejecuta en tres VM. Solo lo consumen clientes de la red privada. Necesitas una IP frontal privada estable, distribuir conexiones y excluir las VM que dejen de responder. ¿Qué configuras?
+
+- **A.** Load Balancer público con una regla TCP
+- **B.** Una regla de NAT de entrada hacia una VM
+- **C.** Load Balancer interno con una regla TCP, un grupo de servidores y un sondeo
+- **D.** Una zona DNS privada con tres registros A
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+Reúne el punto frontal privado, el reparto del tráfico y la comprobación de disponibilidad.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** El punto frontal sería público y se exige una IP privada.
+- **B.** Dirige ese puerto a un destino concreto. Falta la distribución entre instancias sanas.
+- **D.** Resuelve direcciones, pero por sí sola no comprueba la salud ni proporciona una IP frontal única.
+
+Microsoft Learn · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-overview) · [Equilibrio de carga](https://learn.microsoft.com/es-es/azure/architecture/guide/technology-choices/load-balancing-overview) · [Sondeos de estado](https://learn.microsoft.com/es-es/azure/load-balancer/load-balancer-custom-probe-overview)
+
+</details>
+
 ## Día 14
 
 ### Bastion y diagnóstico de red
+
+[Resolver las dos preguntas de examen](#preguntas-az-104-del-día-14)
 
 **Árbol de diagnóstico**
 
@@ -406,3 +758,59 @@ flowchart LR
 Recupera el dibujo del día 8. Si una aplicación falla por nombre, marca dónde comprobar DNS, ruta, NSG y puerto de destino. Identifica la primera comprobación que harías y justifícala.
 
 Microsoft Learn · [Azure Bastion](https://learn.microsoft.com/es-es/azure/bastion/bastion-overview) · [Network Watcher](https://learn.microsoft.com/es-es/azure/network-watcher/network-watcher-overview) · [Monitor de conexión](https://learn.microsoft.com/es-es/azure/network-watcher/connection-monitor-overview) · [Configuración de Bastion](https://learn.microsoft.com/es-es/azure/bastion/configuration-settings)
+
+#### Preguntas AZ-104 del día 14
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Regla que impide el acceso**
+
+Se sospecha que una regla de seguridad impide una conexión TCP desde 10.1.0.4 hasta el puerto 443 de una VM. Necesitas probar esa combinación concreta y conocer la regla que permite o deniega el flujo. ¿Qué herramienta eliges?
+
+- **A.** Next hop
+- **B.** Connection Monitor
+- **C.** Azure Bastion
+- **D.** IP flow verify
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · D**
+
+Evalúa dirección, protocolo, direcciones IP y puertos para determinar la decisión y la regla aplicable.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Identifica el siguiente salto de una ruta, no la regla de seguridad que coincide.
+- **B.** Permite seguir conectividad y latencia durante un intervalo. La petición es una evaluación puntual de reglas.
+- **C.** Proporciona acceso administrativo remoto a una VM.
+
+Microsoft Learn · [Verificación de flujo IP](https://learn.microsoft.com/es-es/azure/network-watcher/ip-flow-verify-overview) · [Siguiente salto](https://learn.microsoft.com/es-es/azure/network-watcher/next-hop-overview) · [Monitor de conexión](https://learn.microsoft.com/es-es/azure/network-watcher/connection-monitor-overview) · [Azure Bastion](https://learn.microsoft.com/es-es/azure/bastion/bastion-overview)
+
+</details>
+
+**Caso 2 · Subred para administración remota**
+
+Vas a crear un Bastion Standard nuevo en una VNet. Quieres cumplir el tamaño mínimo de su subred dedicada y reservar el menor número de direcciones posible. ¿Qué diseño eliges?
+
+- **A.** AzureBastionSubnet con /27
+- **B.** AzureBastionSubnet con /26
+- **C.** Bastion-Prod con /26
+- **D.** AzureBastionSubnet con /25
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Cumple el nombre requerido y utiliza el bloque mínimo admitido para este despliegue.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Es más pequeña que el mínimo exigido para un despliegue dedicado nuevo.
+- **C.** Tiene capacidad suficiente, pero no usa el nombre requerido para la subred.
+- **D.** Tiene capacidad suficiente, aunque reserva el doble de direcciones que una /26.
+
+Microsoft Learn · [Configuración de Bastion](https://learn.microsoft.com/es-es/azure/bastion/configuration-settings) · [Azure Bastion](https://learn.microsoft.com/es-es/azure/bastion/bastion-overview)
+
+</details>

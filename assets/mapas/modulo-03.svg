@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1038" viewBox="0 0 1320 1038" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1112" viewBox="0 0 1320 1112" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · MÓDULO 03 · Cómputo</title>
 <desc id="resumen">Máquinas virtuales — Tamaño, discos y red · Zonas y escalado con VMSS. Infraestructura — Bicep describe recursos · ARM gestiona el despliegue. App Service — El plan aporta capacidad · Las ranuras separan versiones. Contenedores — ACR guarda imágenes · ACI o Container Apps las ejecutan. Necesidad · Servicio · Qué administras. Controlar el sistema · Virtual Machines · Sistema operativo, discos y aplicaciones. Escalar varias VM · VM Scale Sets · Capacidad, distribución y escalado. Publicar una API web · App Service · Aplicación, plan y ranuras. Ejecutar una tarea · Container Instances · Grupo de contenedores y recursos. Reaccionar a eventos · Container Apps · Reglas de escalado y réplicas. Distingue almacenar la imagen de ejecutarla. Si el número de réplicas depende de mensajes en una cola, busca escalado por eventos.</desc>
-<rect width="1320" height="1038" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1112" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -88,6 +101,107 @@
 <text x="66" y="964" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="952" font-size="22" font-weight="500" fill="#0c4746">Distingue almacenar la imagen de ejecutarla. Si el número de réplicas</text>
 <text x="270" y="977" font-size="22" font-weight="500" fill="#0c4746">depende de mensajes en una cola, busca escalado por eventos.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 03 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Aplicación con control del sistema</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una aplicación requiere instalar un controlador en el sistema operativo anfitrión. Debe</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">variar automáticamente el número de servidores según la carga y distribuir las</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">instancias entre zonas compatibles. ¿Qué eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">App Service con escalado horizontal</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Un conjunto de escalado de VM con varias zonas y reglas de escalado</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Una VM de mayor tamaño en una zona</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Container Apps con escalado por eventos</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Permite personalizar el sistema operativo de las VM y administrar conjuntamente la capacidad y</text>
+<text x="117" y="588" font-size="21" fill="#006455">la distribución zonal.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Permite escalar la aplicación, pero no administrar controladores del sistema anfitrión.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Ofrece control del sistema, pero mantiene una única instancia y una única zona.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Gestiona réplicas de contenedor sin proporcionar control sobre los controladores del host.</text>
+<text x="53" y="995" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machines/availability" target="_blank" rel="noopener"><title>Disponibilidad de VM</title><text x="251" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans" target="_blank" rel="noopener"><title>Planes de App Service</title><text x="391" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-apps/compare-options" target="_blank" rel="noopener"><title>Servicios de contenedores</title><text x="531" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/overview" target="_blank" rel="noopener"><title>Conjuntos de escalado</title><text x="671" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machines/overview" target="_blank" rel="noopener"><title>Control de la VM</title><text x="811" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 5</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-autoscale-overview" target="_blank" rel="noopener"><title>Escalado automático</title><text x="951" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 6</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · MÓDULO 03 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Publicación con validación previa</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una API ya funciona en App Service Standard. Cada entrega debe probarse en otra URL del</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">mismo plan y pasar a producción conservando el nombre público actual. Quieres evitar</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">crear otro plan. ¿Qué utilizas?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Otra instancia mediante escalado horizontal</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Una versión etiquetada en Container Registry</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Una ranura de ensayo y un intercambio con producción</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Un cambio de tamaño del plan</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La ranura comparte el plan, tiene dirección propia y permite cambiar la versión publicada bajo</text>
+<text x="117" y="588" font-size="21" fill="#006455">el dominio de producción.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Añade capacidad al mismo despliegue. No crea una URL independiente para otra versión.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Almacena una imagen, pero por sí sola no ejecuta la API en una URL de prueba.</text>
+<rect x="44" y="718" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Cambia las características de las instancias, sin proporcionar un segundo entorno de</text>
+<text x="117" y="774" font-size="21" fill="#19395e">publicación.</text>
+<text x="53" y="995" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans" target="_blank" rel="noopener"><title>Planes de App Service</title><text x="251" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots" target="_blank" rel="noopener"><title>Intercambio de ranuras</title><text x="391" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro" target="_blank" rel="noopener"><title>Azure Container Registry</title><text x="531" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-machines/availability" target="_blank" rel="noopener"><title>Disponibilidad de VM</title><text x="671" y="995" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1069" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1034" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1069" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1034" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1069" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1034" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1069" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

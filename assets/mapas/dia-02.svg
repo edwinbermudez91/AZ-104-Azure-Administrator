@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 02 · Azure RBAC</title>
 <desc id="resumen">¿Quién? — Usuario o grupo · Ejemplo · Soporte. ¿Qué? — El rol define los permisos · Reader permite consultar. ¿Dónde? — Ámbito de la asignación · Grupo de recursos Web. Herencia — La VM de Web hereda el rol · Datos queda fuera del ámbito. Rol integrado · Gestión de recursos · Asignación de roles de Azure. Reader · Consulta la configuración · Sin permiso para asignar roles. Contributor · Crea, modifica y elimina recursos · Sin permiso para asignar roles. Administrador de RBAC · Administra acceso con Azure RBAC · Puede asignar roles en su ámbito. Owner · Administra recursos y acceso · Puede asignar roles en su ámbito. Un rol más limitado en un recurso no anula otro heredado. Suma las asignaciones directas y las recibidas por grupos.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -83,6 +96,100 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Un rol más limitado en un recurso no anula otro heredado.</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">Suma las asignaciones directas y las recibidas por grupos.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 02 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Acceso de auditoría</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una auditora debe consultar la configuración de todos los recursos actuales y futuros de</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">rg-pagos. No debe modificarlos ni poder ver otros grupos. No tiene asignaciones previas.</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">¿Qué asignación única satisface el mínimo privilegio?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Reader en la suscripción</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Contributor en rg-pagos</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Reader en cada recurso actual</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Reader en rg-pagos</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La lectura se hereda a los recursos actuales y futuros dentro de ese grupo.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">También podría consultar los recursos de los demás grupos.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Concede escritura y eliminación además de lectura.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">No cubre los recursos que se creen mañana y requiere varias asignaciones.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/role-based-access-control/scope-overview" target="_blank" rel="noopener"><title>Ámbitos de Azure RBAC</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles" target="_blank" rel="noopener"><title>Roles integrados</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 02 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Permisos que persisten</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Luis recibe Contributor en la suscripción mediante el grupo Operadores. También tiene</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">Reader directamente en rg-web. Esas son sus únicas asignaciones. Debe conservar la</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">lectura de rg-web y perder toda capacidad de escritura en la suscripción. Los demás</text>
+<text x="52" y="237" font-size="25" fill="#162e4b">operadores conservarán su acceso. ¿Qué haces?</text>
+<rect x="44" y="263" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="294" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="294" font-size="23" fill="#19395e">Quitar la asignación Reader de Luis</text>
+<rect x="44" y="318" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="349" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="349" font-size="23" fill="#19395e">Retirar a Luis de Operadores y mantener Reader</text>
+<rect x="44" y="373" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="404" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="404" font-size="23" fill="#19395e">Cambiar el rol de Operadores a Reader</text>
+<rect x="44" y="428" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="459" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="459" font-size="23" fill="#19395e">Asignar Reader a Luis también en la suscripción</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="492" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="527" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-2"><rect x="1016" y="492" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="563" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="594" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="592" font-size="21" fill="#006455">Elimina el origen de la escritura heredada sin cambiar los permisos de los demás.</text>
+<rect x="44" y="616" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="647" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="645" font-size="21" fill="#19395e">Deja vigente Contributor por pertenencia al grupo.</text>
+<rect x="44" y="669" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="700" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="698" font-size="21" fill="#19395e">Reduce el acceso de todo el equipo.</text>
+<rect x="44" y="722" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="753" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="751" font-size="21" fill="#19395e">Los permisos se acumulan. Otra asignación de lectura no elimina Contributor.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/role-based-access-control/overview" target="_blank" rel="noopener"><title>Asignaciones de Azure RBAC</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/role-based-access-control/built-in-roles/general" target="_blank" rel="noopener"><title>Permisos de roles integrados</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/role-based-access-control/scope-overview" target="_blank" rel="noopener"><title>Ámbitos de Azure RBAC</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

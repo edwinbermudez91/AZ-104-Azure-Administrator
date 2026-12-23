@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1084" viewBox="0 0 1320 1084" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 19 · Ranuras de App Service</title>
 <desc id="resumen">Antes — Producción sirve la v1 · Ensayo contiene la v2. Preparación — Probar la versión nueva · Revisar ajustes de cada ranura. Intercambio — Producción sirve la v2 · Ensayo conserva la v1. Reversión — Verificar que sigue la v1 · Repetir el intercambio. Elemento · Comportamiento predeterminado · Qué comprobar. Contenido de la app · Se intercambia · La versión validada llega a producción. Ajuste de aplicación · Se intercambia salvo si está fijado · Revisar la marca de configuración. Ajuste de ranura · Permanece en su ranura · Conexión propia de cada entorno. Dominio personalizado · Permanece en su ranura · Los usuarios conservan su dirección. Si ensayo y producción usan bases distintas, marca cada cadena de conexión como configuración de ranura antes del intercambio.</desc>
-<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1084" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -86,6 +99,98 @@
 <text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Si ensayo y producción usan bases distintas, marca cada cadena</text>
 <text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">de conexión como configuración de ranura antes del intercambio.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 19 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Cadenas de conexión durante un intercambio</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Las ranuras ensayo y producción usan bases diferentes. Tras intercambiar el código, la</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">versión nueva debe usar la base de producción y la versión anterior debe usar la de</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">ensayo. ¿Cómo configuras las cadenas antes del intercambio?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Usar la misma cadena de producción en ambas ranuras</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Mantener dos cadenas ordinarias que viajen con el contenido</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Fijar solo una variable con el número de versión</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Configurar el valor de cada entorno y marcar la cadena como ajuste de ranura</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Los valores permanecen vinculados a sus entornos aunque el contenido intercambie posiciones.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Daría acceso al entorno real también desde ensayo.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Al intercambiarlas, la versión de ensayo llevaría su conexión al entorno de producción.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">La marca de otra variable no determina cómo se intercambian las cadenas de conexión.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots" target="_blank" rel="noopener"><title>Intercambio de ranuras</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 19 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Reversión de la versión publicada</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Tras un intercambio manual, producción sirve v3 y ensayo conserva v2. La v3 tiene un</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">error. No se modificaron datos externos ni se ha vuelto a desplegar código en ensayo.</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">¿Cómo vuelves a v2 sin recompilar ni cambiar DNS?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Reiniciar producción</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Intercambiar otra vez ensayo y producción</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Eliminar la ranura de ensayo</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Aumentar el número de instancias</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La v2 sigue disponible en ensayo. Un intercambio inverso vuelve a publicarla bajo la URL de</text>
+<text x="117" y="588" font-size="21" fill="#006455">producción.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Vuelve a iniciar el contenido actual, que sigue siendo v3.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Eliminaría precisamente el contenido que se quiere recuperar.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">Crea más capacidad para ejecutar la versión actual y no cambia su código.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots" target="_blank" rel="noopener"><title>Intercambio de ranuras</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans" target="_blank" rel="noopener"><title>Planes de App Service</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1041" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1006" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1058" viewBox="0 0 1320 1058" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1132" viewBox="0 0 1320 1132" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 26 · Recuperación</title>
 <desc id="resumen">Datos — Recuperar un estado anterior · Restaurar con Azure Backup. Continuidad — Reanudar el servicio · Usar Azure Site Recovery. Preparación — Replicar las VM · Preparar la región secundaria. Conmutación — Elegir el punto de recuperación · Validar el servicio en destino. Acción · Finalidad · Qué verificar. Restaurar con Backup · Volver a un estado anterior · Integridad de los datos recuperados. Test failover · Ensayar la recuperación · Red de prueba aislada y limpieza posterior. Failover · Activar el entorno secundario · Punto elegido, red y aplicación. Reproteger · Replicar en sentido inverso · Estado de la replicación hacia el origen. Failback · Regresar a la región original · Origen disponible y datos sincronizados. Si se pide demostrar que el plan funciona mientras producción sigue activa, elige una conmutación de prueba en una red aislada.</desc>
-<rect width="1320" height="1058" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1132" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -89,6 +102,103 @@
 <text x="66" y="984" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="972" font-size="22" font-weight="500" fill="#0c4746">Si se pide demostrar que el plan funciona mientras producción</text>
 <text x="270" y="997" font-size="22" font-weight="500" fill="#0c4746">sigue activa, elige una conmutación de prueba en una red aislada.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 26 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Ensayo sin interrumpir producción</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">El equipo debe demostrar que las VM replicadas pueden arrancar en la región secundaria</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">sin redirigir a los usuarios ni interferir con producción. ¿Qué operación y entorno</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Una conmutación de prueba en una red aislada y limpieza al finalizar</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Una conmutación real y confirmación inmediata</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Una conmutación de prueba en la misma red de producción sin aislar las copias</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Una reprotección en dirección inversa</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Permite validar las máquinas de prueba y sus dependencias manteniendo la carga original en</text>
+<text x="117" y="588" font-size="21" fill="#006455">funcionamiento.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Cambia el entorno que se está recuperando y omite la validación previa a la confirmación.</text>
+<rect x="44" y="665" width="1232" height="72" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Las máquinas de prueba podrían interferir con servicios activos y no se garantiza el aislamiento</text>
+<text x="117" y="721" font-size="21" fill="#19395e">requerido.</text>
+<rect x="44" y="745" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="776" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="774" font-size="21" fill="#19395e">Se utiliza después de una conmutación real para restablecer la replicación hacia el origen.</text>
+<text x="53" y="1015" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-tutorial-dr-drill" target="_blank" rel="noopener"><title>Simulacro de recuperación</title><text x="251" y="1015" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview" target="_blank" rel="noopener"><title>Azure Site Recovery</title><text x="391" y="1015" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-tutorial-failover-failback" target="_blank" rel="noopener"><title>Conmutación y retorno</title><text x="531" y="1015" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 26 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Preparar el retorno</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Ya se confirmó la conmutación de las VM a la región secundaria. La región original</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">vuelve a estar disponible y debes sincronizar allí los cambios realizados durante la</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">contingencia antes del retorno. ¿Qué operación corresponde ahora?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Ejecutar otra conmutación de prueba</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Volver de inmediato a las máquinas originales sin replicar</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Reproteger las VM hacia la región original y esperar a que se sincronicen</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Limpiar los recursos de una prueba de recuperación</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La reprotección invierte el sentido de replicación y prepara la posterior conmutación de</text>
+<text x="117" y="588" font-size="21" fill="#006455">retorno.</text>
+<rect x="44" y="612" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="643" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="641" font-size="21" fill="#19395e">Sirve para validar un entorno de prueba y no establece la replicación inversa de producción.</text>
+<rect x="44" y="665" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="696" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="694" font-size="21" fill="#19395e">Las instancias originales podrían carecer de las escrituras realizadas en la región secundaria.</text>
+<rect x="44" y="718" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="749" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="747" font-size="21" fill="#19395e">La limpieza retira recursos de ensayo sin sincronizar los datos productivos.</text>
+<text x="53" y="1015" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-how-to-reprotect" target="_blank" rel="noopener"><title>Reprotección de VM</title><text x="251" y="1015" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-tutorial-failover-failback" target="_blank" rel="noopener"><title>Conmutación y retorno</title><text x="391" y="1015" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/site-recovery/azure-to-azure-tutorial-dr-drill" target="_blank" rel="noopener"><title>Simulacro de recuperación</title><text x="531" y="1015" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1089" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1054" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1089" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1054" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1089" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1054" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1089" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

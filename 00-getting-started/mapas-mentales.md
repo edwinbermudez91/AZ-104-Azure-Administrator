@@ -6,6 +6,12 @@ Dedica los **36 minutos de teoría** de cada día a resolver una pregunta con un
 
 La [guía oficial del AZ-104](https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104) define las aptitudes medidas desde el 17 de abril de 2026. El calendario, los dibujos y los casos son propuestas de estudio de este repositorio. Las explicaciones técnicas se basan únicamente en documentación oficial de Microsoft.
 
+## Práctica con los mapas
+
+Al final de cada ficha encontrarás dos preguntas de opción múltiple con soluciones desplegables. Los cinco resúmenes de módulo incluyen dos más cada uno. En los días de repaso, vuelve a los casos que fallaste desde el [índice de preguntas por mapa](../07-practice-exams/README.md#preguntas-por-mapa).
+
+Si abres un SVG directamente en el navegador, usa **Caso 1** o **Caso 2**, elige mentalmente una letra y pulsa **Ver respuesta y explicaciones**. Para repetir el caso, pulsa **Ocultar respuesta**. Los mismos ejercicios están disponibles en Markdown cuando el visor muestra el SVG como imagen estática.
+
 ## Cinco preguntas para recordar el temario
 
 | Área y peso en el examen | Pregunta central | Apartados de la guía y días de estudio |

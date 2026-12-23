@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 06 · Files y Blob</title>
 <desc id="resumen">Blob Storage — Contenedores y objetos · Niveles y ciclo de vida. Azure Files — Recursos compartidos · Carpetas y archivos. Proteger blobs — Versiones ante sobrescritura · Eliminación temporal ante borrado. Proteger archivos — Instantánea del recurso · Recuperar un recurso eliminado. Nivel de Blob · Acceso al contenido · Principal consideración de costo. Hot · En línea y frecuente · Sin periodo mínimo de este tipo. Cool · En línea y ocasional · 30 días para evitar el cargo anticipado. Cold · En línea y poco frecuente · 90 días para evitar el cargo anticipado. Archive · Requiere rehidratación · 180 días para evitar el cargo anticipado. Si exigen lectura inmediata, descarta Archive. Para archivar, comprueba también la redundancia de la cuenta. Son compatibles LRS, GRS y RA-GRS.</desc>
-<rect width="1320" height="990" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -84,6 +97,100 @@
 <text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">Si exigen lectura inmediata, descarta Archive. Para archivar, comprueba</text>
 <text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">también la redundancia de la cuenta. Son compatibles LRS, GRS y RA-GRS.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 06 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Histórico de consulta inmediata</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">En una cuenta estándar de uso general v2 se conservarán blobs en bloques durante 120</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">días. Rara vez se leen, pero deben estar disponibles en línea. Entre los niveles que</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">cumplen el plazo sin cargos por eliminación anticipada, se busca el de menor costo de</text>
+<text x="52" y="237" font-size="25" fill="#162e4b">almacenamiento por GB. ¿Cuál eliges?</text>
+<rect x="44" y="263" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="294" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="294" font-size="23" fill="#19395e">Archive</text>
+<rect x="44" y="318" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="349" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="349" font-size="23" fill="#19395e">Hot</text>
+<rect x="44" y="373" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="404" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="404" font-size="23" fill="#19395e">Cool</text>
+<rect x="44" y="428" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="459" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="459" font-size="23" fill="#19395e">Cold</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="492" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="527" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-1"><rect x="1016" y="492" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="527" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="563" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="594" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="592" font-size="21" fill="#006455">Está en línea y 120 días superan los 90 del nivel. El criterio es el costo por capacidad</text>
+<text x="117" y="619" font-size="21" fill="#006455">almacenada.</text>
+<rect x="44" y="643" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="674" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="672" font-size="21" fill="#19395e">Exige rehidratación y la eliminación a los 120 días queda por debajo de 180.</text>
+<rect x="44" y="696" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="727" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="725" font-size="21" fill="#19395e">Permite acceso inmediato, pero tiene un costo por GB almacenado mayor que Cold.</text>
+<rect x="44" y="749" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="780" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="778" font-size="21" fill="#19395e">Cumple el plazo y la disponibilidad, aunque Cold reduce más el costo de capacidad.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/blobs/access-tiers-overview" target="_blank" rel="noopener"><title>Niveles de Blob</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 06 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Archivo eliminado de un recurso compartido</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Se borró un archivo de Azure Files. El recurso compartido sigue disponible y existe una</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">instantánea de ayer con el archivo. Debes recuperar solo ese archivo y conservar los</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">demás cambios. ¿Qué haces?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Recuperar el recurso compartido mediante eliminación temporal</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Copiar el archivo desde la instantánea al recurso actual</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Revertir todos los archivos del recurso a la copia de ayer</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Recuperar un contenedor de Blob eliminado</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">La instantánea conserva el contenido anterior y permite seleccionar el archivo concreto.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Esa protección actúa al eliminar el recurso compartido completo, que sigue activo.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Sustituiría también los cambios posteriores en otros archivos.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">El objeto perdido pertenece a Azure Files, que usa recursos compartidos.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/files/storage-snapshots-files" target="_blank" rel="noopener"><title>Instantáneas de Azure Files</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/files/storage-files-prevent-file-share-deletion" target="_blank" rel="noopener"><title>Recuperar recursos compartidos</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/blobs/soft-delete-container-overview" target="_blank" rel="noopener"><title>Eliminación temporal de contenedores</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>

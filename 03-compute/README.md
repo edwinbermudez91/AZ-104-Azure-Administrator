@@ -88,7 +88,7 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
 
 ![Mapa mental de Cómputo](../assets/mapas/modulo-03.svg)
 
-[Abrir el mapa a tamaño completo](../assets/mapas/modulo-03.svg) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
+[Abrir el mapa a tamaño completo](../assets/mapas/modulo-03.svg) · [Resolver las dos preguntas del módulo](#preguntas-az-104-del-módulo-03) · [Consultar el calendario](../00-getting-started/mapas-mentales.md#calendario)
 
 <!-- repaso:m03 -->
 ### Cómo se relacionan los componentes
@@ -110,14 +110,70 @@ Microsoft Learn · [Opciones de VM](https://learn.microsoft.com/es-es/azure/virt
 
 **¿Qué cambiarías si una aplicación necesita más memoria por instancia? ¿Y si necesita más instancias?** Intenta responder de memoria. Después abre el mapa del tema o resuelve el caso para comprobar tu respuesta con Microsoft Learn.
 
+### Preguntas AZ-104 del módulo 03
+
+Elige una sola opción en cada caso antes de desplegar la respuesta.
+
+**Caso 1 · Aplicación con control del sistema**
+
+Una aplicación requiere instalar un controlador en el sistema operativo anfitrión. Debe variar automáticamente el número de servidores según la carga y distribuir las instancias entre zonas compatibles. ¿Qué eliges?
+
+- **A.** App Service con escalado horizontal
+- **B.** Un conjunto de escalado de VM con varias zonas y reglas de escalado
+- **C.** Una VM de mayor tamaño en una zona
+- **D.** Container Apps con escalado por eventos
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · B**
+
+Permite personalizar el sistema operativo de las VM y administrar conjuntamente la capacidad y la distribución zonal.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Permite escalar la aplicación, pero no administrar controladores del sistema anfitrión.
+- **C.** Ofrece control del sistema, pero mantiene una única instancia y una única zona.
+- **D.** Gestiona réplicas de contenedor sin proporcionar control sobre los controladores del host.
+
+Microsoft Learn · [Disponibilidad de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/availability) · [Planes de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans) · [Servicios de contenedores](https://learn.microsoft.com/es-es/azure/container-apps/compare-options) · [Conjuntos de escalado](https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/overview) · [Control de la VM](https://learn.microsoft.com/es-es/azure/virtual-machines/overview) · [Escalado automático](https://learn.microsoft.com/es-es/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-autoscale-overview)
+
+</details>
+
+**Caso 2 · Publicación con validación previa**
+
+Una API ya funciona en App Service Standard. Cada entrega debe probarse en otra URL del mismo plan y pasar a producción conservando el nombre público actual. Quieres evitar crear otro plan. ¿Qué utilizas?
+
+- **A.** Otra instancia mediante escalado horizontal
+- **B.** Una versión etiquetada en Container Registry
+- **C.** Una ranura de ensayo y un intercambio con producción
+- **D.** Un cambio de tamaño del plan
+
+<details>
+<summary>Ver respuesta y explicación de las cuatro opciones</summary>
+
+**Respuesta correcta · C**
+
+La ranura comparte el plan, tiene dirección propia y permite cambiar la versión publicada bajo el dominio de producción.
+
+**Por qué se descartan las demás opciones**
+
+- **A.** Añade capacidad al mismo despliegue. No crea una URL independiente para otra versión.
+- **B.** Almacena una imagen, pero por sí sola no ejecuta la API en una URL de prueba.
+- **D.** Cambia las características de las instancias, sin proporcionar un segundo entorno de publicación.
+
+Microsoft Learn · [Planes de App Service](https://learn.microsoft.com/es-es/azure/app-service/overview-hosting-plans) · [Intercambio de ranuras](https://learn.microsoft.com/es-es/azure/app-service/deploy-staging-slots) · [Azure Container Registry](https://learn.microsoft.com/es-es/azure/container-registry/container-registry-intro) · [Disponibilidad de VM](https://learn.microsoft.com/es-es/azure/virtual-machines/availability)
+
+</details>
+
 | Día | Mapa mental | Práctica |
 | --- | --- | --- |
-| 15 | [Componentes y traslado de una VM](../assets/mapas/dia-15.svg) | [Resolver el caso](mapas.md#día-15) |
-| 16 | [Disponibilidad y conjuntos de escalado](../assets/mapas/dia-16.svg) | [Resolver el caso](mapas.md#día-16) |
-| 17 | [Plantillas ARM y Bicep](../assets/mapas/dia-17.svg) | [Resolver el caso](mapas.md#día-17) |
-| 18 | [Plan de App Service y escalado](../assets/mapas/dia-18.svg) | [Resolver el caso](mapas.md#día-18) |
-| 19 | [Ranuras de implementación](../assets/mapas/dia-19.svg) | [Resolver el caso](mapas.md#día-19) |
-| 20 | [Registro y ejecución de contenedores](../assets/mapas/dia-20.svg) | [Resolver el caso](mapas.md#día-20) |
+| 15 | [Componentes y traslado de una VM](../assets/mapas/dia-15.svg) | [Caso guiado](mapas.md#día-15) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-15) |
+| 16 | [Disponibilidad y conjuntos de escalado](../assets/mapas/dia-16.svg) | [Caso guiado](mapas.md#día-16) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-16) |
+| 17 | [Plantillas ARM y Bicep](../assets/mapas/dia-17.svg) | [Caso guiado](mapas.md#día-17) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-17) |
+| 18 | [Plan de App Service y escalado](../assets/mapas/dia-18.svg) | [Caso guiado](mapas.md#día-18) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-18) |
+| 19 | [Ranuras de implementación](../assets/mapas/dia-19.svg) | [Caso guiado](mapas.md#día-19) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-19) |
+| 20 | [Registro y ejecución de contenedores](../assets/mapas/dia-20.svg) | [Caso guiado](mapas.md#día-20) · [Preguntas AZ-104](mapas.md#preguntas-az-104-del-día-20) |
 
 ---
 

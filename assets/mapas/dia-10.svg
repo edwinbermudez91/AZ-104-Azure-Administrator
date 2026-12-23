@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1010" viewBox="0 0 1320 1010" role="img" aria-labelledby="titulo resumen">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1084" viewBox="0 0 1320 1084" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
 <title id="titulo">AZ-104 · DÍA 10 · Peering</title>
 <desc id="resumen">Requisitos — Rangos que no se solapen · Configurar ambos sentidos. Enlaces del caso — A se conecta con B · B se conecta con C. Alcance — El peering no es transitivo · Falta el enlace entre A y C. Conexión directa — Emparejar A con C · Comprobar rutas y permisos. Topología · Qué existe · Consecuencia para A y C. A y C emparejadas · Conexión directa · Revisar permisos y reglas de acceso. A con B y B con C · Dos pares distintos · Falta tránsito automático entre A y C. Tránsito por B · Dispositivo que reenvía tráfico · Configurar rutas de ida y vuelta. Rangos superpuestos · Direcciones en conflicto · Corregir rangos antes del peering de VNet. Dibuja solo los enlaces configurados. Si el caso exige inspección en B, revisa el reenvío y el retorno antes de proponer un enlace directo.</desc>
-<rect width="1320" height="1010" rx="24" fill="#fbfcff"/>
+<rect width="1320" height="1084" rx="24" fill="#fbfcff"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
 <g>
 <path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
 <path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
@@ -84,6 +97,101 @@
 <text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
 <text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Dibuja solo los enlaces configurados. Si el caso exige inspección en</text>
 <text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">B, revisa el reenvío y el retorno antes de proponer un enlace directo.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 10 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Redes con direcciones repetidas</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Las redes A y B tienen espacios 10.0.0.0/16 y 10.0.8.0/24. Se exige un emparejamiento</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">directo de las redes completas. ¿Qué debes resolver antes?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">Crear una zona DNS privada compartida</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">Permitir el tráfico de ambas redes en los NSG</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">Habilitar tráfico reenviado en ambos lados</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Cambiar los rangos para que no se solapen</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-1"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="530" font-size="21" fill="#006455">El bloque de B está dentro del de A. El emparejamiento completo exige espacios compatibles sin</text>
+<text x="117" y="557" font-size="21" fill="#006455">solapamiento.</text>
+<rect x="44" y="581" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="612" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="610" font-size="21" fill="#19395e">Resolver nombres no elimina el conflicto entre las direcciones.</text>
+<rect x="44" y="634" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="665" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="663" font-size="21" fill="#19395e">Las reglas de seguridad no cambian los espacios de direcciones.</text>
+<rect x="44" y="687" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="718" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="716" font-size="21" fill="#19395e">Esa opción se ocupa del tráfico que llega mediante otro dispositivo.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-peering" target="_blank" rel="noopener"><title>Configuración de peering</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview" target="_blank" rel="noopener"><title>Emparejamiento de redes</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · DÍA 10 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Inspección en la red central</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Las redes Norte y Sur están emparejadas con Central. Todo flujo entre ellas debe pasar</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">por un dispositivo virtual de inspección de Central que ya tiene reenvío IP. ¿Qué diseño</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">cumple la condición en ambos sentidos?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Emparejar directamente Norte y Sur sin rutas personalizadas</text>
+<rect x="44" y="287" width="1232" height="76" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Crear rutas de ida y vuelta por el dispositivo y permitir tráfico reenviado en los</text>
+<text x="117" y="347" font-size="23" fill="#19395e">enlaces pertinentes</text>
+<rect x="44" y="371" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="402" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="402" font-size="23" fill="#19395e">Permitir tráfico reenviado únicamente</text>
+<rect x="44" y="426" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="457" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="457" font-size="23" fill="#19395e">Añadir solo una ruta en Norte hacia Sur</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="490" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="525" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="525" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-2"><rect x="1016" y="490" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="525" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="561" width="1232" height="72" rx="10" fill="#dcf5ef"/>
+<text x="68" y="592" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="590" font-size="21" fill="#006455">Las rutas dirigen ambos sentidos al dispositivo y los emparejamientos admiten el tráfico que</text>
+<text x="117" y="617" font-size="21" fill="#006455">reenvía.</text>
+<rect x="44" y="641" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="672" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="670" font-size="21" fill="#19395e">El camino directo permite evitar el dispositivo de inspección.</text>
+<rect x="44" y="694" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="725" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="723" font-size="21" fill="#19395e">Esa opción no crea las rutas entre las redes periféricas.</text>
+<rect x="44" y="747" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="778" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="776" font-size="21" fill="#19395e">Falta dirigir el tráfico de retorno por el dispositivo de inspección.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-manage-peering" target="_blank" rel="noopener"><title>Configuración de peering</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-udr-overview" target="_blank" rel="noopener"><title>Selección de rutas</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview" target="_blank" rel="noopener"><title>Emparejamiento de redes</title><text x="531" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1041" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1006" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
 </g>
 </g>
 </svg>
