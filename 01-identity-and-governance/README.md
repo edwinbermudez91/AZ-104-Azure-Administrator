@@ -1,4 +1,5 @@
-# 01 · Identidad y Gobernanza (20–25 % del examen AZ-104)
+<img src="../assets/titulos/mod-01-header.svg" width="100%" alt="Módulo 01 · Identidad y Gobernanza" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 00 · Entorno](../00-getting-started/environment-setup.md) · [🧪 Lab 01](labs/lab-01/README.md) · [✅ Quiz 01](quizzes/quiz-01.md) · [🗓️ Mapas Días 1–3](mapas.md) · [02 · Almacenamiento ➡️](../02-storage/README.md)
 

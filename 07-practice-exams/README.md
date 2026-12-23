@@ -1,4 +1,5 @@
-# 07 · Simulacros y Preparación del Examen AZ-104
+<img src="../assets/titulos/mod-07-header.svg" width="100%" alt="Módulo 07 · Simulacros de Examen AZ-104" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 06 · Proyecto integrador](../06-capstone-project/README.md) · [08 · Cheat Sheet Azure CLI ➡️](../08-cheat-sheets/azure-cli.md)
 

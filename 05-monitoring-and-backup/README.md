@@ -1,4 +1,5 @@
-# 05 · Monitorización y Respaldo (10–15 % del examen AZ-104)
+<img src="../assets/titulos/mod-05-header.svg" width="100%" alt="Módulo 05 · Monitorización y Respaldo" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 04 · Redes Virtuales](../04-virtual-networking/README.md) · [🧪 Lab 01](labs/lab-01/README.md) · [✅ Quiz 01](quizzes/quiz-01.md) · [🗓️ Mapas Días 22–26](mapas.md) · [06 · Proyecto Integrador ➡️](../06-capstone-project/README.md)
 

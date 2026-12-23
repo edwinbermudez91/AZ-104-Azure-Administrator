@@ -1,4 +1,5 @@
-# 08 · Cheat Sheet de KQL (Log Analytics)
+<img src="../assets/titulos/mod-08-kql-header.svg" width="100%" alt="Módulo 08 · Cheat Sheet de KQL" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 08 · Cheat Sheet Azure CLI](./azure-cli.md)
 

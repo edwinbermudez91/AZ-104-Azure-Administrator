@@ -47,7 +47,9 @@
 
 <a id="empieza-aqui"></a>
 
-## ⚡ Cómo empezar desde cero
+<img src="./assets/titulos/sec-empezar.svg" width="100%" alt="Cómo empezar desde cero" />
+
+<br>
 
 ¿Es tu primera vez con Azure? Sigue estos **4 pasos en orden** (diseñados para dedicar **2 horas al día durante 4 semanas**: 36 min de teoría, 60 min de práctica y 24 min de validación):
 
@@ -60,7 +62,9 @@
 
 <a id="ruta-de-aprendizaje"></a>
 
-## 🧭 Ruta de aprendizaje AZ-104
+<img src="./assets/titulos/sec-ruta.svg" width="100%" alt="Ruta de aprendizaje AZ-104" />
+
+<br>
 
 <details open>
 <summary><img src="./assets/botones/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;<b>🗺️ Diagrama visual de la ruta (Módulos 00–07)</b></summary>
@@ -83,7 +87,9 @@ flowchart LR
 
 <a id="modulos"></a>
 
-## 📚 Módulos del curso
+<img src="./assets/titulos/sec-modulos.svg" width="100%" alt="Módulos del curso" />
+
+<br>
 
 | Módulo | Peso Examen | Qué aprenderás desde cero | Teoría y Paso a Paso | Laboratorio | Quiz | Mapas (28 días) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: |
@@ -111,7 +117,9 @@ flowchart LR
 
 <a id="mapas-mentales"></a>
 
-## 🧠 Mapas mentales del AZ-104
+<img src="./assets/titulos/sec-mapas.svg" width="100%" alt="Mapas mentales del AZ-104" />
+
+<br>
 
 Abre uno de los **5 resúmenes** o elige el día para ver uno de los **24 mapas por tema**. Cada SVG incluye una tabla comparativa y un consejo para el examen. Puedes ampliar los mapas y consultarlos sin conexión con una copia local del repositorio.
 
@@ -133,7 +141,9 @@ Si abres el archivo SVG directamente en el navegador, usa **Caso 1** y **Caso 2*
 
 ---
 
-## 🛠️ Recursos y práctica extra
+<img src="./assets/titulos/sec-recursos.svg" width="100%" alt="Recursos y práctica extra" />
+
+<br>
 
 | Recurso | Para qué sirve | Enlace |
 | :--- | :--- | :--- |
@@ -159,6 +169,8 @@ Si abres el archivo SVG directamente en el navegador, usa **Caso 1** y **Caso 2*
 
 ---
 
-## 📄 Licencia
+<img src="./assets/titulos/sec-licencia.svg" width="100%" alt="Licencia" />
+
+<br>
 
 Distribuido bajo la [licencia MIT](./LICENSE). Los comandos requieren validación en tu propia suscripción de pruebas en Azure.

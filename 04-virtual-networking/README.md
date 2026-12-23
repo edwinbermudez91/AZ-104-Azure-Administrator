@@ -1,4 +1,5 @@
-# 04 · Redes Virtuales en Azure (15–20 % del examen AZ-104)
+<img src="../assets/titulos/mod-04-header.svg" width="100%" alt="Módulo 04 · Redes Virtuales en Azure" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 03 · Cómputo](../03-compute/README.md) · [🧪 Lab 01](labs/lab-01/README.md) · [✅ Quiz 01](quizzes/quiz-01.md) · [🗓️ Mapas Días 8–14](mapas.md) · [05 · Monitorización y Respaldo ➡️](../05-monitoring-and-backup/README.md)
 

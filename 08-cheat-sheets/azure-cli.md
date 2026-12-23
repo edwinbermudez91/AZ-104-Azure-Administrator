@@ -1,4 +1,5 @@
-# 08 · Cheat Sheet de Azure CLI (`az`)
+<img src="../assets/titulos/mod-08-cli-header.svg" width="100%" alt="Módulo 08 · Cheat Sheet de Azure CLI" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 07 · Simulacros](../07-practice-exams/README.md) · [08 · Cheat Sheet KQL ➡️](./kql.md)
 

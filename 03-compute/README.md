@@ -1,4 +1,5 @@
-# 03 · Cómputo en Azure (20–25 % del examen AZ-104)
+<img src="../assets/titulos/mod-03-header.svg" width="100%" alt="Módulo 03 · Cómputo en Azure" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 02 · Almacenamiento](../02-storage/README.md) · [🧪 Lab 01](labs/lab-01/README.md) · [✅ Quiz 01](quizzes/quiz-01.md) · [🗓️ Mapas Días 15–20](mapas.md) · [04 · Redes Virtuales ➡️](../04-virtual-networking/README.md)
 

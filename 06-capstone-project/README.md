@@ -1,4 +1,5 @@
-# 06 · Proyecto Integrador AZ-104
+<img src="../assets/titulos/mod-06-header.svg" width="100%" alt="Módulo 06 · Proyecto Integrador AZ-104" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 05 · Monitorización](../05-monitoring-and-backup/README.md) · [07 · Simulacros ➡️](../07-practice-exams/README.md)
 

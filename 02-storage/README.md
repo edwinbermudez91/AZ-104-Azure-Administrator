@@ -1,4 +1,5 @@
-# 02 · Almacenamiento en Azure (15–20 % del examen AZ-104)
+<img src="../assets/titulos/mod-02-header.svg" width="100%" alt="Módulo 02 · Almacenamiento en Azure" />
+
 
 > 🧭 **Navegación:** [🏠 Inicio](../README.md) · [⬅️ 01 · Identidad](../01-identity-and-governance/README.md) · [🧪 Lab 01](labs/lab-01/README.md) · [✅ Quiz 01](quizzes/quiz-01.md) · [🗓️ Mapas Días 4–6](mapas.md) · [03 · Cómputo ➡️](../03-compute/README.md)
 
