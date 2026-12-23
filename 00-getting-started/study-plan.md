@@ -1,5 +1,7 @@
 # Plan de 28 días
 
+> 🧭 **Navegación:** [🏠 Inicio](../README.md) · [00 · Entorno](./environment-setup.md) · [00 · Mapas mentales](./mapas-mentales.md)
+
 Para los 36 minutos diarios de teoría, sigue el [calendario de mapas mentales](mapas-mentales.md#calendario). Dibuja el caso de memoria, abre la solución y resuelve la variante.
 
 | Semana | Días | Temas |

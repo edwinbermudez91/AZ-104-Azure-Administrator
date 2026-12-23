@@ -1,5 +1,7 @@
 # Pregunta de práctica
 
+> 🧭 **Navegación:** [🏠 Inicio](../../README.md) · [↩️ Módulo 01](../README.md)
+
 ¿Qué impide eliminar un recurso incluso con Contributor?
 
 <details>

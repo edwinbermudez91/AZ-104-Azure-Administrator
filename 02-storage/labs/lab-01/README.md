@@ -1,4 +1,6 @@
 # Lab 01 — Storage Account
+
+> 🧭 **Navegación:** [🏠 Inicio](../../../README.md) · [↩️ Módulo 02](../../README.md) · [Lab 02 ➡️](../lab-02/README.md)
 Objetivo: practicar Storage Account y verificar el resultado. Duración: 30–45 minutos. Requiere Azure CLI y permisos sobre un grupo de pruebas. Puede generar cargos.
 
 ## Preparación
