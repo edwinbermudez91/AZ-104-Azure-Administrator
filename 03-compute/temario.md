@@ -40,6 +40,30 @@ Elige una respuesta por caso antes de desplegar la solución. Los ejercicios son
 > [!TIP]
 > La salida publica un resultado del despliegue. Para reutilizar la plantilla entre entornos, cambia las entradas y evita secretos en las salidas.
 
+#### Claves de examen: Modos de despliegue, `what-if` y Bicep
+
+| Concepto / Comando | Qué hace en Azure / En qué se diferencia |
+| :--- | :--- |
+| **`--mode Incremental`** *(predeterminado)* | Crea o actualiza los recursos declarados en la plantilla **sin borrar** otros recursos existentes en el Resource Group. |
+| **`--mode Complete`** | Deja el Resource Group **exactamente** como dice la plantilla: **elimina** los recursos existentes que no estén declarados en ella. |
+| **`az deployment group what-if`** | Previsualiza los cambios (`Create`, `Modify`, `Delete`, `NoChange`) **sin aplicar** modificaciones ni desplegar recursos. |
+| **`az deployment group create`** | Despliega en un **Resource Group** (`az deployment sub create` se usa para ámbito de **suscripción**). |
+| **`dependsOn` / referencia simbólica** | En Bicep, referenciar `vnet.id` crea una dependencia **implícita** automática; en ARM JSON o cuando no hay referencia directa se declara `dependsOn` explícitamente. |
+| **Archivos de parámetros** | Separan valores por entorno: `main.bicepparam` (Bicep) o `parameters.json` (ARM JSON). |
+| **`az bicep build`** / **`decompile`** | `build` convierte `.bicep → .json` (ARM) y `decompile` convierte `.json → .bicep`. |
+
+```bash
+# Previsualizar cambios (sin desplegar) antes de aplicar una plantilla
+az deployment group what-if \
+  --resource-group rg-az104-lab \
+  --template-file main.bicep \
+  --mode Incremental
+
+# Compilar Bicep a ARM JSON o convertir un ARM JSON a Bicep
+az bicep build --file main.bicep
+az bicep decompile --file template.json
+```
+
 **Microsoft Learn**
 
 - Herramientas · [Cloud Shell](https://learn.microsoft.com/es-es/azure/cloud-shell/overview) · [Resource Manager](https://learn.microsoft.com/es-es/azure/azure-resource-manager/management/overview) · [PowerShell](https://learn.microsoft.com/es-es/powershell/azure/get-started-azureps) · [Azure CLI](https://learn.microsoft.com/es-es/cli/azure/get-started-with-azure-cli) · [Get-AzContext](https://learn.microsoft.com/es-es/powershell/module/az.accounts/get-azcontext)
