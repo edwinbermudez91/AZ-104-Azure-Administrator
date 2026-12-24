@@ -86,6 +86,7 @@ az lock create --name "no-borrar-prod" --lock-type CanNotDelete --resource-group
   3. [Lab 03 — Azure Policy y Etiquetas Obligatorias](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Identidad y gobernanza](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 1 a 3)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
+- **Mapas por presentación** · [M1 · Identidades y dispositivos](temario.md#m1) · [M2 · Gobernanza, cumplimiento y costos](temario.md#m2)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)
 - 📚 **Microsoft Learn:** [Documentación oficial de Azure RBAC](https://learn.microsoft.com/es-es/azure/role-based-access-control/overview) · [Azure Policy](https://learn.microsoft.com/es-es/azure/governance/policy/overview)
 

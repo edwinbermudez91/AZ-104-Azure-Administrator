@@ -13,7 +13,7 @@ Las redes son la autopista de Azure: conectan tus máquinas virtuales, protegen 
 > - **VNet (Virtual Network)** es tu **urbanización privada** con un rango de direcciones IP (CIDR, ej. `10.10.0.0/16`).
 > - **Subnets (Subredes)** son las **calles internas** (ej. calle `web` `10.10.1.0/24` y calle `datos` `10.10.2.0/24`).
 > - **NSG (Network Security Group)** es el **guardia de seguridad** que revisa qué puertos entran o salen.
-> - **VNet Peering** es un **túnel privado directo** entre dos urbanizaciones sin pasar por internet.
+> - **VNet Peering** conecta dos redes por la red troncal de Microsoft mediante direcciones privadas. Para un túnel IPsec entre las redes, estudia VPN Gateway.
 > - **Load Balancer / Application Gateway** es el **controlador de tráfico** que reparte clientes entre varios servidores sanos.
 
 ---
@@ -72,6 +72,8 @@ Un **NSG** filtra tráfico mediante reglas con **prioridad** (`100` a `4096`): *
   3. [Lab 03 — Private DNS Zone y Tabla de Rutas (UDR)](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Redes virtuales](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 8 a 14)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
+- **Mapas por presentación** · [M4 · Direcciones IP, seguridad y DNS](temario.md#m4) · [M5 · Conectividad entre sedes y redes](temario.md#m5) · [M6 · Distribución del tráfico y diagnóstico](temario.md#m6)
+- **Prácticas con PowerShell 7** · [Prioridad de NSG](../practicas-az/nsg.md) · [Peering global](../practicas-az/peering.md) · [Subred y Blob](../practicas-az/storage.md) · [Load Balancer](../practicas-az/balanceador.md) · [Application Gateway](../practicas-az/aplicacion.md) · [Bastion](../practicas-az/bastion.md)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)
 - 📚 **Microsoft Learn:** [Virtual Network](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-networks-overview) · [Private Link](https://learn.microsoft.com/es-es/azure/private-link/private-endpoint-overview) · [Load Balancer vs App Gateway](https://learn.microsoft.com/es-es/azure/architecture/guide/technology-choices/load-balancing-overview)
 

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
+<title id="titulo">AZ-104 · TEMARIO M5 · Conectar redes</title>
+<desc id="resumen">Azure — Peering en ambos sentidos · VPN entre redes. Sede — VPN de sitio a sitio · Circuito ExpressRoute. Cliente — VPN de punto a sitio · Grupo de IP del cliente. Tránsito — Compartir la puerta del centro · Usar la puerta remota. Origen · Solución · Qué debes identificar. Un portátil · VPN P2S · Cliente, autenticación y grupo de IP. Una sede · VPN S2S · Dispositivo VPN y prefijos locales. Red del proveedor · ExpressRoute · Circuito privado y emparejamiento. Dos redes de Azure · Peering directo · Espacios de direcciones sin solapar. A y C no se comunican automáticamente por tener peering con B. Dibuja la ruta de ida y de vuelta y marca la puerta de enlace.</desc>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
+<g>
+<path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
+<path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="114" r="4" fill="#205abb"/>
+<text x="154" y="75" font-size="23" font-weight="500" fill="#162e4b">Peering en</text>
+<text x="154" y="101" font-size="23" font-weight="500" fill="#162e4b">ambos sentidos</text>
+<path d="M 327 166 C 292 166, 324 286, 252 286 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="286" r="4" fill="#205abb"/>
+<text x="154" y="260" font-size="23" font-weight="500" fill="#162e4b">VPN entre redes</text>
+<rect x="240" y="133" width="234" height="66" rx="33" fill="#e5efff" stroke="#205abb" stroke-width="2"/>
+<text x="357" y="173" font-size="22" font-weight="700" fill="#205abb">Azure</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 166, 963 166" fill="none" stroke="#00776c" stroke-width="9"/>
+<path d="M 993 166 C 1028 166, 996 114, 1068 114 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="114" r="4" fill="#00776c"/>
+<text x="1166" y="88" font-size="23" font-weight="500" fill="#162e4b">VPN de sitio a sitio</text>
+<path d="M 993 166 C 1028 166, 996 286, 1068 286 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="286" r="4" fill="#00776c"/>
+<text x="1166" y="260" font-size="23" font-weight="500" fill="#162e4b">Circuito ExpressRoute</text>
+<rect x="846" y="133" width="234" height="66" rx="33" fill="#d9f6ef" stroke="#00776c" stroke-width="2"/>
+<text x="963" y="173" font-size="22" font-weight="700" fill="#00776c">Sede</text>
+</g>
+<g>
+<path d="M 660 310 C 505 310, 516 454, 357 454" fill="none" stroke="#7040b5" stroke-width="9"/>
+<path d="M 327 454 C 292 454, 324 402, 252 402 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="402" r="4" fill="#7040b5"/>
+<text x="154" y="376" font-size="23" font-weight="500" fill="#162e4b">VPN de punto a sitio</text>
+<path d="M 327 454 C 292 454, 324 574, 252 574 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="574" r="4" fill="#7040b5"/>
+<text x="154" y="535" font-size="23" font-weight="500" fill="#162e4b">Grupo de IP</text>
+<text x="154" y="561" font-size="23" font-weight="500" fill="#162e4b">del cliente</text>
+<rect x="240" y="421" width="234" height="66" rx="33" fill="#f0e8ff" stroke="#7040b5" stroke-width="2"/>
+<text x="357" y="461" font-size="22" font-weight="700" fill="#7040b5">Cliente</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 454, 963 454" fill="none" stroke="#aa440d" stroke-width="9"/>
+<path d="M 993 454 C 1028 454, 996 402, 1068 402 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="402" r="4" fill="#aa440d"/>
+<text x="1166" y="363" font-size="23" font-weight="500" fill="#162e4b">Compartir la</text>
+<text x="1166" y="389" font-size="23" font-weight="500" fill="#162e4b">puerta del centro</text>
+<path d="M 993 454 C 1028 454, 996 574, 1068 574 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="574" r="4" fill="#aa440d"/>
+<text x="1166" y="548" font-size="23" font-weight="500" fill="#162e4b">Usar la puerta remota</text>
+<rect x="846" y="421" width="234" height="66" rx="33" fill="#ffeddb" stroke="#aa440d" stroke-width="2"/>
+<text x="963" y="461" font-size="22" font-weight="700" fill="#aa440d">Tránsito</text>
+</g>
+<circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
+<text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
+<path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
+<text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Conectar</text>
+<text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">redes</text>
+<text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">TEMARIO M5</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Origen</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Solución</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Qué debes identificar</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Un portátil</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">VPN P2S</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Cliente, autenticación y grupo de IP</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Una sede</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">VPN S2S</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Dispositivo VPN y prefijos locales</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Red del proveedor</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">ExpressRoute</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Circuito privado y emparejamiento</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">Dos redes de Azure</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Peering directo</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Espacios de direcciones sin solapar</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">A y C no se comunican automáticamente por tener peering con B.</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">Dibuja la ruta de ida y de vuelta y marca la puerta de enlace.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M5 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Puerta de enlace compartida</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">La red central ya permite tránsito por su VPN hacia la sede. La red de desarrollo está</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">emparejada con el centro, carece de puerta propia y debe reutilizar la VPN. ¿Qué falta</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">en su lado del emparejamiento?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Usar las puertas de enlace remotas</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Permitir solo el tráfico reenviado</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Crear una segunda VPN en desarrollo</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Vincular una zona DNS privada</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Permite aprovechar la puerta de enlace anunciada por la red central.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Esa opción no selecciona la puerta remota para llegar a la sede.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Agrega una puerta propia cuando el objetivo es reutilizar la existente.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Permite resolver nombres sin proporcionar una ruta hacia la sede.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/vpn-gateway/vpn-gateway-peering-gateway-transit" target="_blank" rel="noopener"><title>Tránsito de puerta de enlace</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview" target="_blank" rel="noopener"><title>Peering</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M5 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Trabajo itinerante</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una técnica se conecta a recursos privados desde hoteles. Puede instalar un cliente VPN,</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">pero no controla los routers de esos lugares. ¿Qué conexión debe configurar?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">VPN de sitio a sitio</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">ExpressRoute</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">VPN de punto a sitio</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Emparejamiento de redes virtuales</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="530" font-size="21" fill="#006455">El cliente del portátil inicia su propio túnel hacia la puerta de enlace de Azure.</text>
+<rect x="44" y="554" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="585" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="583" font-size="21" fill="#19395e">Requiere un extremo VPN de red administrado en cada ubicación.</text>
+<rect x="44" y="607" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="638" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="636" font-size="21" fill="#19395e">Necesita un circuito con un proveedor y no resuelve el acceso móvil individual.</text>
+<rect x="44" y="660" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="691" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="689" font-size="21" fill="#19395e">Conecta redes de Azure y no incorpora directamente un portátil externo.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/vpn-gateway/vpn-gateway-about-vpngateways" target="_blank" rel="noopener"><title>VPN Gateway</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/vpn-gateway/point-to-site-about" target="_blank" rel="noopener"><title>VPN de punto a sitio</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/expressroute/expressroute-introduction" target="_blank" rel="noopener"><title>ExpressRoute</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview" target="_blank" rel="noopener"><title>Peering</title><text x="671" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
+</g>
+</g>
+</svg>

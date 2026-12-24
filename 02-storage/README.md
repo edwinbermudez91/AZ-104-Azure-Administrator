@@ -80,6 +80,8 @@ Para acceder a un archivo en Azure Storage siempre pasan **2 filtros**:
   3. [Lab 03 — Azure Files, Soft Delete y Ciclo de Vida](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Almacenamiento](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 4 a 6)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
+- **Mapas por presentación** · [M7 · Servicios, cifrado y acceso a Storage](temario.md#m7)
+- **Prácticas con PowerShell 7** · [Subred y Blob](../practicas-az/storage.md)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)
 - 📚 **Microsoft Learn:** [Redundancia de Azure Storage](https://learn.microsoft.com/es-es/azure/storage/common/storage-redundancy) · [Acceso a blobs con Entra ID](https://learn.microsoft.com/es-es/azure/storage/blobs/assign-azure-role-data-access)
 

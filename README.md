@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator/actions/workflows/check-links.yml"><img src="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator/actions/workflows/check-links.yml/badge.svg" alt="Validar Enlaces" /></a>
   <a href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104"><img src="./assets/botones/badge-az104.svg" height="24" alt="Certificación Azure AZ-104" /></a>
-  <a href="./00-getting-started/study-plan.md"><img src="./assets/botones/badge-plan.svg" height="24" alt="Plan 28 Días y 24 Mapas" /></a>
+  <a href="./00-getting-started/study-plan.md"><img src="./assets/botones/badge-plan.svg" height="24" alt="Plan 28 Días y 40 Mapas" /></a>
   <a href="#mapas-mentales"><img src="./assets/botones/badge-mapas.svg" height="24" alt="Abrir los mapas mentales" /></a>
   <a href="./LICENSE"><img src="./assets/botones/badge-mit.svg" height="24" alt="Licencia MIT" /></a>
 </p>
@@ -23,7 +23,7 @@
 
 <p align="center">
   <b>Aprende Azure desde cero hasta nivel certificación <a href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-104">Microsoft Azure Administrator (AZ-104)</a>.</b><br>
-  Explicaciones paso a paso, laboratorios reales con Azure CLI, autoevaluaciones y <b>mapas mentales</b> para repasar cada tema sin conexión.<br>
+  Explicaciones paso a paso, laboratorios con Azure CLI, PowerShell 7 y Bicep, autoevaluaciones y <b>mapas mentales</b> para repasar cada tema sin conexión.<br>
   <sub>🔗 Parte del ecosistema práctico Cloud Native &amp; DevOps de <a href="https://github.com/edwinbermudez91"><b>@edwinbermudez91</b></a>.</sub>
 </p>
 
@@ -54,9 +54,11 @@
 ¿Es tu primera vez con Azure? Sigue estos **4 pasos en orden** (diseñados para dedicar **2 horas al día durante 4 semanas**: 36 min de teoría, 60 min de práctica y 24 min de validación):
 
 1. **Prepara tu entorno:** Instala Azure CLI, Git y Bicep siguiendo [**00 · Preparación del entorno**](./00-getting-started/environment-setup.md).
-2. **Organiza tu calendario:** Revisa el [**Plan de estudio de 28 días**](./00-getting-started/study-plan.md) y el [**Plan de 24 mapas mentales**](./00-getting-started/mapas-mentales.md).
+2. **Organiza tu calendario:** Revisa el [**Plan de estudio de 28 días**](./00-getting-started/study-plan.md) y el [**Calendario de mapas mentales**](./00-getting-started/mapas-mentales.md).
 3. **Estudia módulo por módulo:** Lee la explicación paso a paso de cada módulo (`01` → `05`), haz su laboratorio y valida con su quiz.
 4. **Repasa con los [mapas mentales](#mapas-mentales)**. Elige una rama, intenta explicarla sin mirar y comprueba tu respuesta con el caso del día.
+
+**[Practicar con PowerShell 7 y Bicep](./practicas-az/README.md)** · Siete escenarios adicionales con un modo local para predecir el resultado y una guía para comprobarlo en Azure. Prueba primero [dos reglas que coinciden con el mismo flujo](./practicas-az/nsg.md).
 
 ---
 
@@ -121,19 +123,21 @@ flowchart LR
 
 <br>
 
-Abre uno de los **5 resúmenes** o elige el día para ver uno de los **24 mapas por tema**. Cada SVG incluye una tabla comparativa y un consejo para el examen. Puedes ampliar los mapas y consultarlos sin conexión con una copia local del repositorio.
+**[Estudiar con las diapositivas M1–M10 y M12](./00-getting-started/temario.md)** · Consulta las páginas de cada PDF, los temas que ya estaban cubiertos y las ampliaciones para el examen.
 
-Cada mapa tiene **dos preguntas de opción múltiple**. Abre el [índice de los 58 casos](./07-practice-exams/README.md#preguntas-por-mapa) para ir directamente a cualquier tema. Elige una respuesta y despliega la solución para ver por qué cada alternativa encaja o falla. Son ejercicios originales basados en Microsoft Learn.
+Hay **40 mapas mentales** en total. Son 5 resúmenes, 24 mapas diarios y 11 mapas nuevos, uno por presentación. Cada SVG incluye una tabla comparativa y un consejo para el examen. Puedes ampliar los mapas y consultarlos sin conexión con una copia local del repositorio.
 
-Si abres el archivo SVG directamente en el navegador, usa **Caso 1** y **Caso 2** al pie del mapa. Para practicar en GitHub o en un visor de imágenes estáticas, usa los enlaces de la última columna.
+Cada mapa tiene **dos preguntas de opción múltiple**. Abre el [índice de los 80 casos](./07-practice-exams/README.md#preguntas-por-mapa) para ir directamente a cualquier tema. Elige una respuesta y despliega la solución para ver por qué cada alternativa encaja o falla. Son ejercicios originales basados en Microsoft Learn.
 
-| Mapa del módulo | Mapas por día | Casos y fuentes de Microsoft Learn |
-| --- | --- | --- |
-| [01 · Identidad y gobernanza](./assets/mapas/modulo-01.svg) | [1](./assets/mapas/dia-01.svg) · [2](./assets/mapas/dia-02.svg) · [3](./assets/mapas/dia-03.svg) | [Resumen](./01-identity-and-governance/README.md#preguntas-az-104-del-módulo-01) · [Por tema](./01-identity-and-governance/mapas.md) |
-| [02 · Almacenamiento](./assets/mapas/modulo-02.svg) | [4](./assets/mapas/dia-04.svg) · [5](./assets/mapas/dia-05.svg) · [6](./assets/mapas/dia-06.svg) | [Resumen](./02-storage/README.md#preguntas-az-104-del-módulo-02) · [Por tema](./02-storage/mapas.md) |
-| [03 · Cómputo](./assets/mapas/modulo-03.svg) | [15](./assets/mapas/dia-15.svg) · [16](./assets/mapas/dia-16.svg) · [17](./assets/mapas/dia-17.svg) · [18](./assets/mapas/dia-18.svg) · [19](./assets/mapas/dia-19.svg) · [20](./assets/mapas/dia-20.svg) | [Resumen](./03-compute/README.md#preguntas-az-104-del-módulo-03) · [Por tema](./03-compute/mapas.md) |
-| [04 · Redes virtuales](./assets/mapas/modulo-04.svg) | [8](./assets/mapas/dia-08.svg) · [9](./assets/mapas/dia-09.svg) · [10](./assets/mapas/dia-10.svg) · [11](./assets/mapas/dia-11.svg) · [12](./assets/mapas/dia-12.svg) · [13](./assets/mapas/dia-13.svg) · [14](./assets/mapas/dia-14.svg) | [Resumen](./04-virtual-networking/README.md#preguntas-az-104-del-módulo-04) · [Por tema](./04-virtual-networking/mapas.md) |
-| [05 · Monitorización y respaldo](./assets/mapas/modulo-05.svg) | [22](./assets/mapas/dia-22.svg) · [23](./assets/mapas/dia-23.svg) · [24](./assets/mapas/dia-24.svg) · [25](./assets/mapas/dia-25.svg) · [26](./assets/mapas/dia-26.svg) | [Resumen](./05-monitoring-and-backup/README.md#preguntas-az-104-del-módulo-05) · [Por tema](./05-monitoring-and-backup/mapas.md) |
+Si abres el archivo SVG directamente en el navegador, usa **Caso 1** y **Caso 2** al pie del mapa. Para practicar en GitHub o en un visor de imágenes estáticas, abre la ficha del PDF o los casos de la última columna.
+
+| Mapa del módulo | Mapas por día | Fichas por PDF | Casos y fuentes de Microsoft Learn |
+| --- | --- | --- | --- |
+| [01 · Identidad y gobernanza](./assets/mapas/modulo-01.svg) | [1](./assets/mapas/dia-01.svg) · [2](./assets/mapas/dia-02.svg) · [3](./assets/mapas/dia-03.svg) | [M1](./01-identity-and-governance/temario.md#m1) · [M2](./01-identity-and-governance/temario.md#m2) | [Resumen](./01-identity-and-governance/README.md#preguntas-az-104-del-módulo-01) · [Por tema](./01-identity-and-governance/mapas.md) |
+| [02 · Almacenamiento](./assets/mapas/modulo-02.svg) | [4](./assets/mapas/dia-04.svg) · [5](./assets/mapas/dia-05.svg) · [6](./assets/mapas/dia-06.svg) | [M7](./02-storage/temario.md#m7) | [Resumen](./02-storage/README.md#preguntas-az-104-del-módulo-02) · [Por tema](./02-storage/mapas.md) |
+| [03 · Cómputo](./assets/mapas/modulo-03.svg) | [15](./assets/mapas/dia-15.svg) · [16](./assets/mapas/dia-16.svg) · [17](./assets/mapas/dia-17.svg) · [18](./assets/mapas/dia-18.svg) · [19](./assets/mapas/dia-19.svg) · [20](./assets/mapas/dia-20.svg) | [M3](./03-compute/temario.md#m3) · [M8](./03-compute/temario.md#m8) · [M9](./03-compute/temario.md#m9) | [Resumen](./03-compute/README.md#preguntas-az-104-del-módulo-03) · [Por tema](./03-compute/mapas.md) |
+| [04 · Redes virtuales](./assets/mapas/modulo-04.svg) | [8](./assets/mapas/dia-08.svg) · [9](./assets/mapas/dia-09.svg) · [10](./assets/mapas/dia-10.svg) · [11](./assets/mapas/dia-11.svg) · [12](./assets/mapas/dia-12.svg) · [13](./assets/mapas/dia-13.svg) · [14](./assets/mapas/dia-14.svg) | [M4](./04-virtual-networking/temario.md#m4) · [M5](./04-virtual-networking/temario.md#m5) · [M6](./04-virtual-networking/temario.md#m6) | [Resumen](./04-virtual-networking/README.md#preguntas-az-104-del-módulo-04) · [Por tema](./04-virtual-networking/mapas.md) |
+| [05 · Monitorización y respaldo](./assets/mapas/modulo-05.svg) | [22](./assets/mapas/dia-22.svg) · [23](./assets/mapas/dia-23.svg) · [24](./assets/mapas/dia-24.svg) · [25](./assets/mapas/dia-25.svg) · [26](./assets/mapas/dia-26.svg) | [M10](./05-monitoring-and-backup/temario.md#m10) · [M12](./05-monitoring-and-backup/temario.md#m12) | [Resumen](./05-monitoring-and-backup/README.md#preguntas-az-104-del-módulo-05) · [Por tema](./05-monitoring-and-backup/mapas.md) |
 
 [Ver los temas en el calendario de 28 días](./00-getting-started/mapas-mentales.md#calendario)
 

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
+<title id="titulo">AZ-104 · TEMARIO M1 · Dispositivos</title>
+<desc id="resumen">Directorio — Usuarios y grupos · Invitados B2B. Dispositivos — Registrado o unido · Unión híbrida con AD DS. Altas — Plantilla CSV · Revisar errores por fila. Acceso — Métodos de SSPR · Licencia y pertenencia. Estado · Inicio de sesión habitual · Escenario. Registrado · Cuenta local o personal · Equipo personal con acceso al trabajo. Unido a Entra ID · Cuenta de la organización · Equipo administrado desde la nube. Unido híbrido · Cuenta del dominio AD DS · Dominio local e identidad en Entra ID. Distingue registrar un dispositivo de inscribirlo en una herramienta de administración. Comprueba también qué cuenta inicia Windows.</desc>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
+<g>
+<path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
+<path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="114" r="4" fill="#205abb"/>
+<text x="154" y="88" font-size="23" font-weight="500" fill="#162e4b">Usuarios y grupos</text>
+<path d="M 327 166 C 292 166, 324 286, 252 286 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="286" r="4" fill="#205abb"/>
+<text x="154" y="260" font-size="23" font-weight="500" fill="#162e4b">Invitados B2B</text>
+<rect x="240" y="133" width="234" height="66" rx="33" fill="#e5efff" stroke="#205abb" stroke-width="2"/>
+<text x="357" y="173" font-size="22" font-weight="700" fill="#205abb">Directorio</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 166, 963 166" fill="none" stroke="#00776c" stroke-width="9"/>
+<path d="M 993 166 C 1028 166, 996 114, 1068 114 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="114" r="4" fill="#00776c"/>
+<text x="1166" y="88" font-size="23" font-weight="500" fill="#162e4b">Registrado o unido</text>
+<path d="M 993 166 C 1028 166, 996 286, 1068 286 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="286" r="4" fill="#00776c"/>
+<text x="1166" y="247" font-size="23" font-weight="500" fill="#162e4b">Unión híbrida</text>
+<text x="1166" y="273" font-size="23" font-weight="500" fill="#162e4b">con AD DS</text>
+<rect x="846" y="133" width="234" height="66" rx="33" fill="#d9f6ef" stroke="#00776c" stroke-width="2"/>
+<text x="963" y="173" font-size="22" font-weight="700" fill="#00776c">Dispositivos</text>
+</g>
+<g>
+<path d="M 660 310 C 505 310, 516 454, 357 454" fill="none" stroke="#7040b5" stroke-width="9"/>
+<path d="M 327 454 C 292 454, 324 402, 252 402 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="402" r="4" fill="#7040b5"/>
+<text x="154" y="376" font-size="23" font-weight="500" fill="#162e4b">Plantilla CSV</text>
+<path d="M 327 454 C 292 454, 324 574, 252 574 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="574" r="4" fill="#7040b5"/>
+<text x="154" y="535" font-size="23" font-weight="500" fill="#162e4b">Revisar errores</text>
+<text x="154" y="561" font-size="23" font-weight="500" fill="#162e4b">por fila</text>
+<rect x="240" y="421" width="234" height="66" rx="33" fill="#f0e8ff" stroke="#7040b5" stroke-width="2"/>
+<text x="357" y="461" font-size="22" font-weight="700" fill="#7040b5">Altas</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 454, 963 454" fill="none" stroke="#aa440d" stroke-width="9"/>
+<path d="M 993 454 C 1028 454, 996 402, 1068 402 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="402" r="4" fill="#aa440d"/>
+<text x="1166" y="376" font-size="23" font-weight="500" fill="#162e4b">Métodos de SSPR</text>
+<path d="M 993 454 C 1028 454, 996 574, 1068 574 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="574" r="4" fill="#aa440d"/>
+<text x="1166" y="535" font-size="23" font-weight="500" fill="#162e4b">Licencia y</text>
+<text x="1166" y="561" font-size="23" font-weight="500" fill="#162e4b">pertenencia</text>
+<rect x="846" y="421" width="234" height="66" rx="33" fill="#ffeddb" stroke="#aa440d" stroke-width="2"/>
+<text x="963" y="461" font-size="22" font-weight="700" fill="#aa440d">Acceso</text>
+</g>
+<circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
+<text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
+<path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
+<text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Dispositivos</text>
+<text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">TEMARIO M1</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Estado</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Inicio de sesión habitual</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Escenario</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Registrado</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Cuenta local o personal</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Equipo personal con acceso al trabajo</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Unido a Entra ID</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Cuenta de la organización</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Equipo administrado desde la nube</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Unido híbrido</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Cuenta del dominio AD DS</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Dominio local e identidad en Entra ID</text>
+<rect x="40" y="814" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 832 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="868" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="856" font-size="22" font-weight="500" fill="#0c4746">Distingue registrar un dispositivo de inscribirlo en una herramienta</text>
+<text x="270" y="881" font-size="22" font-weight="500" fill="#0c4746">de administración. Comprueba también qué cuenta inicia Windows.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M1 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Equipos de una fábrica</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Los PC deben conservar la unión a AD DS y las directivas de grupo locales. También</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">necesitan identidad de dispositivo en Microsoft Entra. ¿Qué estado corresponde?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">Solo unidos a Entra ID</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">Unidos de forma híbrida</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">Solo registrados como equipos personales</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Usuarios invitados B2B</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="530" font-size="21" fill="#006455">Mantienen la unión a AD DS y se registran como dispositivos en Entra ID.</text>
+<rect x="44" y="554" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="585" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="583" font-size="21" fill="#19395e">El requisito incluye conservar la unión al dominio local.</text>
+<rect x="44" y="607" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="638" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="636" font-size="21" fill="#19395e">El registro personal no representa la unión al dominio exigida.</text>
+<rect x="44" y="660" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="691" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="689" font-size="21" fill="#19395e">B2B administra la colaboración de usuarios, no la unión de los PC.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/entra/identity/devices/overview" target="_blank" rel="noopener"><title>Identidades de dispositivo</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/entra/identity/devices/concept-directory-join" target="_blank" rel="noopener"><title>Unión a Entra</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/entra/identity/devices/concept-hybrid-join" target="_blank" rel="noopener"><title>Unión híbrida</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M1 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Incorporación de empleados</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Debes crear 150 cuentas internas nuevas en el portal de Entra desde una lista y detectar</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">errores por fila. ¿Qué procedimiento eliges?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">Crear un grupo dinámico</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">Invitar en bloque a usuarios B2B</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">Descargar los miembros actuales de un grupo</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Usar la plantilla CSV de creación masiva, validar e importar</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · D</text>
+<a href="#caso-2"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">D.</text>
+<text x="117" y="530" font-size="21" fill="#006455">Crea usuarios a partir de los datos requeridos y permite revisar los resultados de la operación.</text>
+<rect x="44" y="554" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="585" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="583" font-size="21" fill="#19395e">La regla selecciona objetos ya existentes y no crea cuentas.</text>
+<rect x="44" y="607" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="638" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="636" font-size="21" fill="#19395e">Generaría invitaciones externas y la solicitud es de cuentas internas.</text>
+<rect x="44" y="660" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="691" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="689" font-size="21" fill="#19395e">Exporta objetos existentes sin crear los nuevos.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/entra/identity/users/users-bulk-add" target="_blank" rel="noopener"><title>Altas masivas</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/entra/identity/users/groups-dynamic-membership" target="_blank" rel="noopener"><title>Grupos dinámicos</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/entra/external-id/user-properties" target="_blank" rel="noopener"><title>Usuarios B2B</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
+</g>
+</g>
+</svg>

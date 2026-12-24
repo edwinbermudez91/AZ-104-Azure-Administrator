@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1084" viewBox="0 0 1320 1084" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
+<title id="titulo">AZ-104 · TEMARIO M7 · Azure Storage</title>
+<desc id="resumen">Cuenta — Tipo y redundancia · Extremo de cada servicio. Datos — Blob y Files · Queue y Table. Acceso — Firewall de la cuenta · Rol de datos o SAS. Protección — Rotación de claves · Cifrado en reposo. Servicio · Unidad de datos · Ejemplo. Blob · Objeto en un contenedor · Fotos e informes archivados. Files · Archivo en un recurso compartido · Aplicación con ruta SMB. Queue · Mensaje en una cola · Trabajo pendiente de procesar. Table · Entidad con claves de partición y fila · Catálogo de dispositivos por región. Antes de cambiar permisos, comprueba el servicio del extremo, la hora UTC, la IP de origen y la operación que permite la SAS.</desc>
+<rect width="1320" height="1084" rx="24" fill="#fbfcff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
+<g>
+<path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
+<path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="114" r="4" fill="#205abb"/>
+<text x="154" y="88" font-size="23" font-weight="500" fill="#162e4b">Tipo y redundancia</text>
+<path d="M 327 166 C 292 166, 324 286, 252 286 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="286" r="4" fill="#205abb"/>
+<text x="154" y="247" font-size="23" font-weight="500" fill="#162e4b">Extremo de</text>
+<text x="154" y="273" font-size="23" font-weight="500" fill="#162e4b">cada servicio</text>
+<rect x="240" y="133" width="234" height="66" rx="33" fill="#e5efff" stroke="#205abb" stroke-width="2"/>
+<text x="357" y="173" font-size="22" font-weight="700" fill="#205abb">Cuenta</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 166, 963 166" fill="none" stroke="#00776c" stroke-width="9"/>
+<path d="M 993 166 C 1028 166, 996 114, 1068 114 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="114" r="4" fill="#00776c"/>
+<text x="1166" y="88" font-size="23" font-weight="500" fill="#162e4b">Blob y Files</text>
+<path d="M 993 166 C 1028 166, 996 286, 1068 286 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="286" r="4" fill="#00776c"/>
+<text x="1166" y="260" font-size="23" font-weight="500" fill="#162e4b">Queue y Table</text>
+<rect x="846" y="133" width="234" height="66" rx="33" fill="#d9f6ef" stroke="#00776c" stroke-width="2"/>
+<text x="963" y="173" font-size="22" font-weight="700" fill="#00776c">Datos</text>
+</g>
+<g>
+<path d="M 660 310 C 505 310, 516 454, 357 454" fill="none" stroke="#7040b5" stroke-width="9"/>
+<path d="M 327 454 C 292 454, 324 402, 252 402 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="402" r="4" fill="#7040b5"/>
+<text x="154" y="376" font-size="23" font-weight="500" fill="#162e4b">Firewall de la cuenta</text>
+<path d="M 327 454 C 292 454, 324 574, 252 574 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="574" r="4" fill="#7040b5"/>
+<text x="154" y="548" font-size="23" font-weight="500" fill="#162e4b">Rol de datos o SAS</text>
+<rect x="240" y="421" width="234" height="66" rx="33" fill="#f0e8ff" stroke="#7040b5" stroke-width="2"/>
+<text x="357" y="461" font-size="22" font-weight="700" fill="#7040b5">Acceso</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 454, 963 454" fill="none" stroke="#aa440d" stroke-width="9"/>
+<path d="M 993 454 C 1028 454, 996 402, 1068 402 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="402" r="4" fill="#aa440d"/>
+<text x="1166" y="376" font-size="23" font-weight="500" fill="#162e4b">Rotación de claves</text>
+<path d="M 993 454 C 1028 454, 996 574, 1068 574 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="574" r="4" fill="#aa440d"/>
+<text x="1166" y="548" font-size="23" font-weight="500" fill="#162e4b">Cifrado en reposo</text>
+<rect x="846" y="421" width="234" height="66" rx="33" fill="#ffeddb" stroke="#aa440d" stroke-width="2"/>
+<text x="963" y="461" font-size="22" font-weight="700" fill="#aa440d">Protección</text>
+</g>
+<circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
+<text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
+<path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
+<text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Azure Storage</text>
+<text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">TEMARIO M7</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Servicio</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Unidad de datos</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Ejemplo</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">Blob</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Objeto en un contenedor</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Fotos e informes archivados</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">Files</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Archivo en un recurso compartido</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Aplicación con ruta SMB</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">Queue</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Mensaje en una cola</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Trabajo pendiente de procesar</text>
+<rect x="40" y="798" width="1240" height="68" fill="#ffffff"/>
+<text x="62" y="839" font-size="22" font-weight="700" fill="#164b92">Table</text>
+<text x="374" y="827" font-size="22" font-weight="500" fill="#162e4b">Entidad con claves</text>
+<text x="374" y="852" font-size="22" font-weight="500" fill="#162e4b">de partición y fila</text>
+<text x="794" y="839" font-size="22" font-weight="500" fill="#162e4b">Catálogo de dispositivos por región</text>
+<rect x="40" y="882" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 900 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="936" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="924" font-size="22" font-weight="500" fill="#0c4746">Antes de cambiar permisos, comprueba el servicio del extremo,</text>
+<text x="270" y="949" font-size="22" font-weight="500" fill="#0c4746">la hora UTC, la IP de origen y la operación que permite la SAS.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M7 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Procesamiento asíncrono</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una API guarda imágenes en Blob. Varios procesos deben recoger de forma asíncrona</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">mensajes pequeños con el identificador de cada imagen pendiente. ¿Qué servicio de la</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">misma cuenta de uso general v2 eliges?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Azure Files</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Queue Storage</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Table Storage</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Otro contenedor Blob</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Permite encolar un identificador y que un consumidor recupere el mensaje para trabajar.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Ofrece archivos compartidos sin las operaciones de recepción de mensajes de una cola.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Almacena entidades por claves y exigiría implementar la lógica de cola.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Almacena objetos, pero por sí solo no ofrece una cola de trabajo.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-introduction" target="_blank" rel="noopener"><title>Servicios de Storage</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M7 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Una descarga funciona y la carga falla</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una SAS de cuenta válida para objetos Blob incluye ss=b, srt=o, sp=r y spr=https. El</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">cliente lee por HTTPS dentro del plazo permitido. ¿Por qué no puede cargar un blob nuevo</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">mediante Put Blob?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">El permiso solo autoriza lectura</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">El protocolo excluye HTTPS</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">El servicio seleccionado es Files</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">La SAS solo cubre contenedores</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Para crear el blob se necesita un permiso que habilite la creación o escritura.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">spr=https permite precisamente el protocolo que está usando.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">ss=b selecciona Blob. Files se identifica mediante f.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">srt=o corresponde al tipo objeto, al que pertenece el blob.</text>
+<text x="53" y="967" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/en-us/rest/api/storageservices/create-account-sas" target="_blank" rel="noopener"><title>Campos de una SAS de cuenta</title><text x="251" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/storage/common/storage-sas-overview" target="_blank" rel="noopener"><title>Tipos de SAS</title><text x="391" y="967" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1041" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1006" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1006" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1041" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
+</g>
+</g>
+</svg>

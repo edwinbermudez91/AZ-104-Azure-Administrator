@@ -10,6 +10,8 @@ Cada día incluye un caso guiado y dos preguntas originales de práctica. Intent
 
 ## Día 15
 
+**Repaso con las diapositivas** · [M8 · Tamaño, acceso y escalado de VM](temario.md#m8)
+
 ### Componentes y traslado de una VM
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-15)
@@ -125,6 +127,8 @@ Microsoft Learn · [Discos administrados](https://learn.microsoft.com/es-es/azur
 </details>
 
 ## Día 16
+
+**Repaso con las diapositivas** · [M8 · Tamaño, acceso y escalado de VM](temario.md#m8)
 
 ### Disponibilidad y conjuntos de escalado
 
@@ -242,6 +246,8 @@ Microsoft Learn · [Disponibilidad de VM](https://learn.microsoft.com/es-es/azur
 
 ## Día 17
 
+**Repaso con las diapositivas** · [M3 · Herramientas y plantillas de Azure](temario.md#m3)
+
 ### Plantillas ARM y Bicep
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-17)
@@ -356,6 +362,8 @@ Microsoft Learn · [Descompilar a Bicep](https://learn.microsoft.com/es-es/azure
 </details>
 
 ## Día 18
+
+**Repaso con las diapositivas** · [M9 · App Service y contenedores](temario.md#m9)
 
 ### Plan de App Service y escalado
 
@@ -472,6 +480,8 @@ Microsoft Learn · [Planes de App Service](https://learn.microsoft.com/es-es/azu
 
 ## Día 19
 
+**Repaso con las diapositivas** · [M9 · App Service y contenedores](temario.md#m9)
+
 ### Ranuras de implementación
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-19)
@@ -584,6 +594,8 @@ Microsoft Learn · [Intercambio de ranuras](https://learn.microsoft.com/es-es/az
 </details>
 
 ## Día 20
+
+**Repaso con las diapositivas** · [M9 · App Service y contenedores](temario.md#m9)
 
 ### Registro y ejecución de contenedores
 

@@ -1,0 +1,21 @@
+#cloud-config
+write_files:
+  - path: /etc/systemd/system/aula-web.service
+    content: |
+      [Unit]
+      Description=Página de prueba del laboratorio
+      After=network.target
+      [Service]
+      User=www-data
+      WorkingDirectory=/srv/aula
+      ExecStart=/usr/bin/python3 -m http.server 80
+      AmbientCapabilities=CAP_NET_BIND_SERVICE
+      NoNewPrivileges=true
+      Restart=on-failure
+      [Install]
+      WantedBy=multi-user.target
+runcmd:
+  - mkdir -p /srv/aula/ventas /srv/aula/ayuda
+  - for dir in /srv/aula /srv/aula/ventas /srv/aula/ayuda; do hostname > "$dir/index.html"; done
+  - systemctl daemon-reload
+  - systemctl enable --now aula-web.service

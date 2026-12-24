@@ -10,6 +10,8 @@ Cada día incluye un caso guiado y dos preguntas originales de práctica. Intent
 
 ## Día 22
 
+**Repaso con las diapositivas** · [M12 · Recopilación, consultas y alertas](temario.md#m12)
+
 ### Métricas, actividad y registros
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-22)
@@ -126,6 +128,8 @@ Microsoft Learn · [Registros de Blob](https://learn.microsoft.com/es-es/azure/s
 </details>
 
 ## Día 23
+
+**Repaso con las diapositivas** · [M12 · Recopilación, consultas y alertas](temario.md#m12)
 
 ### Consultas KQL en Log Analytics
 
@@ -249,6 +253,8 @@ Microsoft Learn · [Operadores de consulta](https://learn.microsoft.com/es-es/az
 
 ## Día 24
 
+**Repaso con las diapositivas** · [M12 · Recopilación, consultas y alertas](temario.md#m12)
+
 ### Alertas y grupos de acciones
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-24)
@@ -363,6 +369,8 @@ Microsoft Learn · [Alertas de métricas](https://learn.microsoft.com/es-es/azur
 </details>
 
 ## Día 25
+
+**Repaso con las diapositivas** · [M10 · Copias de seguridad y recuperación](temario.md#m10)
 
 ### Azure Backup y restauración
 
@@ -479,6 +487,8 @@ Microsoft Learn · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup
 </details>
 
 ## Día 26
+
+**Repaso con las diapositivas** · [M10 · Copias de seguridad y recuperación](temario.md#m10)
 
 ### Azure Site Recovery y continuidad
 

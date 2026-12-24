@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1160" viewBox="0 0 1320 1160" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
+<title id="titulo">AZ-104 · TEMARIO M12 · Azure Monitor</title>
+<desc id="resumen">Plataforma — Métricas por recurso · Actividad y diagnóstico. Sistema invitado — Agente AMA · Regla DCR y destino. Consulta — Área de Log Analytics · Tabla y filtro de tiempo. Alerta — Señal y condición · Grupo de acciones. Pregunta · Tabla en Log Analytics · Requisito de recopilación. ¿Quién cambió la VM? · AzureActivity · Exportar actividad de la suscripción. ¿Informa el agente? · Heartbeat · Agente conectado al área. ¿Qué registró Windows? · Event · DCR de eventos de Windows. ¿Qué registró Linux? · Syslog · DCR con origen y gravedad. ¿Qué URL se pidió? · AppServiceHTTPLogs · Diagnóstico HTTP de App Service. ¿Hay presión de CPU? · Perf · Contadores enviados al área. Si ves Heartbeat pero falta un evento, revisa la asociación de la DCR, los filtros de origen, el destino y el intervalo de consulta.</desc>
+<rect width="1320" height="1160" rx="24" fill="#fbfcff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
+<g>
+<path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
+<path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="114" r="4" fill="#205abb"/>
+<text x="154" y="88" font-size="23" font-weight="500" fill="#162e4b">Métricas por recurso</text>
+<path d="M 327 166 C 292 166, 324 286, 252 286 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="286" r="4" fill="#205abb"/>
+<text x="154" y="247" font-size="23" font-weight="500" fill="#162e4b">Actividad y</text>
+<text x="154" y="273" font-size="23" font-weight="500" fill="#162e4b">diagnóstico</text>
+<rect x="240" y="133" width="234" height="66" rx="33" fill="#e5efff" stroke="#205abb" stroke-width="2"/>
+<text x="357" y="173" font-size="22" font-weight="700" fill="#205abb">Plataforma</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 166, 963 166" fill="none" stroke="#00776c" stroke-width="9"/>
+<path d="M 993 166 C 1028 166, 996 114, 1068 114 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="114" r="4" fill="#00776c"/>
+<text x="1166" y="88" font-size="23" font-weight="500" fill="#162e4b">Agente AMA</text>
+<path d="M 993 166 C 1028 166, 996 286, 1068 286 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="286" r="4" fill="#00776c"/>
+<text x="1166" y="260" font-size="23" font-weight="500" fill="#162e4b">Regla DCR y destino</text>
+<rect x="846" y="133" width="234" height="66" rx="33" fill="#d9f6ef" stroke="#00776c" stroke-width="2"/>
+<text x="963" y="173" font-size="22" font-weight="700" fill="#00776c">Sistema invitado</text>
+</g>
+<g>
+<path d="M 660 310 C 505 310, 516 454, 357 454" fill="none" stroke="#7040b5" stroke-width="9"/>
+<path d="M 327 454 C 292 454, 324 402, 252 402 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="402" r="4" fill="#7040b5"/>
+<text x="154" y="376" font-size="23" font-weight="500" fill="#162e4b">Área de Log Analytics</text>
+<path d="M 327 454 C 292 454, 324 574, 252 574 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="574" r="4" fill="#7040b5"/>
+<text x="154" y="535" font-size="23" font-weight="500" fill="#162e4b">Tabla y filtro</text>
+<text x="154" y="561" font-size="23" font-weight="500" fill="#162e4b">de tiempo</text>
+<rect x="240" y="421" width="234" height="66" rx="33" fill="#f0e8ff" stroke="#7040b5" stroke-width="2"/>
+<text x="357" y="461" font-size="22" font-weight="700" fill="#7040b5">Consulta</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 454, 963 454" fill="none" stroke="#aa440d" stroke-width="9"/>
+<path d="M 993 454 C 1028 454, 996 402, 1068 402 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="402" r="4" fill="#aa440d"/>
+<text x="1166" y="376" font-size="23" font-weight="500" fill="#162e4b">Señal y condición</text>
+<path d="M 993 454 C 1028 454, 996 574, 1068 574 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="574" r="4" fill="#aa440d"/>
+<text x="1166" y="548" font-size="23" font-weight="500" fill="#162e4b">Grupo de acciones</text>
+<rect x="846" y="421" width="234" height="66" rx="33" fill="#ffeddb" stroke="#aa440d" stroke-width="2"/>
+<text x="963" y="461" font-size="22" font-weight="700" fill="#aa440d">Alerta</text>
+</g>
+<circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
+<text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
+<path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
+<text x="660" y="321" font-size="29" font-weight="700" fill="#ffffff">Azure Monitor</text>
+<text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">TEMARIO M12</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Pregunta</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Tabla en Log Analytics</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Requisito de recopilación</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">¿Quién cambió la VM?</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">AzureActivity</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Exportar actividad de la suscripción</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">¿Informa el agente?</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Heartbeat</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Agente conectado al área</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">¿Qué registró Windows?</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Event</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">DCR de eventos de Windows</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">¿Qué registró Linux?</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Syslog</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">DCR con origen y gravedad</text>
+<rect x="40" y="846" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="877" font-size="22" font-weight="700" fill="#164b92">¿Qué URL se pidió?</text>
+<text x="374" y="877" font-size="22" font-weight="500" fill="#162e4b">AppServiceHTTPLogs</text>
+<text x="794" y="877" font-size="22" font-weight="500" fill="#162e4b">Diagnóstico HTTP de App Service</text>
+<rect x="40" y="894" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="925" font-size="22" font-weight="700" fill="#164b92">¿Hay presión de CPU?</text>
+<text x="374" y="925" font-size="22" font-weight="500" fill="#162e4b">Perf</text>
+<text x="794" y="925" font-size="22" font-weight="500" fill="#162e4b">Contadores enviados al área</text>
+<rect x="40" y="958" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 976 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="1012" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="1000" font-size="22" font-weight="500" fill="#0c4746">Si ves Heartbeat pero falta un evento, revisa la asociación de la</text>
+<text x="270" y="1025" font-size="22" font-weight="500" fill="#0c4746">DCR, los filtros de origen, el destino y el intervalo de consulta.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M12 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Hay señal del agente pero faltan eventos</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">La VM Windows aparece en Heartbeat. Su única DCR recoge contadores de CPU. El registro</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">local System contiene errores recientes que deben consultarse en Event. ¿Qué cambio</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">permite recoger los próximos errores?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">Ampliar la ventana de la consulta a siete días</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">Agregar a la DCR los errores de System y enviarlos al área consultada</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Exportar el registro de actividad de la suscripción</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Crear una alerta sobre Heartbeat</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · B</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">B.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Selecciona el canal, el nivel y el destino necesarios para los eventos posteriores.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Consultar más tiempo no incorpora una fuente que falta.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Recoge operaciones de Azure y no los errores locales de Windows.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Detecta cambios en la comunicación del agente sin recopilar eventos del sistema.</text>
+<text x="53" y="1043" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/agents/azure-monitor-agent-overview" target="_blank" rel="noopener"><title>Azure Monitor Agent</title><text x="251" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/data-collection/data-collection-rule-overview" target="_blank" rel="noopener"><title>Reglas de recopilación</title><text x="391" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/agents/data-collection-windows-events" target="_blank" rel="noopener"><title>Eventos de Windows</title><text x="531" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/reference/tables/event" target="_blank" rel="noopener"><title>Event</title><text x="671" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 4</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/reference/tables/heartbeat" target="_blank" rel="noopener"><title>Heartbeat</title><text x="811" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 5</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M12 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Incidencia del proveedor</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una suscripción debe avisar cuando Microsoft publique un incidente de servicio que</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">afecte a una región utilizada por la empresa. ¿Qué categoría del registro de actividad</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">corresponde a esta señal?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">ServiceHealth</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">ResourceHealth</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">Administrative</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">Policy</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-2"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Incluye avisos de incidentes del servicio de Azure que pueden afectar a la suscripción.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Describe el estado de recursos individuales y sus cambios de disponibilidad.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Registra operaciones de administración, como crear o modificar recursos.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Se relaciona con la evaluación de directivas sobre los recursos.</text>
+<text x="53" y="1043" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/platform/activity-log-schema" target="_blank" rel="noopener"><title>Categorías de actividad</title><text x="251" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/platform/activity-log" target="_blank" rel="noopener"><title>Registro de actividad</title><text x="391" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-monitor/alerts/alerts-overview" target="_blank" rel="noopener"><title>Alertas</title><text x="531" y="1043" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1117" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1082" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1117" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1082" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1117" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1082" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1117" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
+</g>
+</g>
+</svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1080" viewBox="0 0 1320 1080" role="group" lang="es" aria-labelledby="titulo" aria-describedby="resumen">
+<title id="titulo">AZ-104 · TEMARIO M3 · Plantillas ARM</title>
+<desc id="resumen">Herramientas — Portal y Cloud Shell · CLI y PowerShell. Contexto — Inquilino y suscripción · Ámbito de implementación. Plantilla — Entradas y variables · Recursos y salidas. Bicep — Módulos y referencias · Vista previa con what-if. Sección ARM · Función · Ejemplo. parameters · Recibe valores externos · Región de cada entorno. variables · Calcula valores internos · Nombre con prefijo del proyecto. resources · Describe lo que se implementa · Red virtual y subredes. outputs · Devuelve resultados · Identificador de la red creada. La salida publica un resultado del despliegue. Para reutilizar la plantilla entre entornos, cambia las entradas y evita secretos en las salidas.</desc>
+<rect width="1320" height="1080" rx="24" fill="#fbfcff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<style>
+  .vista:target ~ #mapa,
+  #respuesta-1:target ~ .caso-1 .abrir,
+  #respuesta-2:target ~ .caso-2 .abrir {display:none}
+  #caso-1:target ~ .caso-1, #respuesta-1:target ~ .caso-1,
+  #caso-2:target ~ .caso-2, #respuesta-2:target ~ .caso-2,
+  #respuesta-1:target ~ .solucion-1, #respuesta-2:target ~ .solucion-2 {display:inline}
+  a:hover rect, a:focus rect {stroke:#17827a;stroke-width:4}
+  a:hover text, a:focus text {text-decoration:underline}
+</style>
+<g id="caso-1" class="vista"/><g id="respuesta-1" class="vista"/>
+<g id="caso-2" class="vista"/><g id="respuesta-2" class="vista"/>
+<g id="mapa">
+<g>
+<path d="M 660 310 C 505 310, 516 166, 357 166" fill="none" stroke="#205abb" stroke-width="9"/>
+<path d="M 327 166 C 292 166, 324 114, 252 114 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="114" r="4" fill="#205abb"/>
+<text x="154" y="88" font-size="23" font-weight="500" fill="#162e4b">Portal y Cloud Shell</text>
+<path d="M 327 166 C 292 166, 324 286, 252 286 H 46" fill="none" stroke="#205abb" stroke-width="3"/>
+<circle cx="46" cy="286" r="4" fill="#205abb"/>
+<text x="154" y="260" font-size="23" font-weight="500" fill="#162e4b">CLI y PowerShell</text>
+<rect x="240" y="133" width="234" height="66" rx="33" fill="#e5efff" stroke="#205abb" stroke-width="2"/>
+<text x="357" y="173" font-size="22" font-weight="700" fill="#205abb">Herramientas</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 166, 963 166" fill="none" stroke="#00776c" stroke-width="9"/>
+<path d="M 993 166 C 1028 166, 996 114, 1068 114 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="114" r="4" fill="#00776c"/>
+<text x="1166" y="75" font-size="23" font-weight="500" fill="#162e4b">Inquilino y</text>
+<text x="1166" y="101" font-size="23" font-weight="500" fill="#162e4b">suscripción</text>
+<path d="M 993 166 C 1028 166, 996 286, 1068 286 H 1274" fill="none" stroke="#00776c" stroke-width="3"/>
+<circle cx="1274" cy="286" r="4" fill="#00776c"/>
+<text x="1166" y="247" font-size="23" font-weight="500" fill="#162e4b">Ámbito de</text>
+<text x="1166" y="273" font-size="23" font-weight="500" fill="#162e4b">implementación</text>
+<rect x="846" y="133" width="234" height="66" rx="33" fill="#d9f6ef" stroke="#00776c" stroke-width="2"/>
+<text x="963" y="173" font-size="22" font-weight="700" fill="#00776c">Contexto</text>
+</g>
+<g>
+<path d="M 660 310 C 505 310, 516 454, 357 454" fill="none" stroke="#7040b5" stroke-width="9"/>
+<path d="M 327 454 C 292 454, 324 402, 252 402 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="402" r="4" fill="#7040b5"/>
+<text x="154" y="376" font-size="23" font-weight="500" fill="#162e4b">Entradas y variables</text>
+<path d="M 327 454 C 292 454, 324 574, 252 574 H 46" fill="none" stroke="#7040b5" stroke-width="3"/>
+<circle cx="46" cy="574" r="4" fill="#7040b5"/>
+<text x="154" y="548" font-size="23" font-weight="500" fill="#162e4b">Recursos y salidas</text>
+<rect x="240" y="421" width="234" height="66" rx="33" fill="#f0e8ff" stroke="#7040b5" stroke-width="2"/>
+<text x="357" y="461" font-size="22" font-weight="700" fill="#7040b5">Plantilla</text>
+</g>
+<g>
+<path d="M 660 310 C 815 310, 804 454, 963 454" fill="none" stroke="#aa440d" stroke-width="9"/>
+<path d="M 993 454 C 1028 454, 996 402, 1068 402 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="402" r="4" fill="#aa440d"/>
+<text x="1166" y="376" font-size="23" font-weight="500" fill="#162e4b">Módulos y referencias</text>
+<path d="M 993 454 C 1028 454, 996 574, 1068 574 H 1274" fill="none" stroke="#aa440d" stroke-width="3"/>
+<circle cx="1274" cy="574" r="4" fill="#aa440d"/>
+<text x="1166" y="535" font-size="23" font-weight="500" fill="#162e4b">Vista previa</text>
+<text x="1166" y="561" font-size="23" font-weight="500" fill="#162e4b">con what-if</text>
+<rect x="846" y="421" width="234" height="66" rx="33" fill="#ffeddb" stroke="#aa440d" stroke-width="2"/>
+<text x="963" y="461" font-size="22" font-weight="700" fill="#aa440d">Bicep</text>
+</g>
+<circle cx="660" cy="310" r="129" fill="#132d50" stroke="#fbfcff" stroke-width="7"/>
+<text x="660" y="247" font-size="16" font-weight="700" letter-spacing="2" fill="#94dfff">AZ-104</text>
+<path d="M 632 263 H 688" stroke="#6295bb" stroke-width="2"/>
+<text x="660" y="305" font-size="25" font-weight="700" fill="#ffffff">Plantillas</text>
+<text x="660" y="334" font-size="25" font-weight="700" fill="#ffffff">ARM</text>
+<text x="660" y="385" font-size="16" letter-spacing="2" font-weight="700" fill="#94dfff">TEMARIO M3</text>
+<g text-anchor="start">
+<rect x="40" y="606" width="1240" height="48" fill="#19395e"/>
+<text x="62" y="637" font-size="22" font-weight="700" fill="#ffffff">Sección ARM</text>
+<text x="374" y="637" font-size="22" font-weight="700" fill="#ffffff">Función</text>
+<text x="794" y="637" font-size="22" font-weight="700" fill="#ffffff">Ejemplo</text>
+<rect x="40" y="654" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="685" font-size="22" font-weight="700" fill="#164b92">parameters</text>
+<text x="374" y="685" font-size="22" font-weight="500" fill="#162e4b">Recibe valores externos</text>
+<text x="794" y="685" font-size="22" font-weight="500" fill="#162e4b">Región de cada entorno</text>
+<rect x="40" y="702" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="733" font-size="22" font-weight="700" fill="#164b92">variables</text>
+<text x="374" y="733" font-size="22" font-weight="500" fill="#162e4b">Calcula valores internos</text>
+<text x="794" y="733" font-size="22" font-weight="500" fill="#162e4b">Nombre con prefijo del proyecto</text>
+<rect x="40" y="750" width="1240" height="48" fill="#edf3fa"/>
+<text x="62" y="781" font-size="22" font-weight="700" fill="#164b92">resources</text>
+<text x="374" y="781" font-size="22" font-weight="500" fill="#162e4b">Describe lo que se implementa</text>
+<text x="794" y="781" font-size="22" font-weight="500" fill="#162e4b">Red virtual y subredes</text>
+<rect x="40" y="798" width="1240" height="48" fill="#ffffff"/>
+<text x="62" y="829" font-size="22" font-weight="700" fill="#164b92">outputs</text>
+<text x="374" y="829" font-size="22" font-weight="500" fill="#162e4b">Devuelve resultados</text>
+<text x="794" y="829" font-size="22" font-weight="500" fill="#162e4b">Identificador de la red creada</text>
+<rect x="40" y="862" width="1240" height="94" rx="14" fill="#dcf5ef"/>
+<path d="M 245 880 v58" stroke="#75bcb0" stroke-width="2"/>
+<text x="66" y="916" fill="#005d56" font-size="20" font-weight="700">TIP DE EXAMEN</text>
+<text x="270" y="904" font-size="22" font-weight="500" fill="#0c4746">La salida publica un resultado del despliegue. Para reutilizar la plantilla</text>
+<text x="270" y="929" font-size="22" font-weight="500" fill="#0c4746">entre entornos, cambia las entradas y evita secretos en las salidas.</text>
+</g>
+</g>
+<g class="caso-1" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M3 · CASO 1 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Nombre por entorno</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una plantilla debe recibir el nombre del entorno en cada ejecución sin editar el archivo</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">y combinarlo con un prefijo fijo. ¿Dónde declaras la entrada que proporciona el</text>
+<text x="52" y="206" font-size="25" fill="#162e4b">operador?</text>
+<rect x="44" y="232" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="263" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="263" font-size="23" fill="#19395e">parameters</text>
+<rect x="44" y="287" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="318" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="318" font-size="23" fill="#19395e">variables</text>
+<rect x="44" y="342" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="373" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="373" font-size="23" fill="#19395e">outputs</text>
+<rect x="44" y="397" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="428" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="428" font-size="23" fill="#19395e">contentVersion</text>
+<g class="abrir"><a href="#respuesta-1"><rect x="44" y="461" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-1" display="none" text-anchor="start">
+<text x="53" y="496" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · A</text>
+<a href="#caso-1"><rect x="1016" y="461" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="496" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="532" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="563" font-size="22" font-weight="700" fill="#006455">A.</text>
+<text x="117" y="561" font-size="21" fill="#006455">Permite entregar un valor distinto en cada implementación.</text>
+<rect x="44" y="585" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="616" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="614" font-size="21" fill="#19395e">Puede calcular el nombre a partir de la entrada, pero no sustituye al parámetro externo.</text>
+<rect x="44" y="638" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="669" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="667" font-size="21" fill="#19395e">Devuelve valores una vez procesada la implementación.</text>
+<rect x="44" y="691" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="722" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="720" font-size="21" fill="#19395e">Identifica la versión del contenido de la plantilla.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/templates/syntax" target="_blank" rel="noopener"><title>Sintaxis ARM</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/overview" target="_blank" rel="noopener"><title>Bicep</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+</g>
+<g class="caso-2" display="none" text-anchor="start">
+<text x="52" y="49" font-size="21" fill="#006455" font-weight="700">AZ-104 · TEMARIO M3 · CASO 2 DE 2</text>
+<text x="52" y="96" font-size="33" fill="#132d50" font-weight="700">Contexto antes de ejecutar</text>
+<text x="52" y="144" font-size="25" fill="#162e4b">Una operadora abre PowerShell en Cloud Shell y debe comprobar el inquilino y la</text>
+<text x="52" y="175" font-size="25" fill="#162e4b">suscripción activos sin cambiarlos. ¿Qué instrucción de Azure PowerShell utiliza?</text>
+<rect x="44" y="201" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="232" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="232" font-size="23" fill="#19395e">Set-AzContext</text>
+<rect x="44" y="256" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="287" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="287" font-size="23" fill="#19395e">Get-AzResourceGroup</text>
+<rect x="44" y="311" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="342" font-size="22" font-weight="700" fill="#19395e">C.</text>
+<text x="117" y="342" font-size="23" fill="#19395e">Get-AzContext</text>
+<rect x="44" y="366" width="1232" height="47" rx="10" fill="#e9f1fc"/>
+<text x="68" y="397" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="397" font-size="23" fill="#19395e">Connect-AzAccount</text>
+<g class="abrir"><a href="#respuesta-2"><rect x="44" y="430" width="395" height="54" rx="12" fill="#006455"/>
+<text x="241.5" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ver respuesta y explicaciones</text></a></g>
+</g>
+<g class="solucion-2" display="none" text-anchor="start">
+<text x="53" y="465" font-size="24" font-weight="700" fill="#006455">Respuesta correcta · C</text>
+<a href="#caso-2"><rect x="1016" y="430" width="260" height="54" rx="12" fill="#006455"/>
+<text x="1146" y="465" font-size="22" text-anchor="middle" fill="white" font-weight="700">Ocultar respuesta</text></a>
+<rect x="44" y="501" width="1232" height="45" rx="10" fill="#dcf5ef"/>
+<text x="68" y="532" font-size="22" font-weight="700" fill="#006455">C.</text>
+<text x="117" y="530" font-size="21" fill="#006455">Devuelve el contexto activo con la cuenta, la suscripción y el inquilino.</text>
+<rect x="44" y="554" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="585" font-size="22" font-weight="700" fill="#19395e">A.</text>
+<text x="117" y="583" font-size="21" fill="#19395e">Se utiliza para seleccionar o cambiar el contexto.</text>
+<rect x="44" y="607" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="638" font-size="22" font-weight="700" fill="#19395e">B.</text>
+<text x="117" y="636" font-size="21" fill="#19395e">Enumera grupos y no identifica directamente los dos valores del contexto.</text>
+<rect x="44" y="660" width="1232" height="45" rx="10" fill="#f0f3f9"/>
+<text x="68" y="691" font-size="22" font-weight="700" fill="#19395e">D.</text>
+<text x="117" y="689" font-size="21" fill="#19395e">Inicia autenticación cuando el objetivo es inspeccionar una sesión ya abierta.</text>
+<text x="53" y="963" font-size="20" font-weight="700" fill="#19395e">Microsoft Learn</text>
+<a href="https://learn.microsoft.com/es-es/azure/cloud-shell/overview" target="_blank" rel="noopener"><title>Cloud Shell</title><text x="251" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 1</text></a>
+<a href="https://learn.microsoft.com/es-es/powershell/azure/get-started-azureps" target="_blank" rel="noopener"><title>PowerShell</title><text x="391" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 2</text></a>
+<a href="https://learn.microsoft.com/es-es/powershell/module/az.accounts/get-azcontext" target="_blank" rel="noopener"><title>Get-AzContext</title><text x="531" y="963" fill="#164b92" font-size="20" text-decoration="underline">Fuente 3</text></a>
+</g>
+<g text-anchor="start">
+<text x="44" y="1037" font-size="22" font-weight="700" fill="#19395e">Práctica AZ-104 · Elige una opción por caso</text>
+<a href="#mapa"><rect x="655" y="1002" width="215" height="54" rx="12" fill="#19395e"/>
+<text x="762.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Mapa mental</text></a>
+<a href="#caso-1"><rect x="888" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="981.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 1</text></a>
+<a href="#caso-2"><rect x="1093" y="1002" width="187" height="54" rx="12" fill="#164b92"/>
+<text x="1186.5" y="1037" font-size="22" text-anchor="middle" fill="white" font-weight="700">Caso 2</text></a>
+</g>
+</g>
+</svg>

@@ -23,6 +23,17 @@ az version
 
 ---
 
+### Entorno opcional de PowerShell 7
+
+Para las [siete prácticas guiadas](../practicas-az/README.md) puedes empezar con PowerShell 7 sin conexión. Para crear recursos añade el módulo Az y Bicep CLI independiente. La suscripción activa de Azure CLI y la de PowerShell se seleccionan por separado. Comprueba `Get-AzContext` antes de desplegar.
+
+```powershell
+$PSVersionTable.PSVersion
+./practicas-az/Practica.ps1 nsg
+```
+
+Microsoft Learn · [Az PowerShell](https://learn.microsoft.com/en-us/powershell/azure/install-azure-powershell) · [Instalar Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/install)
+
 ## Paso 2 · Iniciar sesión y elegir tu suscripción de pruebas
 
 ```bash

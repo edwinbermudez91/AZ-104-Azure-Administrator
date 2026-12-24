@@ -72,6 +72,8 @@ Azure Site Recovery replica las cargas protegidas y permite conmutar a la regió
   3. [Lab 03 — Azure Backup con Recovery Services Vault](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Monitorización y respaldo](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 22 a 26)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
+- **Mapas por presentación** · [M10 · Copias de seguridad y recuperación](temario.md#m10) · [M12 · Recopilación, consultas y alertas](temario.md#m12)
+- **Prácticas con PowerShell 7** · [Supervisión de VM y web](../practicas-az/monitor.md)
 - 💻 **Comandos rápidos:** [Cheat Sheet KQL](../08-cheat-sheets/kql.md) · [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)
 - 📚 **Microsoft Learn:** [Azure Monitor](https://learn.microsoft.com/es-es/azure/azure-monitor/overview) · [Azure Backup](https://learn.microsoft.com/es-es/azure/backup/backup-overview) · [Azure Site Recovery](https://learn.microsoft.com/es-es/azure/site-recovery/site-recovery-overview)
 

@@ -1,0 +1,170 @@
+{
+  "nsg": {
+    "dia": "9",
+    "objetivo": "Permitir HTTP desde clientes a la aplicación y denegar el resto del tráfico TCP al puerto 80.",
+    "completar": "Dos reglas de entrada con distintos orígenes.",
+    "evidencia": "El flujo permitido coincide con la prioridad 110. El resto coincide con 210.",
+    "maquinas": [
+      {
+        "nombre": "cliente",
+        "red": "origen",
+        "ip": "10.81.1.4",
+        "windows": false,
+        "web": false
+      },
+      {
+        "nombre": "web-a",
+        "red": "destino",
+        "ip": "10.81.2.5",
+        "windows": false,
+        "web": true
+      }
+    ]
+  },
+  "peering": {
+    "dia": "10",
+    "objetivo": "Unir redes en dos regiones sin solapar sus direcciones.",
+    "completar": "Dos vínculos de emparejamiento, uno en cada red.",
+    "evidencia": "Ambos lados indican Connected y el cliente obtiene la página web-b.",
+    "maquinas": [
+      {
+        "nombre": "cliente",
+        "red": "origen",
+        "ip": "10.81.1.4",
+        "windows": false,
+        "web": false
+      },
+      {
+        "nombre": "web-b",
+        "red": "remota",
+        "ip": "10.82.1.5",
+        "windows": false,
+        "web": true
+      }
+    ]
+  },
+  "storage": {
+    "dia": "12",
+    "objetivo": "Restringir Blob Storage a una subred manteniendo constantes los permisos de datos.",
+    "completar": "Punto de conexión de servicio, regla de red y roles de datos.",
+    "evidencia": "El cliente obtiene HTTP 200 y el control HTTP 403 después de comprobar que ambos funcionaban.",
+    "maquinas": [
+      {
+        "nombre": "cliente",
+        "red": "origen",
+        "ip": "10.81.1.4",
+        "windows": false,
+        "web": false
+      },
+      {
+        "nombre": "control",
+        "red": "destino",
+        "ip": "10.81.2.5",
+        "windows": false,
+        "web": false
+      }
+    ]
+  },
+  "balanceador": {
+    "dia": "13",
+    "objetivo": "Repartir conexiones TCP entre dos servidores privados de un conjunto de disponibilidad.",
+    "completar": "Load Balancer Standard interno, sondeo HTTP y regla TCP.",
+    "evidencia": "Tras detener un servidor, las conexiones nuevas llegan al que queda sano.",
+    "maquinas": [
+      {
+        "nombre": "cliente",
+        "red": "origen",
+        "ip": "10.81.1.4",
+        "windows": false,
+        "web": false
+      },
+      {
+        "nombre": "web-a",
+        "red": "destino",
+        "ip": "10.81.2.5",
+        "windows": false,
+        "web": true
+      },
+      {
+        "nombre": "web-b",
+        "red": "destino",
+        "ip": "10.81.2.6",
+        "windows": false,
+        "web": true
+      }
+    ]
+  },
+  "aplicacion": {
+    "dia": "13",
+    "objetivo": "Elegir el servidor por la ruta HTTP con Application Gateway.",
+    "completar": "Application Gateway Standard_v2 con tres grupos y una regla por rutas.",
+    "evidencia": "La raíz devuelve web-inicio, /ventas/ devuelve web-ventas y /ayuda/ devuelve web-ayuda.",
+    "maquinas": [
+      {
+        "nombre": "web-inicio",
+        "red": "destino",
+        "ip": "10.81.2.4",
+        "windows": false,
+        "web": true
+      },
+      {
+        "nombre": "web-ventas",
+        "red": "destino",
+        "ip": "10.81.2.5",
+        "windows": false,
+        "web": true
+      },
+      {
+        "nombre": "web-ayuda",
+        "red": "destino",
+        "ip": "10.81.2.6",
+        "windows": false,
+        "web": true
+      }
+    ]
+  },
+  "bastion": {
+    "dia": "14–15",
+    "objetivo": "Abrir SSH y RDP en dos sistemas operativos por IP privada.",
+    "completar": "Host Bastion en la subred reservada.",
+    "evidencia": "Cada sesión devuelve el nombre de la máquina esperada.",
+    "maquinas": [
+      {
+        "nombre": "linux",
+        "red": "origen",
+        "ip": "10.81.1.4",
+        "windows": false,
+        "web": false
+      },
+      {
+        "nombre": "windows",
+        "red": "destino",
+        "ip": "10.81.2.5",
+        "windows": true,
+        "web": false
+      }
+    ]
+  },
+  "monitor": {
+    "dia": "22–24",
+    "objetivo": "Seguir un evento desde Windows, Linux y App Service hasta su tabla de destino.",
+    "completar": "Agente, reglas de recopilación, diagnósticos web y alerta.",
+    "evidencia": "Aparecen las dos marcas de prueba y una petición HTTP identificable.",
+    "maquinas": [
+      {
+        "nombre": "linux",
+        "red": "origen",
+        "ip": "10.81.1.4",
+        "windows": false,
+        "web": false
+      },
+      {
+        "nombre": "windows",
+        "red": "destino",
+        "ip": "10.81.2.5",
+        "windows": true,
+        "web": false
+      }
+    ]
+  }
+}

@@ -80,6 +80,8 @@ az deployment group create --resource-group "rg-az104-lab-03" --template-file ma
   3. [Lab 03 — Azure App Service, Escalado y Deployment Slots](labs/lab-03/README.md)
 - ✅ **Autoevaluación:** [Quiz 01 — Cómputo](quizzes/quiz-01.md)
 - 🗓️ **Tarjetas de 28 días:** [Mapas de teoría (Días 15 a 20)](mapas.md) · [Calendario completo](../00-getting-started/mapas-mentales.md#calendario)
+- **Mapas por presentación** · [M3 · Herramientas y plantillas de Azure](temario.md#m3) · [M8 · Tamaño, acceso y escalado de VM](temario.md#m8) · [M9 · App Service y contenedores](temario.md#m9)
+- **Prácticas con PowerShell 7** · [Bastion](../practicas-az/bastion.md) · [Supervisión de VM y web](../practicas-az/monitor.md)
 - 💻 **Comandos rápidos:** [Cheat Sheet Azure CLI](../08-cheat-sheets/azure-cli.md)
 - 📚 **Microsoft Learn:** [Documentación de Virtual Machines](https://learn.microsoft.com/es-es/azure/virtual-machines/overview) · [Azure Bicep](https://learn.microsoft.com/es-es/azure/azure-resource-manager/bicep/overview) · [App Service](https://learn.microsoft.com/es-es/azure/app-service/overview)
 

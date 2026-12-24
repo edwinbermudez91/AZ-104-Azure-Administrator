@@ -1,6 +1,6 @@
 // Ejecuta node scripts/generar-mapas.mjs desde cualquier directorio.
 // Cada mapa tiene un tema central y cuatro ramas con dos ideas cada una.
-// Las tablas y los consejos se editan en README.md y mapas.md junto a cada
+// Las tablas y los consejos se editan en README.md, mapas.md y temario.md junto a cada
 // marcador «repaso». Así se mantiene una sola versión del contenido de examen.
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { controles, dibujarCaso, leerPreguntas, navegacion } from './preguntas-mapas.mjs';
@@ -182,6 +182,72 @@ Datos | Recuperar un estado anterior | Restaurar con Azure Backup
 Continuidad | Reanudar el servicio | Usar Azure Site Recovery
 Preparación | Replicar las VM | Preparar la región secundaria
 Conmutación | Elegir el punto de recuperación | Validar el servicio en destino
+
+s01 | Dispositivos
+Directorio | Usuarios y grupos | Invitados B2B
+Dispositivos | Registrado o unido | Unión híbrida con AD DS
+Altas | Plantilla CSV | Revisar errores por fila
+Acceso | Métodos de SSPR | Licencia y pertenencia
+
+s02 | Gobernanza
+Directorio | Roles de Entra | Usuarios y grupos
+Recursos | Asignación de Azure RBAC | Ámbito e identidad
+Cumplimiento | Política e iniciativa | Asignación por ámbito
+Capacidad | Cuota regional y por familia | Presupuesto y consumo
+
+s03 | Plantillas ARM
+Herramientas | Portal y Cloud Shell | CLI y PowerShell
+Contexto | Inquilino y suscripción | Ámbito de implementación
+Plantilla | Entradas y variables | Recursos y salidas
+Bicep | Módulos y referencias | Vista previa con what-if
+
+s04 | Red y DNS
+Direcciones | IP pública Standard | IP privada de la NIC
+Filtros | NSG por prioridad | ASG por función
+DNS público | Delegación mediante NS | Registro A o CNAME
+DNS privado | Vínculo con la VNet | Registro automático
+
+s05 | Conectar redes
+Azure | Peering en ambos sentidos | VPN entre redes
+Sede | VPN de sitio a sitio | Circuito ExpressRoute
+Cliente | VPN de punto a sitio | Grupo de IP del cliente
+Tránsito | Compartir la puerta del centro | Usar la puerta remota
+
+s06 | Balanceo
+Capa 4 | Regla TCP o UDP | Sondeo del backend
+Afinidad | Cinco elementos por defecto | IP o IP y protocolo
+Capa 7 | HTTP o HTTPS | Grupos por ruta o por host
+Global | DNS con Traffic Manager | Proxy web con Front Door
+
+s07 | Azure Storage
+Cuenta | Tipo y redundancia | Extremo de cada servicio
+Datos | Blob y Files | Queue y Table
+Acceso | Firewall de la cuenta | Rol de datos o SAS
+Protección | Rotación de claves | Cifrado en reposo
+
+s08 | Escalado de VM
+Tamaño | CPU y memoria | Límites de IOPS y MB/s
+Acceso | SSH 22 o RDP 3389 | Bastion por HTTPS 443
+Disponibilidad | Dominios de error | Zonas de la región
+VMSS | Perfil por horario | Umbrales y enfriamiento
+
+s09 | PaaS en Azure
+Plan | Capacidad compartida | Nivel y características
+Dominio | A o CNAME y TXT | Certificado y enlace TLS
+Entrega | Probar en una ranura | Intercambio y copias
+Contenedores | Grupo de ACI | Réplicas en Container Apps
+
+s10 | Protección de datos
+Origen | Windows local con MARS | VM con extensión de copia
+Intermediario | Servidor MABS o DPM | Copia al almacén
+Restauración | Punto anterior al daño | VM nueva o discos
+Continuidad | Replicación con ASR | Prueba de conmutación
+
+s12 | Azure Monitor
+Plataforma | Métricas por recurso | Actividad y diagnóstico
+Sistema invitado | Agente AMA | Regla DCR y destino
+Consulta | Área de Log Analytics | Tabla y filtro de tiempo
+Alerta | Señal y condición | Grupo de acciones
 `;
 
 const ramas = [
@@ -234,7 +300,7 @@ function leerRepasos() {
   const raiz = new URL('../', import.meta.url);
   const fichas = new Map();
   for (const carpeta of readdirSync(raiz).filter(n => /^0[1-5]-/.test(n))) {
-    for (const archivo of ['README.md', 'mapas.md']) {
+    for (const archivo of ['README.md', 'mapas.md', 'temario.md']) {
       const md = readFileSync(new URL(carpeta + '/' + archivo, raiz), 'utf8');
       for (const parte of md.split('<!-- repaso:').slice(1)) {
         const id = parte.split(' -->')[0];
@@ -284,9 +350,10 @@ for (const bloque of mapas.trim().split(/\n\n/)) {
   const [[id, tema], ...ideas] = bloque.split('\n').map(l => l.split(' | '));
   if (ideas.length !== ramas.length || ideas.some(r => r.length !== 3)) throw Error(tema);
   const general = id.startsWith('m');
+  const presentacion = id.startsWith('s');
   const numero = id.slice(-2);
-  const titulo = general ? 'MÓDULO ' + numero : 'DÍA ' + numero;
-  const archivo = (general ? 'modulo-' : 'dia-') + numero + '.svg';
+  const titulo = presentacion ? 'TEMARIO M' + Number(numero) : general ? 'MÓDULO ' + numero : 'DÍA ' + numero;
+  const archivo = (presentacion ? 'temario-' : general ? 'modulo-' : 'dia-') + numero + '.svg';
   if (!repasos.has(id)) throw Error('Falta la ficha ' + id);
   const ficha = repasos.get(id);
   const repaso = dibujarRepaso(ficha);

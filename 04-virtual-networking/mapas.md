@@ -10,6 +10,8 @@ Cada día incluye un caso guiado y dos preguntas originales de práctica. Intent
 
 ## Día 8
 
+**Repaso con las diapositivas** · [M4 · Direcciones IP, seguridad y DNS](temario.md#m4)
+
 ### Red virtual, subredes e IP
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-8)
@@ -124,6 +126,8 @@ Microsoft Learn · [Direcciones reservadas](https://learn.microsoft.com/es-es/az
 </details>
 
 ## Día 9
+
+**Repaso con las diapositivas** · [M4 · Direcciones IP, seguridad y DNS](temario.md#m4)
 
 ### Reglas efectivas de NSG y ASG
 
@@ -241,6 +245,8 @@ Microsoft Learn · [Prioridades y estado de los NSG](https://learn.microsoft.com
 
 ## Día 10
 
+**Repaso con las diapositivas** · [M5 · Conectividad entre sedes y redes](temario.md#m5)
+
 ### Emparejamiento de redes
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-10)
@@ -355,6 +361,8 @@ Microsoft Learn · [Configuración de peering](https://learn.microsoft.com/es-es
 
 ## Día 11
 
+**Repaso con las diapositivas** · [M5 · Conectividad entre sedes y redes](temario.md#m5)
+
 ### Rutas definidas por el usuario
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-11)
@@ -468,6 +476,8 @@ Microsoft Learn · [Selección de rutas](https://learn.microsoft.com/es-es/azure
 </details>
 
 ## Día 12
+
+**Repaso con las diapositivas** · [M4 · Direcciones IP, seguridad y DNS](temario.md#m4) · [M5 · Conectividad entre sedes y redes](temario.md#m5)
 
 ### DNS privado y acceso a servicios
 
@@ -585,6 +595,8 @@ Microsoft Learn · [Puntos de servicio](https://learn.microsoft.com/es-es/azure/
 
 ## Día 13
 
+**Repaso con las diapositivas** · [M6 · Distribución del tráfico y diagnóstico](temario.md#m6)
+
 ### Balanceo de carga
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-13)
@@ -699,6 +711,8 @@ Microsoft Learn · [Azure Load Balancer](https://learn.microsoft.com/es-es/azure
 </details>
 
 ## Día 14
+
+**Repaso con las diapositivas** · [M6 · Distribución del tráfico y diagnóstico](temario.md#m6)
 
 ### Bastion y diagnóstico de red
 

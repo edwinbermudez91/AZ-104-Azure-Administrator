@@ -10,6 +10,8 @@ Cada día incluye un caso guiado y dos preguntas originales de práctica. Intent
 
 ## Día 1
 
+**Repaso con las diapositivas** · [M1 · Identidades y dispositivos](temario.md#m1)
+
 ### Usuarios y grupos de Microsoft Entra
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-1)
@@ -127,6 +129,8 @@ Microsoft Learn · [Restablecimiento de contraseña](https://learn.microsoft.com
 
 ## Día 2
 
+**Repaso con las diapositivas** · [M2 · Gobernanza, cumplimiento y costos](temario.md#m2)
+
 ### Roles y ámbitos de Azure RBAC
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-2)
@@ -241,6 +245,8 @@ Microsoft Learn · [Asignaciones de Azure RBAC](https://learn.microsoft.com/es-e
 </details>
 
 ## Día 3
+
+**Repaso con las diapositivas** · [M2 · Gobernanza, cumplimiento y costos](temario.md#m2)
 
 ### Gobernanza y costos
 

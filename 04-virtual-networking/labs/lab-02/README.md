@@ -2,7 +2,7 @@
 
 > 🧭 **Navegación:** [🏠 Inicio](../../../README.md) · [📘 Módulo 04](../../README.md) · [⬅️ Lab 01](../lab-01/README.md) · [Lab 03 ➡️](../lab-03/README.md)
 
-**Objetivo:** crear dos redes virtuales con rangos IP sin solapamiento (`vnet-hub` y `vnet-spoke`), unirlas con **VNet Peering bidireccional** y configurar reglas en un **NSG** comprobando cómo gana la prioridad más baja.  
+**Objetivo** · Emparejar dos redes con prefijos distintos y comparar dos reglas de entrada al mismo puerto. Cuando coinciden ambas, se aplica primero la de menor número de prioridad.
 **Duración:** 30–40 minutos · **Costo:** Gratis (redes virtuales y peering sin tráfico).
 
 ---
@@ -39,16 +39,16 @@ az network nsg rule create -g "$RG" --nsg-name "nsg-app" -n "Allow-Hub-HTTPS" \
   --priority 100 --direction Inbound --access Allow --protocol Tcp \
   --source-address-prefixes "10.10.0.0/16" --destination-port-ranges 443
 
-# Prioridad 200: denegar SSH (22) desde cualquier origen
-az network nsg rule create -g "$RG" --nsg-name "nsg-app" -n "Deny-All-SSH" \
+# Prioridad 200: denegar HTTPS (443) desde los demás orígenes
+az network nsg rule create -g "$RG" --nsg-name "nsg-app" -n "Deny-All-HTTPS" \
   --priority 200 --direction Inbound --access Deny --protocol Tcp \
-  --source-address-prefixes "*" --destination-port-ranges 22
+  --source-address-prefixes "*" --destination-port-ranges 443
 
 az network vnet subnet update -g "$RG" --vnet-name "vnet-spoke" -n "snet-app" --network-security-group "nsg-app"
 az network nsg rule list -g "$RG" --nsg-name "nsg-app" -o table
 ```
 
-> ✅ **Resultado esperado:** el peering aparece en estado `Connected` y el NSG muestra las reglas ordenadas por prioridad (el número más bajo se evalúa primero).
+> ✅ **Resultado esperado:** el emparejamiento está en `Connected`. Para una nueva conexión TCP al puerto 443 desde `10.10.1.4`, coinciden las dos reglas y se aplica la 100. Desde `10.20.1.5` solo coincide la 200. [Comprueba los flujos con dos VM](../../../practicas-az/nsg.md).
 
 ## Paso 4 · Limpieza
 ```bash
@@ -59,4 +59,4 @@ az group delete -n "$RG" --yes --no-wait
 
 ## ✅ Autoevaluación rápida
 - **Si conectas `vnet-hub ↔ vnet-spoke1` y `vnet-hub ↔ vnet-spoke2`, ¿`spoke1` puede hablar con `spoke2` automáticamente?**
-  - **Respuesta:** No. El VNet Peering **no es transitivo**; necesitas un firewall/NVA con tabla de rutas (UDR) o VPN Gateway en `vnet-hub`.
+  - **Respuesta:** No. El VNet Peering **no es transitivo**; para conectarlas directamente puedes crear otro emparejamiento entre las dos redes. Si se requiere inspección centralizada, configura rutas de ida y vuelta a través de un dispositivo de red en el centro. [Microsoft Learn](https://learn.microsoft.com/es-es/azure/virtual-network/virtual-network-peering-overview)

@@ -10,6 +10,8 @@ Cada día incluye un caso guiado y dos preguntas originales de práctica. Intent
 
 ## Día 4
 
+**Repaso con las diapositivas** · [M7 · Servicios, cifrado y acceso a Storage](temario.md#m7)
+
 ### Acceso a Azure Storage
 
 [Resolver las dos preguntas de examen](#preguntas-az-104-del-día-4)
@@ -125,6 +127,8 @@ Microsoft Learn · [Reglas de red de Storage](https://learn.microsoft.com/es-es/
 </details>
 
 ## Día 5
+
+**Repaso con las diapositivas** · [M7 · Servicios, cifrado y acceso a Storage](temario.md#m7)
 
 ### Cuenta y redundancia
 
@@ -243,6 +247,8 @@ Microsoft Learn · [Redundancia de Storage](https://learn.microsoft.com/es-es/az
 </details>
 
 ## Día 6
+
+**Repaso con las diapositivas** · [M7 · Servicios, cifrado y acceso a Storage](temario.md#m7)
 
 ### Azure Files y Blob Storage
 
